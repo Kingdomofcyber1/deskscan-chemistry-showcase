@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check pages exist and no secrets committed
+        run: |
+          for f in index.html tools.html subjects.html gas.html i18n.js README.md; do test -f "$f" || { echo "missing $f"; exit 1; }; done
+          test ! -f .env || { echo ".env must not be committed"; exit 1; }
+          grep -q "i18n.js" index.html
+          grep -q "langBtn" index.html tools.html subjects.html gas.html
+          echo "DeskScan static checks passed"
