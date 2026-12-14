@@ -49,3 +49,19 @@ Related: [GitHub profile](https://github.com/Kingdomofcyber1) · [Kings Shop](ht
 - 📚 [Subject study tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html) — spectrophotometry, stereochemistry, transition elements, physical organic, micro analysis, biochemistry, catalysis, nanomaterials, cement, practical physical chemistry, plus flashcards/quiz
 
 All summaries are original, written from generic subject topics. No private course files or personal data are published here.
+
+
+## Sample outputs (verified on the live site, 2026-12-14) ✅
+
+| Tool | Input | Output |
+|---|---|---|
+| Molar mass | `H2O` | 18.02 g/mol (H 11.19%, O 88.81%) |
+| Equation balancer | `H2 + O2 -> H2O` | `2 H2 + O2 → 2 H2O` |
+| pH calculator | `[H+] = 0.001` | pH 3.00 |
+| Dilution | M₁=1, V₁=50, M₂=0.25 | V₂ = 200 |
+| Ideal gas ([gas.html](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/gas.html)) | 1 mol, 273.15 K, 1 atm | V = 22.414 L |
+| Gibbs energy | ΔH −100 kJ/mol, ΔS −100 J/(mol·K), 298 K | ΔG = −70.20 kJ/mol |
+| Cell potential ([tools.html](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html)) | Daniell cell | E°cell = 1.10 V |
+| Beer–Lambert ([subjects.html](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html)) | A=0.60, ε=12000, l=1 | c = 5.000e-5 mol/L, %T = 25.1% |
+
+**What I built & checked:** I build with AI assistance, then verify each calculator against known textbook values (above) in both Arabic and English before publishing. Automated tests are on the roadmap.
