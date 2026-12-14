@@ -83,7 +83,7 @@
         '<a href="https://kingdomofcyber1.github.io/General-Physics-/">⚛️ Physics</a> · ' +
         '<a href="https://kingdomofcyber1.github.io/programming/">💻 Programming</a> · ' +
         '<a href="https://kingdomofcyber1.github.io/Kings-shop/">👑 Kings Shop</a> · ' +
-        '<a href="https://github.com/Kingdomofcyber1">GitHub</a>';
+        '<a href="https://github.com/Kingdomofcyber1">GitHub</a> · ' + '<a href="https://www.linkedin.com/in/ali-ahmed-zahran/">LinkedIn</a>';
       footer.appendChild(p);
     }
     var lb = document.getElementById('langBtn');
