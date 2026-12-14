@@ -1,63 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeskScan Chemistry — Showcase</title>
-<meta name="description" content="DeskScan Chemistry: a beginner-built, AI-assisted chemistry study tool. Public showcase page.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeskScan Chemistry — Study Tools | أدوات مذاكرة الكيمياء</title>
+<meta name="description" content="DeskScan Chemistry: free bilingual chemistry study tools by Ali Zahran — periodic table basics, molar mass calculator, equation balancer, solubility rules, and acids & bases reference.">
 <style>
-  :root{color-scheme:light dark;--bg:#f6f8fa;--card:#ffffff;--ink:#1f2328;--muted:#59636e;--line:#d1d9e0;--accent:#0969da}
-  @media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#151b23;--ink:#e6edf3;--muted:#9aa7b4;--line:#30363d;--accent:#58a6ff}}
-  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  main{max-width:860px;margin:0 auto;padding:48px 20px 64px}
-  h1{font-size:2.2rem;margin:0 0 8px} h2{margin:40px 0 12px;font-size:1.35rem}
-  .tagline{font-size:1.15rem;color:var(--muted);margin:0 0 20px}
-  .badges span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:0 6px 8px 0;font-size:.85rem;color:var(--muted)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
-  .card h3{margin:0 0 6px;font-size:1.02rem} .card p{margin:0;color:var(--muted);font-size:.95rem}
-  a{color:var(--accent)} ul{padding-left:20px} footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-  .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px}
+:root{--blue:#1565c0;--blue2:#0d47a1;--bg:#eef4fb;--card:#fff;--text:#17202a;--muted:#5b6b7c;--line:#d7e5f5;--shadow:0 8px 28px rgba(13,71,161,.13);--ok:#e8f5e9;--err:#fdecea}
+body.dark{--bg:#0d1622;--card:#162233;--text:#edf4fc;--muted:#a9bdd1;--line:#29425e;--shadow:0 8px 28px rgba(0,0,0,.35);--ok:#12351f;--err:#3d1a1a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--blue)}body.dark a{color:#82b9f5}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;box-shadow:0 4px 18px rgba(13,71,161,.3)}
+.nav{max-width:1140px;margin:auto;padding:13px 20px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.12rem;color:#fff;text-decoration:none;margin-inline-end:auto}
+.nav a.link{color:#e3f0ff;text-decoration:none;font-weight:600;font-size:.95rem}.nav a.link:hover{text-decoration:underline}
+.btn{border:1px solid rgba(255,255,255,.65);background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:6px 13px;cursor:pointer;font-weight:700;font-size:.9rem}
+main{max-width:1140px;margin:auto;padding:28px 20px 56px}
+.hero{background:linear-gradient(135deg,#fff,#e3f0ff);border:1px solid var(--line);border-radius:20px;padding:40px 32px;box-shadow:var(--shadow);text-align:center}
+body.dark .hero{background:linear-gradient(135deg,#162233,#12315e)}
+h1{margin:0 0 6px;font-size:clamp(2rem,5vw,3rem);line-height:1.15}.tagline{color:var(--muted);font-size:1.1rem;max-width:780px;margin:6px auto}
+.pills{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:16px}.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-weight:600;font-size:.9rem}
+section{margin-top:40px}h2{font-size:1.6rem;margin:0 0 4px;color:var(--blue2)}body.dark h2{color:#82b9f5}.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 6px}.card p{margin:0;color:var(--muted)}.icon{font-size:1.6rem}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+label{font-weight:700;display:block;margin-bottom:6px}
+input[type=text]{width:100%;padding:12px 14px;font-size:1.05rem;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
+input[type=text]:focus{outline:none;border-color:var(--blue)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.go{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:11px 22px;font-weight:800;cursor:pointer;font-size:1rem}
+.ex{background:transparent;border:1.5px solid var(--blue);color:var(--blue);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:700}body.dark .ex{color:#82b9f5;border-color:#82b9f5}
+.result{margin-top:16px;border-radius:12px;padding:16px 18px;background:var(--ok);display:none}.result.err{background:var(--err)}.result.show{display:block}
+.big{font-size:1.35rem;font-weight:800}.result ul{margin:8px 0 0;padding-inline-start:20px}
+.elements{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.el{border:1.5px solid var(--line);border-radius:12px;padding:10px;background:var(--card);cursor:pointer;text-align:center;color:var(--text)}
+.el:hover,.el.sel{border-color:var(--blue);box-shadow:var(--shadow)}.el .num{font-size:.75rem;color:var(--muted);text-align:start}.el .sym{font-size:1.5rem;font-weight:800;color:var(--blue2)}body.dark .el .sym{color:#82b9f5}.el .nm{font-size:.82rem}.el .ms{font-size:.75rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+th{background:var(--blue);color:#fff;text-align:start;padding:10px 14px}td{padding:9px 14px;border-top:1px solid var(--line)}
+.phbar{height:26px;border-radius:8px;background:linear-gradient(90deg,#d32f2f,#f57c00,#fbc02d,#7cb342,#00897b,#1565c0,#4527a0);margin:12px 0}
+input[type=range]{width:100%}
+footer{text-align:center;color:var(--muted);padding:28px 20px;border-top:1px solid var(--line)}
+@media(max-width:640px){.nav{justify-content:center;gap:10px}.brand{margin:0;width:100%;text-align:center}.hero{padding:28px 16px}main{padding:20px 14px 44px}}
 </style>
 </head>
 <body>
-<main>
-  <h1>🧪 DeskScan Chemistry</h1>
-  <p class="tagline">Study tools for the periodic table, equations, molar mass, solubility, and acids &amp; bases.</p>
-  <p class="badges"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Static web app</span><span>Beginner project</span></p>
+<header><nav class="nav">
+<a class="brand" href="#top">🧪 DeskScan Chemistry</a>
+<a class="link" href="#periodic" data-en="Periodic Table" data-ar="الجدول الدوري">Periodic Table</a>
+<a class="link" href="#molar" data-en="Molar Mass" data-ar="الكتلة المولية">Molar Mass</a>
+<a class="link" href="#balancer" data-en="Balancer" data-ar="موازنة المعادلات">Balancer</a>
+<a class="link" href="#solubility" data-en="Solubility" data-ar="الذوبانية">Solubility</a>
+<a class="link" href="#acids" data-en="Acids & Bases" data-ar="الأحماض والقواعد">Acids &amp; Bases</a>
+<a class="link" href="#reference" data-en="Reference" data-ar="مرجع سريع">Reference</a>
+<button class="btn" id="langBtn" type="button">العربية</button>
+<button class="btn" id="themeBtn" type="button">🌙 Dark Mode</button>
+</nav></header>
+<main id="top">
+<div class="hero">
+<h1 data-en="🧪 DeskScan Chemistry" data-ar="🧪 DeskScan للكيمياء">🧪 DeskScan Chemistry</h1>
+<p class="tagline" data-en="Free bilingual chemistry study tools: periodic table basics, a molar mass calculator, a simple equation balancer, solubility rules, and an acids & bases reference." data-ar="أدوات مذاكرة كيمياء مجانية ثنائية اللغة: أساسيات الجدول الدوري، وحاسبة الكتلة المولية، وموازِن معادلات بسيط، وقواعد الذوبانية، ومرجع الأحماض والقواعد.">Free bilingual chemistry study tools: periodic table basics, a molar mass calculator, a simple equation balancer, solubility rules, and an acids &amp; bases reference.</p>
+<div class="pills">
+<span class="pill" data-en="🌐 English / العربية" data-ar="🌐 العربية / English">🌐 English / العربية</span>
+<span class="pill" data-en="🎓 By a chemistry student" data-ar="🎓 من طالب كيمياء">🎓 By a chemistry student</span>
+<span class="pill" data-en="🤖 Built with AI help" data-ar="🤖 بُني بمساعدة الذكاء الاصطناعي">🤖 Built with AI help</span>
+<span class="pill" data-en="📱 Works on mobile" data-ar="📱 يعمل على الهاتف">📱 Works on mobile</span>
+</div></div>
 
-  <h2>Features</h2>
-  <div class="grid">
-    <div class="card"><h3>Periodic table</h3><p>An interactive periodic table with element details.</p></div>
-    <div class="card"><h3>Equation balancer</h3><p>Balance chemical equations.</p></div>
-    <div class="card"><h3>Molar mass calculator</h3><p>Calculate the molar mass of a compound.</p></div>
-    <div class="card"><h3>Solubility rules</h3><p>A solubility rules reference.</p></div>
-    <div class="card"><h3>Acids &amp; bases</h3><p>Acid–base reference material.</p></div>
-    <div class="card"><h3>Responsive design</h3><p>A clean, responsive layout that works on different screen sizes.</p></div>
-  </div>
+<section id="periodic"><h2 data-en="Periodic Table Basics" data-ar="أساسيات الجدول الدوري">Periodic Table Basics</h2>
+<p class="sub" data-en="The first 20 elements. Search, then tap any element to see its details." data-ar="أول 20 عنصرًا. ابحث ثم اضغط على أي عنصر لعرض تفاصيله.">The first 20 elements. Search, then tap any element to see its details.</p>
+<div class="tool">
+<label for="elSearch" data-en="Search by name, symbol, or number" data-ar="ابحث بالاسم أو الرمز أو الرقم">Search by name, symbol, or number</label>
+<input type="text" id="elSearch" placeholder="e.g. Oxygen, O, 8">
+<div class="elements" id="elGrid" style="margin-top:16px"></div>
+<div class="result" id="elDetail"></div>
+</div></section>
 
-  <h2>About this project — honestly</h2>
-  <div class="note">
-    <p>I am a beginner programmer, and I built DeskScan Chemistry with a lot of help from AI tools. It is a learning project, not a polished commercial product, so expect rough edges — and please double-check any chemistry result against your textbook or teacher before relying on it.</p>
-    <p>This repository is a clean public showcase of the project. It does not contain the private source history, and screenshots are still to come.</p>
-  </div>
+<section id="molar"><h2 data-en="Molar Mass Calculator" data-ar="حاسبة الكتلة المولية">Molar Mass Calculator</h2>
+<p class="sub" data-en="Type a chemical formula — parentheses work too — and get the molar mass with a breakdown." data-ar="اكتب صيغة كيميائية — الأقواس تعمل أيضًا — واحصل على الكتلة المولية مع التفصيل.">Type a chemical formula — parentheses work too — and get the molar mass with a breakdown.</p>
+<div class="tool">
+<label for="formula" data-en="Chemical formula" data-ar="الصيغة الكيميائية">Chemical formula</label>
+<input type="text" id="formula" value="H2O" placeholder="H2O">
+<div class="row"><button class="go" id="molarBtn" type="button" data-en="Calculate" data-ar="احسب">Calculate</button>
+<button class="ex" type="button" data-f="H2O">H₂O</button><button class="ex" type="button" data-f="CO2">CO₂</button><button class="ex" type="button" data-f="Ca(OH)2">Ca(OH)₂</button><button class="ex" type="button" data-f="H2SO4">H₂SO₄</button><button class="ex" type="button" data-f="C6H12O6">C₆H₁₂O₆</button><button class="ex" type="button" data-f="NaCl">NaCl</button></div>
+<div class="result" id="molarResult"></div>
+</div></section>
 
-  <h2>Tech stack</h2>
-  <ul>
-    <li>Next.js</li>
-    <li>TypeScript</li>
-    <li>Tailwind CSS</li>
-    <li>Static export (no server required)</li>
-  </ul>
+<section id="balancer"><h2 data-en="Equation Balancer" data-ar="موازنة المعادلات الكيميائية">Equation Balancer</h2>
+<p class="sub" data-en="A simple balancer for everyday equations. Use -&gt; or = between reactants and products." data-ar="موازِن بسيط للمعادلات اليومية. استخدم -&gt; أو = بين المتفاعلات والنواتج.">A simple balancer for everyday equations. Use -&gt; or = between reactants and products.</p>
+<div class="tool">
+<label for="equation" data-en="Chemical equation" data-ar="المعادلة الكيميائية">Chemical equation</label>
+<input type="text" id="equation" value="H2 + O2 -> H2O" placeholder="H2 + O2 -> H2O">
+<div class="row"><button class="go" id="balBtn" type="button" data-en="Balance" data-ar="وازِن">Balance</button>
+<button class="ex" type="button" data-eq="H2 + O2 -> H2O">H₂ + O₂ → H₂O</button><button class="ex" type="button" data-eq="CH4 + O2 -> CO2 + H2O">CH₄ + O₂ → CO₂ + H₂O</button><button class="ex" type="button" data-eq="Fe + O2 -> Fe2O3">Fe + O₂ → Fe₂O₃</button><button class="ex" type="button" data-eq="Ca(OH)2 + HCl -> CaCl2 + H2O">Ca(OH)₂ + HCl → CaCl₂ + H₂O</button></div>
+<div class="result" id="balResult"></div>
+</div></section>
 
-  <h2>Related links</h2>
-  <ul>
-    <li><a href="https://github.com/Kingdomofcyber1">GitHub profile</a></li>
-    <li><a href="https://github.com/Kingdomofcyber1/Kings-shop">Kings Shop</a> — repository</li>
-    <li><a href="https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase">This showcase repository</a></li>
-  </ul>
+<section id="solubility"><h2 data-en="Solubility Rules" data-ar="قواعد الذوبانية">Solubility Rules</h2>
+<p class="sub" data-en="Quick rules for whether common ionic compounds dissolve in water." data-ar="قواعد سريعة لمعرفة ما إذا كانت المركبات الأيونية الشائعة تذوب في الماء.">Quick rules for whether common ionic compounds dissolve in water.</p>
+<table><tr><th data-en="Compound type" data-ar="نوع المركب">Compound type</th><th data-en="Soluble?" data-ar="يذوب؟">Soluble?</th><th data-en="Exceptions" data-ar="الاستثناءات">Exceptions</th></tr>
+<tr><td data-en="Nitrates (NO₃⁻), acetates" data-ar="النترات (NO₃⁻) والأسيتات">Nitrates (NO₃⁻), acetates</td><td data-en="✅ Always soluble" data-ar="✅ تذوب دائمًا">✅ Always soluble</td><td>—</td></tr>
+<tr><td data-en="Sodium, potassium, ammonium salts" data-ar="أملاح الصوديوم والبوتاسيوم والأمونيوم">Sodium, potassium, ammonium salts</td><td data-en="✅ Soluble" data-ar="✅ تذوب">✅ Soluble</td><td>—</td></tr>
+<tr><td data-en="Chlorides (Cl⁻)" data-ar="الكلوريدات (Cl⁻)">Chlorides (Cl⁻)</td><td data-en="✅ Mostly soluble" data-ar="✅ تذوب غالبًا">✅ Mostly soluble</td><td>AgCl, PbCl₂, Hg₂Cl₂</td></tr>
+<tr><td data-en="Sulfates (SO₄²⁻)" data-ar="الكبريتات (SO₄²⁻)">Sulfates (SO₄²⁻)</td><td data-en="✅ Mostly soluble" data-ar="✅ تذوب غالبًا">✅ Mostly soluble</td><td>BaSO₄, PbSO₄, CaSO₄</td></tr>
+<tr><td data-en="Carbonates (CO₃²⁻), phosphates" data-ar="الكربونات (CO₃²⁻) والفوسفات">Carbonates (CO₃²⁻), phosphates</td><td data-en="❌ Mostly insoluble" data-ar="❌ لا تذوب غالبًا">❌ Mostly insoluble</td><td data-en="Na⁺, K⁺, NH₄⁺ salts" data-ar="أملاح Na⁺ وK⁺ وNH₄⁺">Na⁺, K⁺, NH₄⁺ salts</td></tr>
+<tr><td data-en="Hydroxides (OH⁻)" data-ar="الهيدروكسيدات (OH⁻)">Hydroxides (OH⁻)</td><td data-en="❌ Mostly insoluble" data-ar="❌ لا تذوب غالبًا">❌ Mostly insoluble</td><td>NaOH, KOH, Ca(OH)₂</td></tr>
+</table></section>
 
-  <footer>DeskScan Chemistry — a beginner, AI-assisted learning project. Showcase page hosted on GitHub Pages.</footer>
+<section id="acids"><h2 data-en="Acids & Bases" data-ar="الأحماض والقواعد">Acids &amp; Bases</h2>
+<p class="sub" data-en="Move the slider to explore the pH scale, then review common acids and bases." data-ar="حرّك المؤشر لاستكشاف مقياس الأس الهيدروجيني، ثم راجع الأحماض والقواعد الشائعة.">Move the slider to explore the pH scale, then review common acids and bases.</p>
+<div class="tool">
+<label for="ph" data-en="pH value" data-ar="قيمة الأس الهيدروجيني pH">pH value</label>
+<div class="phbar"></div>
+<input type="range" id="ph" min="0" max="14" step="0.1" value="7">
+<div class="result show" id="phResult"></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<article class="card"><div class="icon">🍋</div><h3 data-en="Common Acids" data-ar="أحماض شائعة">Common Acids</h3><p>HCl · H₂SO₄ · HNO₃ · CH₃COOH<br><span data-en="Donate H⁺ ions; pH below 7; taste sour (never taste lab chemicals!)." data-ar="تمنح أيونات H⁺؛ الأس الهيدروجيني أقل من 7؛ طعمها حامض (لا تتذوق مواد المعمل أبدًا!).">Donate H⁺ ions; pH below 7; taste sour (never taste lab chemicals!).</span></p></article>
+<article class="card"><div class="icon">🧼</div><h3 data-en="Common Bases" data-ar="قواعد شائعة">Common Bases</h3><p>NaOH · KOH · Ca(OH)₂ · NH₃<br><span data-en="Accept H⁺ / produce OH⁻; pH above 7; feel slippery." data-ar="تستقبل H⁺ / تنتج OH⁻؛ الأس الهيدروجيني أعلى من 7؛ ملمسها زلق.">Accept H⁺ / produce OH⁻; pH above 7; feel slippery.</span></p></article>
+<article class="card"><div class="icon">⚖️</div><h3 data-en="Neutralization" data-ar="التعادل">Neutralization</h3><p data-en="Acid + Base → Salt + Water. Example: HCl + NaOH → NaCl + H₂O." data-ar="حمض + قاعدة ← ملح + ماء. مثال: HCl + NaOH → NaCl + H₂O.">Acid + Base → Salt + Water. Example: HCl + NaOH → NaCl + H₂O.</p></article>
+</div></section>
+
+<section id="reference"><h2 data-en="Quick Reference" data-ar="مرجع سريع">Quick Reference</h2>
+<p class="sub" data-en="Handy tables for revision." data-ar="جداول مفيدة للمراجعة.">Handy tables for revision.</p>
+<div class="grid">
+<article class="card"><div class="icon">🧩</div><h3 data-en="Polyatomic Ions" data-ar="الأيونات متعددة الذرات">Polyatomic Ions</h3><p>NH₄⁺ · OH⁻ · NO₃⁻ · CO₃²⁻ · SO₄²⁻ · PO₄³⁻ · HCO₃⁻ · MnO₄⁻</p></article>
+<article class="card"><div class="icon">🔢</div><h3 data-en="Constants" data-ar="الثوابت">Constants</h3><p data-en="Avogadro: 6.022×10²³ mol⁻¹ · Molar gas volume (STP): 22.4 L/mol · R = 0.0821 L·atm/(mol·K)" data-ar="أفوجادرو: 6.022×10²³ مول⁻¹ · الحجم المولي للغاز (STP): 22.4 لتر/مول · R = 0.0821 لتر·ضغط جوي/(مول·كلفن)">Avogadro: 6.022×10²³ mol⁻¹ · Molar gas volume (STP): 22.4 L/mol · R = 0.0821 L·atm/(mol·K)</p></article>
+<article class="card"><div class="icon">📐</div><h3 data-en="Key Formulas" data-ar="صيغ مهمة">Key Formulas</h3><p data-en="Moles = mass ÷ molar mass · Concentration = moles ÷ volume (L) · pH = −log[H⁺]" data-ar="عدد المولات = الكتلة ÷ الكتلة المولية · التركيز = المولات ÷ الحجم (لتر) · pH = −log[H⁺]">Moles = mass ÷ molar mass · Concentration = moles ÷ volume (L) · pH = −log[H⁺]</p></article>
+</div></section>
+
+<section id="about"><h2 data-en="About DeskScan — Honestly" data-ar="عن DeskScan — بصراحة">About DeskScan — Honestly</h2>
+<div class="card"><p data-en="I am Ali Zahran, a third-year Special Chemistry student at Capital University (formerly Helwan University), founder of Kings Shop, and a beginner programmer. I built DeskScan Chemistry as a learning project with a lot of help from AI tools, so please double-check results against your textbook or teacher. Found a mistake? That is part of learning — thank you for checking!" data-ar="أنا علي زهران، طالب كيمياء خاصة بالفرقة الثالثة في جامعة العاصمة (جامعة حلوان سابقًا)، ومؤسس Kings Shop، ومبرمج مبتدئ. بنيت DeskScan للكيمياء كمشروع تعليمي بمساعدة كبيرة من أدوات الذكاء الاصطناعي، لذا يُرجى التحقق من النتائج من كتابك أو معلمك. وجدت خطأ؟ هذا جزء من التعلم — شكرًا لتحققك!">I am Ali Zahran, a third-year Special Chemistry student at Capital University (formerly Helwan University), founder of Kings Shop, and a beginner programmer. I built DeskScan Chemistry as a learning project with a lot of help from AI tools, so please double-check results against your textbook or teacher. Found a mistake? That is part of learning — thank you for checking!</p>
+<p style="margin-top:10px"><a href="https://github.com/Kingdomofcyber1" target="_blank" rel="noopener">GitHub — Kingdomofcyber1 ↗</a></p></div></section>
 </main>
+<footer><span data-en="🧪 DeskScan Chemistry by Ali Zahran — a beginner, AI-assisted learning project, hosted on GitHub Pages." data-ar="🧪 DeskScan للكيمياء بواسطة علي زهران — مشروع تعليمي لمبتدئ بمساعدة الذكاء الاصطناعي، مستضاف على GitHub Pages.">🧪 DeskScan Chemistry by Ali Zahran — a beginner, AI-assisted learning project, hosted on GitHub Pages.</span></footer>
+<script>
+var lang=localStorage.getItem('lang')||'en';
+function L(en,ar){return lang==='ar'?ar:en;}
+function setLang(l){lang=l;document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.dataset[l];});document.getElementById('langBtn').textContent=(l==='ar'?'English':'العربية');localStorage.setItem('lang',l);renderElements();updatePH();}
+document.getElementById('langBtn').addEventListener('click',function(){setLang(lang==='ar'?'en':'ar');});
+var themeBtn=document.getElementById('themeBtn');
+function setTheme(d){document.body.classList.toggle('dark',d);themeBtn.textContent=d?'☀️ Light Mode':'🌙 Dark Mode';localStorage.setItem('theme',d?'dark':'light');}
+themeBtn.addEventListener('click',function(){setTheme(!document.body.classList.contains('dark'));});
+setTheme(localStorage.getItem('theme')==='dark');
+var MASSES={H:1.008,He:4.003,Li:6.94,Be:9.012,B:10.81,C:12.011,N:14.007,O:15.999,F:18.998,Ne:20.18,Na:22.99,Mg:24.305,Al:26.982,Si:28.085,P:30.974,S:32.06,Cl:35.45,Ar:39.948,K:39.098,Ca:40.078,Cr:52.0,Mn:54.938,Fe:55.845,Co:58.933,Ni:58.693,Cu:63.546,Zn:65.38,Br:79.904,Ag:107.87,Sn:118.71,I:126.9,Ba:137.33,Au:196.97,Hg:200.59,Pb:207.2};
+var ELEMENTS=[[1,'H','Hydrogen','هيدروجين',1.008,'Nonmetal','لافلز'],[2,'He','Helium','هيليوم',4.003,'Noble gas','غاز نبيل'],[3,'Li','Lithium','ليثيوم',6.94,'Alkali metal','فلز قلوي'],[4,'Be','Beryllium','بيريليوم',9.012,'Alkaline earth metal','فلز قلوي ترابي'],[5,'B','Boron','بورون',10.81,'Metalloid','شبه فلز'],[6,'C','Carbon','كربون',12.011,'Nonmetal','لافلز'],[7,'N','Nitrogen','نيتروجين',14.007,'Nonmetal','لافلز'],[8,'O','Oxygen','أكسجين',15.999,'Nonmetal','لافلز'],[9,'F','Fluorine','فلور',18.998,'Halogen','هالوجين'],[10,'Ne','Neon','نيون',20.18,'Noble gas','غاز نبيل'],[11,'Na','Sodium','صوديوم',22.99,'Alkali metal','فلز قلوي'],[12,'Mg','Magnesium','مغنيسيوم',24.305,'Alkaline earth metal','فلز قلوي ترابي'],[13,'Al','Aluminium','ألومنيوم',26.982,'Metal','فلز'],[14,'Si','Silicon','سيليكون',28.085,'Metalloid','شبه فلز'],[15,'P','Phosphorus','فوسفور',30.974,'Nonmetal','لافلز'],[16,'S','Sulfur','كبريت',32.06,'Nonmetal','لافلز'],[17,'Cl','Chlorine','كلور',35.45,'Halogen','هالوجين'],[18,'Ar','Argon','أرجون',39.948,'Noble gas','غاز نبيل'],[19,'K','Potassium','بوتاسيوم',39.098,'Alkali metal','فلز قلوي'],[20,'Ca','Calcium','كالسيوم',40.078,'Alkaline earth metal','فلز قلوي ترابي']];
+function renderElements(){
+ var q=(document.getElementById('elSearch').value||'').trim().toLowerCase();var g=document.getElementById('elGrid');g.innerHTML='';
+ ELEMENTS.forEach(function(e){
+  var hay=(e[0]+' '+e[1]+' '+e[2]+' '+e[3]).toLowerCase();if(q&&hay.indexOf(q)===-1)return;
+  var b=document.createElement('button');b.type='button';b.className='el';
+  b.innerHTML='<div class="num">'+e[0]+'</div><div class="sym">'+e[1]+'</div><div class="nm">'+L(e[2],e[3])+'</div><div class="ms">'+e[4]+'</div>';
+  b.onclick=function(){document.querySelectorAll('.el').forEach(function(x){x.classList.remove('sel');});b.classList.add('sel');var d=document.getElementById('elDetail');d.className='result show';d.innerHTML='<div class="big">'+e[1]+' — '+L(e[2],e[3])+'</div><ul><li>'+L('Atomic number','العدد الذري')+': '+e[0]+'</li><li>'+L('Atomic mass','الكتلة الذرية')+': '+e[4]+' u</li><li>'+L('Category','التصنيف')+': '+L(e[5],e[6])+'</li></ul>';};
+  g.appendChild(b);
+ });
+ if(!g.children.length)g.innerHTML='<p>'+L('No element matches your search.','لا يوجد عنصر مطابق لبحثك.')+'</p>';
+}
+document.getElementById('elSearch').addEventListener('input',renderElements);
+function parseFormula(s){
+ s=s.replace(/\s+/g,'');var i=0;
+ function num(){var n='';while(i<s.length&&/[0-9]/.test(s[i]))n+=s[i++];return n?parseInt(n,10):1;}
+ function group(){
+  var counts={};
+  while(i<s.length&&s[i]!==')'){
+   if(s[i]==='('){i++;var inner=group();if(s[i]!==')')throw new Error('paren');i++;var m=num();for(var k in inner)counts[k]=(counts[k]||0)+inner[k]*m;}
+   else if(/[A-Z]/.test(s[i])){var sym=s[i++];if(i<s.length&&/[a-z]/.test(s[i]))sym+=s[i++];if(!(sym in MASSES))throw new Error(sym);counts[sym]=(counts[sym]||0)+num();}
+   else throw new Error(s[i]);
+  }
+  return counts;
+ }
+ var r=group();if(i!==s.length||!Object.keys(r).length)throw new Error('format');return r;
+}
+function pretty(f){return f.replace(/([A-Za-z)])([0-9]+)/g,'$1<sub>$2</sub>');}
+function calcMolar(){
+ var f=document.getElementById('formula').value.trim();var out=document.getElementById('molarResult');
+ try{
+  var c=parseFormula(f);var total=0;var lines='';
+  for(var sym in c){var part=c[sym]*MASSES[sym];total+=part;lines+='<li>'+sym+' × '+c[sym]+' = '+part.toFixed(3)+' g/mol</li>';}
+  out.className='result show';out.innerHTML='<div class="big">'+pretty(f)+' = '+total.toFixed(2)+' g/mol</div><ul>'+lines+'</ul>';
+ }catch(e){out.className='result show err';out.textContent=L('Please enter a valid formula, e.g. H2O or Ca(OH)2.','من فضلك أدخل صيغة صحيحة، مثل H2O أو Ca(OH)2.');}
+}
+document.getElementById('molarBtn').addEventListener('click',calcMolar);
+document.querySelectorAll('[data-f]').forEach(function(b){b.addEventListener('click',function(){document.getElementById('formula').value=b.dataset.f;calcMolar();});});
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function balance(){
+ var raw=document.getElementById('equation').value.trim();var out=document.getElementById('balResult');
+ try{
+  var sides=raw.split(/->|→|=/);if(sides.length!==2)throw new Error('sides');
+  var left=sides[0].split('+').map(function(x){return x.trim();}).filter(Boolean);
+  var right=sides[1].split('+').map(function(x){return x.trim();}).filter(Boolean);
+  var species=left.concat(right).map(function(sp){return sp.replace(/^[0-9]+/,'');});
+  var parsed=species.map(parseFormula);
+  var els=[];parsed.forEach(function(c){for(var k in c)if(els.indexOf(k)===-1)els.push(k);});
+  var rows=els.map(function(el){return parsed.map(function(c,idx){return (c[el]||0)*(idx<left.length?1:-1);});});
+  var n=species.length,m=rows.length,pivots=[],r=0;
+  for(var col=0;col<n&&r<m;col++){
+   var piv=-1;for(var i=r;i<m;i++)if(Math.abs(rows[i][col])>1e-9){piv=i;break;}
+   if(piv===-1)continue;
+   var tmp=rows[r];rows[r]=rows[piv];rows[piv]=tmp;
+   var d=rows[r][col];rows[r]=rows[r].map(function(v){return v/d;});
+   for(var i2=0;i2<m;i2++){if(i2!==r&&Math.abs(rows[i2][col])>1e-9){var f=rows[i2][col];rows[i2]=rows[i2].map(function(v,j){return v-f*rows[r][j];});}}
+   pivots.push(col);r++;
+  }
+  var free=[];for(var c2=0;c2<n;c2++)if(pivots.indexOf(c2)===-1)free.push(c2);
+  if(free.length!==1)throw new Error('free');
+  var sol=new Array(n).fill(0);sol[free[0]]=1;
+  pivots.forEach(function(col,row){sol[col]=-rows[row][free[0]];});
+  var mult=0;for(var k=1;k<=24;k++){if(sol.every(function(v){return Math.abs(v*k-Math.round(v*k))<1e-6;})){mult=k;break;}}
+  if(!mult)throw new Error('scale');
+  var ints=sol.map(function(v){return Math.round(v*mult);});
+  if(ints.some(function(v){return v<=0;}))throw new Error('sign');
+  var g=ints.reduce(gcd);ints=ints.map(function(v){return v/g;});
+  function side(list,off){return list.map(function(sp,idx){var c=ints[off+idx];return (c>1?c+' ':'')+pretty(sp);}).join(' + ');}
+  out.className='result show';out.innerHTML='<div class="big">'+side(species.slice(0,left.length),0)+' → '+side(species.slice(left.length),left.length)+'</div><p>'+L('Balanced! Atom counts now match on both sides.','تمت الموازنة! أعداد الذرات متساوية الآن في الطرفين.')+'</p>';
+ }catch(e){out.className='result show err';out.textContent=L('Sorry, this simple balancer could not balance that equation. Check the formulas and try a simpler equation.','عذرًا، لم يستطع هذا الموازِن البسيط موازنة تلك المعادلة. تحقق من الصيغ وجرّب معادلة أبسط.');}
+}
+document.getElementById('balBtn').addEventListener('click',balance);
+document.querySelectorAll('[data-eq]').forEach(function(b){b.addEventListener('click',function(){document.getElementById('equation').value=b.dataset.eq;balance();});});
+function updatePH(){
+ var v=parseFloat(document.getElementById('ph').value);var out=document.getElementById('phResult');
+ var kind,ex;
+ if(v<7){kind=L('Acidic','حمضي');ex=v<3?L('like lemon juice / stomach acid','مثل عصير الليمون / حمض المعدة'):L('like coffee or tomato juice','مثل القهوة أو عصير الطماطم');}
+ else if(v>7){kind=L('Basic (alkaline)','قاعدي');ex=v>11?L('like bleach / drain cleaner','مثل المبيض / منظف المصارف'):L('like baking soda or soap','مثل صودا الخبز أو الصابون');}
+ else{kind=L('Neutral','متعادل');ex=L('like pure water','مثل الماء النقي');}
+ out.innerHTML='<div class="big">pH = '+v.toFixed(1)+' — '+kind+'</div><p>'+ex+'</p>';
+}
+document.getElementById('ph').addEventListener('input',updatePH);
+setLang(lang);calcMolar();balance();
+</script>
 </body>
 </html>
