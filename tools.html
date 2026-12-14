@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeskScan — Kinetics & Electrochemistry Tools | أدوات الحركية والكيمياء الكهربية</title>
+<meta name="description" content="Original bilingual DeskScan study tools: chemical kinetics (rate law, first-order half-life, Arrhenius) and electrochemistry (cell potential, Nernst equation, Faraday's law).">
+<style>
+:root{--blue:#1565c0;--blue2:#0d47a1;--bg:#eef4fb;--card:#fff;--text:#17202a;--muted:#5b6b7c;--line:#d7e5f5;--shadow:0 8px 28px rgba(13,71,161,.13);--ok:#e8f5e9;--err:#fdecea}
+body.dark{--bg:#0d1622;--card:#162233;--text:#edf4fc;--muted:#a9bdd1;--line:#29425e;--shadow:0 8px 28px rgba(0,0,0,.35);--ok:#12351f;--err:#3d1a1a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--blue)}body.dark a{color:#82b9f5}:focus-visible{outline:3px solid #f9a825;outline-offset:2px}.chem{direction:ltr;unicode-bidi:isolate}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff}
+.nav{max-width:1140px;margin:auto;padding:13px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.brand{font-weight:800;color:#fff;text-decoration:none;margin-inline-end:auto}.nav a.link{color:#e3f0ff;text-decoration:none;font-weight:600}
+.btn{border:1px solid rgba(255,255,255,.65);background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:6px 13px;cursor:pointer;font-weight:700}
+main{max-width:1140px;margin:auto;padding:28px 20px 56px}h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 6px}h2{color:var(--blue2);margin:0 0 4px}body.dark h2{color:#82b9f5}.sub{color:var(--muted);margin:0 0 16px}
+section{margin-top:36px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tool,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.card p{color:var(--muted)}
+label{font-weight:700;display:block;margin:10px 0 5px}input{width:100%;padding:11px 13px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font-size:1rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.go{margin-top:14px;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:11px 22px;font-weight:800;cursor:pointer}
+.result{margin-top:14px;border-radius:12px;padding:14px 16px;background:var(--ok);display:none}.result.err{background:var(--err)}.result.show{display:block}.big{font-size:1.2rem;font-weight:800}
+details.pitfall{margin-top:12px;border:1.5px dashed #f9a825;border-radius:12px;padding:9px 13px;background:rgba(249,168,37,.08)}details summary{cursor:pointer;font-weight:800}details p{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:26px;border-top:1px solid var(--line)}
+@media(max-width:640px){.cols{grid-template-columns:1fr}main{padding:20px 14px 44px}}
+</style></head><body>
+<header><nav class="nav"><a class="brand" href="index.html">🧪 DeskScan Chemistry</a>
+<a class="link" href="index.html" data-en="← Main tools" data-ar="← الأدوات الرئيسية">← Main tools</a>
+<a class="link" href="#kinetics" data-en="Kinetics" data-ar="الحركية">Kinetics</a>
+<a class="link" href="#electro" data-en="Electrochemistry" data-ar="الكيمياء الكهربية">Electrochemistry</a>
+<button class="btn" id="langBtn" type="button">العربية</button><button class="btn" id="themeBtn" type="button">🌙 Dark Mode</button></nav></header>
+<main>
+<h1 data-en="⏱️ Kinetics & ⚡ Electrochemistry" data-ar="⏱️ الحركية و⚡ الكيمياء الكهربية">⏱️ Kinetics &amp; ⚡ Electrochemistry</h1>
+<p class="sub" data-en="Original bilingual study tools and summaries by Ali Zahran (beginner, AI-assisted). Verify results against your textbook or teacher." data-ar="أدوات وملخصات مذاكرة أصلية ثنائية اللغة بواسطة علي زهران (مبتدئ، بمساعدة الذكاء الاصطناعي). تحقق من النتائج من كتابك أو معلمك.">Original bilingual study tools and summaries by Ali Zahran (beginner, AI-assisted). Verify results against your textbook or teacher.</p>
+
+<section id="kinetics"><h2 data-en="Chemical Kinetics" data-ar="الحركية الكيميائية">Chemical Kinetics</h2>
+<p class="sub" data-en="How fast reactions go — and what changes the speed." data-ar="مدى سرعة التفاعلات — وما الذي يغيّر السرعة.">How fast reactions go — and what changes the speed.</p>
+<div class="grid">
+<div class="tool"><h3 data-en="Rate Law: rate = k[A]ᵐ[B]ⁿ" data-ar="قانون السرعة: rate = k[A]ᵐ[B]ⁿ">Rate Law: rate = k[A]ᵐ[B]ⁿ</h3>
+<div class="cols"><div><label for="rk">k</label><input id="rk" class="chem" dir="ltr" value="0.02"></div><div><label for="ra">[A] (mol/L)</label><input id="ra" class="chem" dir="ltr" value="0.5"></div>
+<div><label for="rm">Order m</label><input id="rm" class="chem" dir="ltr" value="1"></div><div><label for="rb">[B] (mol/L)</label><input id="rb" class="chem" dir="ltr" value="0.2"></div>
+<div><label for="rn">Order n</label><input id="rn" class="chem" dir="ltr" value="2"></div></div>
+<button class="go" id="rateBtn" type="button" data-en="Calculate rate" data-ar="احسب السرعة">Calculate rate</button><div class="result" id="rateResult" aria-live="polite"></div>
+<details class="pitfall"><summary data-en="⚠️ Pitfall" data-ar="⚠️ خطأ شائع">⚠️ Pitfall</summary><p data-en="Reaction order comes from experiment, not from stoichiometric coefficients (except for elementary steps)." data-ar="رتبة التفاعل تأتي من التجربة، لا من المعاملات الستوكيومترية (عدا الخطوات الأولية).">Reaction order comes from experiment, not from stoichiometric coefficients (except for elementary steps).</p></details></div>
+<div class="tool"><h3 data-en="First-Order Decay & Half-Life" data-ar="التفكك من الرتبة الأولى وعمر النصف">First-Order Decay &amp; Half-Life</h3>
+<p class="sub chem" dir="ltr">ln[A] = ln[A]₀ − kt · t½ = ln2 / k</p>
+<div class="cols"><div><label for="fk">k (1/time)</label><input id="fk" class="chem" dir="ltr" value="0.05"></div><div><label for="ft">t</label><input id="ft" class="chem" dir="ltr" value="10"></div>
+<div><label for="fa0">[A]₀</label><input id="fa0" class="chem" dir="ltr" value="1.0"></div></div>
+<button class="go" id="firstBtn" type="button" data-en="Calculate" data-ar="احسب">Calculate</button><div class="result" id="firstResult" aria-live="polite"></div></div>
+<div class="tool"><h3 data-en="Arrhenius: k = A·e^(−Ea/RT)" data-ar="أرهينيوس: k = A·e^(−Ea/RT)">Arrhenius: k = A·e^(−Ea/RT)</h3>
+<div class="cols"><div><label for="aa">A (same units as k)</label><input id="aa" class="chem" dir="ltr" value="1e10"></div><div><label for="ea">Ea (J/mol)</label><input id="ea" class="chem" dir="ltr" value="50000"></div>
+<div><label for="temp">T (K)</label><input id="temp" class="chem" dir="ltr" value="298"></div></div>
+<button class="go" id="arrBtn" type="button" data-en="Calculate k" data-ar="احسب k">Calculate k</button><div class="result" id="arrResult" aria-live="polite"></div>
+<details class="pitfall"><summary data-en="⚠️ Units" data-ar="⚠️ الوحدات">⚠️ Units</summary><p data-en="Use T in kelvin and Ea in J/mol with R = 8.314 J/(mol·K). A catalyst lowers Ea; it does not change ΔH." data-ar="استخدم T بالكلفن وEa بالجول/مول مع R = 8.314 J/(mol·K). المحفز يخفض Ea؛ ولا يغيّر ΔH.">Use T in kelvin and Ea in J/mol with R = 8.314 J/(mol·K). A catalyst lowers Ea; it does not change ΔH.</p></details></div>
+<article class="card"><h3 data-en="📌 Original Summary" data-ar="📌 ملخص أصلي">📌 Original Summary</h3><p data-en="Rate usually rises with concentration, temperature, and surface area. A catalyst gives an alternative path with lower activation energy and is regenerated. Overall order = m + n. For first-order reactions, half-life is constant and independent of starting concentration." data-ar="السرعة تزداد عادة مع التركيز والحرارة ومساحة السطح. المحفز يوفر مسارًا بديلًا بطاقة تنشيط أقل ويتجدد. الرتبة الكلية = m + n. ولتفاعلات الرتبة الأولى عمر النصف ثابت ولا يعتمد على التركيز الابتدائي.">Rate usually rises with concentration, temperature, and surface area. A catalyst gives an alternative path with lower activation energy and is regenerated. Overall order = m + n. For first-order reactions, half-life is constant and independent of starting concentration.</p></article>
+</div></section>
+
+<section id="electro"><h2 data-en="Electrochemistry" data-ar="الكيمياء الكهربية">Electrochemistry</h2>
+<p class="sub" data-en="Cells, potentials, and electrolysis calculations." data-ar="الخلايا والجهود وحسابات التحليل الكهربي.">Cells, potentials, and electrolysis calculations.</p>
+<div class="grid">
+<div class="tool"><h3 data-en="Cell Potential: E°cell = E°cathode − E°anode" data-ar="جهد الخلية: E°cell = E°cathode − E°anode">Cell Potential: E°cell = E°cathode − E°anode</h3>
+<div class="cols"><div><label for="ecat">E° cathode (V)</label><input id="ecat" class="chem" dir="ltr" value="0.34"></div><div><label for="ean">E° anode (V)</label><input id="ean" class="chem" dir="ltr" value="-0.76"></div></div>
+<button class="go" id="cellBtn" type="button" data-en="Calculate E°cell" data-ar="احسب E°cell">Calculate E°cell</button><div class="result" id="cellResult" aria-live="polite"></div>
+<p class="sub" data-en="Example: Cu²⁺/Cu = +0.34 V, Zn²⁺/Zn = −0.76 V → Daniell cell ≈ +1.10 V." data-ar="مثال: Cu²⁺/Cu = +0.34 V، Zn²⁺/Zn = −0.76 V ← خلية دانيال ≈ +1.10 V.">Example: Cu²⁺/Cu = +0.34 V, Zn²⁺/Zn = −0.76 V → Daniell cell ≈ +1.10 V.</p></div>
+<div class="tool"><h3 data-en="Nernst Equation" data-ar="معادلة نرنست">Nernst Equation</h3>
+<p class="sub chem" dir="ltr">E = E° − (RT/nF)·ln Q</p>
+<div class="cols"><div><label for="ne0">E° (V)</label><input id="ne0" class="chem" dir="ltr" value="1.10"></div><div><label for="nn">n (electrons)</label><input id="nn" class="chem" dir="ltr" value="2"></div>
+<div><label for="nq">Q</label><input id="nq" class="chem" dir="ltr" value="0.01"></div><div><label for="nt">T (K)</label><input id="nt" class="chem" dir="ltr" value="298"></div></div>
+<button class="go" id="nernstBtn" type="button" data-en="Calculate E" data-ar="احسب E">Calculate E</button><div class="result" id="nernstResult" aria-live="polite"></div></div>
+<div class="tool"><h3 data-en="Faraday's Law (Electrolysis)" data-ar="قانون فاراداي (التحليل الكهربي)">Faraday's Law (Electrolysis)</h3>
+<p class="sub chem" dir="ltr">Q = I·t · m = Q·M / (n·F), F = 96485 C/mol</p>
+<div class="cols"><div><label for="fi">Current I (A)</label><input id="fi" class="chem" dir="ltr" value="2"></div><div><label for="ft2">Time t (s)</label><input id="ft2" class="chem" dir="ltr" value="3600"></div>
+<div><label for="fm">Molar mass M (g/mol)</label><input id="fm" class="chem" dir="ltr" value="63.55"></div><div><label for="fn">n (electrons)</label><input id="fn" class="chem" dir="ltr" value="2"></div></div>
+<button class="go" id="farBtn" type="button" data-en="Calculate mass" data-ar="احسب الكتلة">Calculate mass</button><div class="result" id="farResult" aria-live="polite"></div></div>
+<article class="card"><h3 data-en="📌 Original Summary" data-ar="📌 ملخص أصلي">📌 Original Summary</h3><p data-en="Oxidation happens at the anode, reduction at the cathode (An Ox, Red Cat) in both galvanic and electrolytic cells. In a galvanic cell the anode is negative; in electrolysis it is positive. Positive E°cell means the reaction is spontaneous under standard conditions." data-ar="الأكسدة تحدث عند الأنود، والاختزال عند الكاثود في الخلايا الجلفانية والتحليلية معًا. في الخلية الجلفانية الأنود سالب؛ وفي التحليل الكهربي موجب. E°cell الموجب يعني أن التفاعل تلقائي في الظروف القياسية.">Oxidation happens at the anode, reduction at the cathode (An Ox, Red Cat) in both galvanic and electrolytic cells. In a galvanic cell the anode is negative; in electrolysis it is positive. Positive E°cell means the reaction is spontaneous under standard conditions.</p></article>
+</div></section>
+</main>
+<footer><span data-en="🧪 DeskScan Chemistry by Ali Zahran — original study summaries, beginner & AI-assisted." data-ar="🧪 DeskScan للكيمياء بواسطة علي زهران — ملخصات مذاكرة أصلية، مبتدئ وبمساعدة الذكاء الاصطناعي.">🧪 DeskScan Chemistry by Ali Zahran — original study summaries, beginner &amp; AI-assisted.</span></footer>
+<script>
+var store={get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+var lang=store.get('lang')||'en';function L(en,ar){return lang==='ar'?ar:en;}
+function sig(v,n){return parseFloat(v.toPrecision(n||4)).toString();}
+function v(id){return parseFloat(document.getElementById(id).value);}
+function show(id,html,err){var o=document.getElementById(id);o.className='result show'+(err?' err':'');o.innerHTML=html;}
+function bad(id){show(id,L('Please enter valid positive numbers.','من فضلك أدخل أرقامًا موجبة صحيحة.'),true);}
+document.getElementById('rateBtn').onclick=function(){var k=v('rk'),a=v('ra'),m=v('rm'),b=v('rb'),n=v('rn');if([k,a,b].some(function(x){return !(x>=0);})||isNaN(m)||isNaN(n))return bad('rateResult');var rate=k*Math.pow(a,m)*Math.pow(b,n);show('rateResult','<div class="big chem" dir="ltr">rate = '+sig(rate)+' mol/(L·time)</div><p>'+L('Overall order','الرتبة الكلية')+' = '+sig(m+n,3)+'</p>');};
+document.getElementById('firstBtn').onclick=function(){var k=v('fk'),t=v('ft'),a0=v('fa0');if(!(k>0)||!(t>=0)||!(a0>0))return bad('firstResult');var a=a0*Math.exp(-k*t);show('firstResult','<div class="big chem" dir="ltr">[A] = '+sig(a)+'</div><p>'+L('Half-life','عمر النصف')+' t½ = '+sig(Math.LN2/k)+' · '+L('remaining','المتبقي')+' = '+sig(a/a0*100,3)+'%</p>');};
+document.getElementById('arrBtn').onclick=function(){var A=v('aa'),ea=v('ea'),T=v('temp');if(!(A>0)||!(ea>=0)||!(T>0))return bad('arrResult');var k=A*Math.exp(-ea/(8.314*T));show('arrResult','<div class="big chem" dir="ltr">k = '+k.toExponential(3)+'</div>');};
+document.getElementById('cellBtn').onclick=function(){var c=v('ecat'),a=v('ean');if(isNaN(c)||isNaN(a))return bad('cellResult');var e=c-a;show('cellResult','<div class="big chem" dir="ltr">E°cell = '+sig(e,3)+' V</div><p>'+(e>0?L('Positive → spontaneous under standard conditions.','موجب ← تلقائي في الظروف القياسية.'):L('Not spontaneous as written under standard conditions.','غير تلقائي كما هو مكتوب في الظروف القياسية.'))+'</p>');};
+document.getElementById('nernstBtn').onclick=function(){var e0=v('ne0'),n=v('nn'),q=v('nq'),T=v('nt');if(isNaN(e0)||!(n>0)||!(q>0)||!(T>0))return bad('nernstResult');var e=e0-(8.314*T/(n*96485))*Math.log(q);show('nernstResult','<div class="big chem" dir="ltr">E = '+sig(e)+' V</div>');};
+document.getElementById('farBtn').onclick=function(){var i=v('fi'),t=v('ft2'),M=v('fm'),n=v('fn');if([i,t,M,n].some(function(x){return !(x>0);}))return bad('farResult');var Q=i*t,m=Q*M/(n*96485);show('farResult','<div class="big chem" dir="ltr">m = '+sig(m)+' g</div><p class="chem" dir="ltr">Q = '+sig(Q)+' C · n(e⁻) = '+sig(Q/96485)+' mol</p>');};
+function setLang(l){lang=l;document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.dataset[l];});document.getElementById('langBtn').textContent=(l==='ar'?'English':'العربية');store.set('lang',l);}
+document.getElementById('langBtn').onclick=function(){setLang(lang==='ar'?'en':'ar');};
+var themeBtn=document.getElementById('themeBtn');
+function setTheme(d){document.body.classList.toggle('dark',d);themeBtn.textContent=d?'☀️ Light Mode':'🌙 Dark Mode';store.set('theme',d?'dark':'light');}
+themeBtn.onclick=function(){setTheme(!document.body.classList.contains('dark'));};
+setTheme(store.get('theme')==='dark');setLang(lang);
+['rateBtn','firstBtn','arrBtn','cellBtn','nernstBtn','farBtn'].forEach(function(id){document.getElementById(id).click();});
+</script></body></html>
