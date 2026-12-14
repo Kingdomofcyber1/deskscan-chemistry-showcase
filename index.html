@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeskScan Chemistry — Showcase</title>
+<meta name="description" content="DeskScan Chemistry: a beginner-built, AI-assisted offline desktop study tool for chemistry.">
+<style>
+  :root{color-scheme:light dark;--bg:#f6f8fa;--card:#ffffff;--ink:#1f2328;--muted:#59636e;--line:#d1d9e0;--accent:#0969da}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#151b23;--ink:#e6edf3;--muted:#9aa7b4;--line:#30363d;--accent:#58a6ff}}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  main{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:2.2rem;margin:0 0 8px} h2{margin:40px 0 12px;font-size:1.35rem}
+  .tagline{font-size:1.15rem;color:var(--muted);margin:0 0 20px}
+  .badges span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:0 6px 8px 0;font-size:.85rem;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{margin:0 0 6px;font-size:1.02rem} .card p{margin:0;color:var(--muted);font-size:.95rem}
+  a{color:var(--accent)} ul{padding-left:20px} footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+  .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px}
+</style>
+</head>
+<body>
+<main>
+  <h1>🧪 DeskScan Chemistry</h1>
+  <p class="tagline">A small offline desktop app for studying chemistry — the periodic table, equations, molar mass, solubility, and acids &amp; bases.</p>
+  <p class="badges"><span>Offline desktop app</span><span>English / Arabic</span><span>118 elements</span><span>4 themes</span><span>Beginner project</span></p>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Periodic table</h3><p>All 118 elements, with search and filters.</p></div>
+    <div class="card"><h3>Equation balancer</h3><p>Balances chemical equations, with step-by-step explanations.</p></div>
+    <div class="card"><h3>Molar mass calculator</h3><p>Works out the molar mass of a formula.</p></div>
+    <div class="card"><h3>Solubility rules</h3><p>A quick reference for common solubility rules.</p></div>
+    <div class="card"><h3>Acids &amp; bases</h3><p>Reference material for acids, bases, and pH.</p></div>
+    <div class="card"><h3>Practice &amp; search</h3><p>Practice questions, plus search across the app.</p></div>
+  </div>
+
+  <h2>About this project — honestly</h2>
+  <div class="note">
+    <p>I am a beginner learning programming, and I built DeskScan Chemistry with a lot of help from AI tools. It is a learning project, not a polished commercial product: expect rough edges, and please double-check any chemistry result against your textbook or teacher before relying on it.</p>
+    <p>This page is only a showcase. The app itself runs offline on the desktop; there is no account, no tracking, and nothing to install from this page. Screenshots are still to come.</p>
+  </div>
+
+  <h2>Project notes</h2>
+  <ul>
+    <li>Works fully offline — no internet connection needed.</li>
+    <li>Interface in English and Arabic, with 4 color themes.</li>
+    <li>The app logic is covered by 23 automated tests.</li>
+    <li>Built as a study aid: verify important results independently.</li>
+  </ul>
+
+  <h2>Related projects</h2>
+  <ul>
+    <li><a href="https://github.com/Kingdomofcyber1/deskscan">DeskScan</a> — the main desktop app</li>
+    <li><a href="https://github.com/Kingdomofcyber1/deskscan-physics">DeskScan Physics</a> — physics companion</li>
+    <li><a href="https://github.com/Kingdomofcyber1/deskscan-chemistry-showcase">This showcase repository</a></li>
+  </ul>
+
+  <footer>DeskScan Chemistry — a beginner, AI-assisted learning project. Showcase page hosted on GitHub Pages.</footer>
+</main>
+</body>
+</html>
