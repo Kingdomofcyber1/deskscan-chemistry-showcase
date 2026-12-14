@@ -42,3 +42,10 @@ Open `index.html` in any modern browser, or serve the folder with any static fil
 I am still learning programming and documenting the journey honestly — including AI assistance. No private data, credentials, or customer/supplier information is published in this repository.
 
 Related: [GitHub profile](https://github.com/Kingdomofcyber1) · [Kings Shop](https://github.com/Kingdomofcyber1/Kings-shop) · [Electrochemistry study materials](https://github.com/Kingdomofcyber1/electrochem)
+
+## More study pages
+
+- ⏱️⚡ [Kinetics & Electrochemistry tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/tools.html) — rate law, half-life, Arrhenius, cell potential, Nernst, Faraday
+- 📚 [Subject study tools](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/subjects.html) — spectrophotometry, stereochemistry, transition elements, physical organic, micro analysis, biochemistry, catalysis, nanomaterials, cement, practical physical chemistry, plus flashcards/quiz
+
+All summaries are original, written from generic subject topics. No private course files or personal data are published here.
