@@ -1,38 +1,44 @@
-# DeskScan Chemistry — Showcase
+# DeskScan Chemistry 🧪
 
-A clean public showcase of **DeskScan Chemistry**, a chemistry study-tools project by **Ali Zahran**.
+**Live website:** https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/
 
-> This repository is a showcase only. The full source remains private while its older history is cleaned, so no private code, credentials, or personal data are published here.
+A free bilingual (Arabic/English) chemistry study website by **Ali Zahran** — a third-year Special Chemistry student at Capital University (formerly Helwan University), founder of Kings Shop, and a beginner programmer building with AI assistance.
 
-## What DeskScan includes
+## Features
 
-- **Periodic table** — browse elements and view element details
-- **Equation balancer** — balance chemical equations with visible steps
-- **Molar-mass calculator** — calculate formula mass with a component breakdown
-- **Solubility reference** — explore solubility rules and common compounds
-- **Acids and bases** — reference material and related study tools
-- **Reference tables** — quick chemistry tables for revision
+- ⚛️ **Periodic table** — all 118 elements, searchable (English/Arabic name, symbol, atomic number) and filterable by category, with element details
+- ⚖️ **Molar mass & percent composition** — parentheses, square brackets, and hydrates (e.g. `CuSO4·5H2O`), with significant-figure rounding
+- 🔁 **Equation balancer** — everyday equations with an atom-count check
+- 🧮 **Study calculators** — dilution (`M1V1 = M2V2`), moles ↔ mass ↔ particles, limiting reagent & percent yield
+- 🍋 **pH, acids & bases** — interactive pH slider and pH calculator from `[H+]`
+- 💧 **Solubility** — cation/anion checker plus general rules table
+- 🧩 **Common ions & compounds** — quick reference tables
+- 🃏 **Flashcards & quiz** — flip cards, shuffle, scored quiz (keyboard 1–4 supported)
+- 🤖 **AI study prompt builder** — copy a ready-made tutor prompt (always verify AI answers)
+- 🌐 Arabic (RTL) / English toggle, 🌙 Dark Mode, responsive and keyboard-accessible
+
+## Accuracy notes
+
+DeskScan is a learning project. Atomic weights are standard values (approximate for synthetic elements); pH formulas assume dilute aqueous solutions near 25 °C; solubility rules are qualitative guides. Always verify results against your textbook or teacher before assessed work.
 
 ## Built with
 
-- Next.js (App Router)
-- TypeScript
-- Tailwind CSS
+- Plain HTML, CSS, and JavaScript in a single `index.html` — no build step, no backend, no APIs
+- Hosted on GitHub Pages
 
-The project is designed as a static, study-focused web app.
+## Run locally
+
+Open `index.html` in any modern browser, or serve the folder with any static file server.
+
+## Roadmap
+
+- [ ] Add screenshots to this README
+- [ ] More quiz questions and flashcards per topic
+- [ ] Oxidation-state and naming practice
+- [ ] Accessibility and mobile testing pass
 
 ## About the builder
 
-I am a third-year Special Chemistry student in the Faculty of Science at Capital University (formerly Helwan University) in Egypt, the founder of Kings Shop, and a beginner programmer building practical projects with AI assistance.
+I am still learning programming and documenting the journey honestly — including AI assistance. No private data, credentials, or customer/supplier information is published in this repository.
 
-DeskScan is a learning project. I am still learning, so chemistry results should always be checked against a trusted textbook or course material before use in assessed work.
-
-## Related work
-
-- [GitHub profile](https://github.com/Kingdomofcyber1)
-- [Kings Shop](https://github.com/Kingdomofcyber1/Kings-shop)
-- [Electrochemistry study materials](https://github.com/Kingdomofcyber1/electrochem)
-
-## Status
-
-Showcase published December 2026. A clean public source release will be considered after the private repository history has been reviewed and cleaned.
+Related: [GitHub profile](https://github.com/Kingdomofcyber1) · [Kings Shop](https://github.com/Kingdomofcyber1/Kings-shop) · [Electrochemistry study materials](https://github.com/Kingdomofcyber1/electrochem)
