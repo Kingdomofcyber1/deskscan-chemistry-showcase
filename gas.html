@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeskScan Chemistry — Gas Laws & Thermodynamics | قوانين الغازات والديناميكا الحرارية</title>
+<meta name="description" content="Bilingual Arabic/English gas laws and thermodynamics calculators by Ali Zahran. Original study tools, beginner and AI-assisted.">
+<style>
+:root{--blue:#1565c0;--blue2:#0d47a1;--bg:#eef4fb;--card:#fff;--text:#17202a;--muted:#546e7a;--accent:#f9a825}
+body.dark{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+header{background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:clamp(1.5rem,4vw,2.3rem)}header p{margin:6px 0 0;opacity:.92}
+nav{position:sticky;top:0;background:var(--blue2);padding:10px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;z-index:10}
+nav a,nav button{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:600;cursor:pointer;font-size:.95rem}
+nav a:hover,nav button:hover{background:rgba(255,255,255,.3)}
+main{max-width:1000px;margin:auto;padding:22px 16px 40px}
+section{background:var(--card);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 4px 18px rgba(13,71,161,.10)}
+h2{margin-top:0;color:var(--blue)}body.dark h2{color:#7db3f5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{border:1px solid #cfd8dc;border-radius:12px;padding:16px}body.dark .card{border-color:#334155}
+label{display:block;font-weight:600;margin-top:8px}
+input,select{width:100%;padding:10px;border:1px solid #b0bec5;border-radius:9px;background:var(--card);color:var(--text);font-size:1rem;direction:ltr;text-align:left}
+button.calc{margin-top:14px;background:var(--blue);color:#fff;border:0;padding:11px 22px;border-radius:999px;font-weight:700;cursor:pointer}
+.result{display:none;margin-top:14px;background:#e3f2fd;border-inline-start:5px solid var(--blue);padding:14px;border-radius:10px;direction:ltr;text-align:left}
+body.dark .result{background:#12325e}.result.show{display:block}
+.formula{direction:ltr;unicode-bidi:isolate;font-weight:700;color:var(--blue)}body.dark .formula{color:#7db3f5}
+.flash{cursor:pointer;text-align:center;min-height:110px;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.opt{display:block;width:100%;text-align:start;margin:8px 0;padding:11px;border-radius:10px;border:1px solid #b0bec5;background:var(--card);color:var(--text);cursor:pointer;font-size:1rem}
+.opt.correct{background:#c8e6c9}.opt.wrong{background:#ffcdd2}body.dark .opt.correct{background:#1b5e20}body.dark .opt.wrong{background:#7f1d1d}
+footer{text-align:center;color:var(--muted);padding:24px}footer a{color:var(--blue)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<h1>🌡️ <span data-en="Gas Laws & Thermodynamics" data-ar="قوانين الغازات والديناميكا الحرارية">Gas Laws & Thermodynamics</span></h1>
+<p data-en="Original bilingual study tools by Ali Zahran — beginner programmer, AI-assisted. Always verify with your course." data-ar="أدوات مذاكرة أصلية بالعربية والإنجليزية من علي زهران — مبرمج مبتدئ بمساعدة الذكاء الاصطناعي. تحقق دائمًا من مقررك.">Original bilingual study tools by Ali Zahran — beginner programmer, AI-assisted. Always verify with your course.</p>
+</header>
+<nav aria-label="Main">
+<a href="index.html" data-en="🧪 DeskScan Home" data-ar="🧪 رئيسية DeskScan">🧪 DeskScan Home</a>
+<a href="tools.html" data-en="⚗️ Kinetics & Electrochem" data-ar="⚗️ الحركية والكهروكيمياء">⚗️ Kinetics & Electrochem</a>
+<a href="subjects.html" data-en="📚 Subjects" data-ar="📚 المواد">📚 Subjects</a>
+<a href="#ideal" data-en="Ideal Gas" data-ar="الغاز المثالي">Ideal Gas</a>
+<a href="#gibbs" data-en="Gibbs Energy" data-ar="طاقة جيبس">Gibbs Energy</a>
+<a href="#quiz" data-en="Quiz" data-ar="اختبار">Quiz</a>
+<button id="langBtn" type="button">العربية</button>
+<button id="themeBtn" type="button">🌙</button>
+</nav>
+<main id="main">
+<section id="ideal">
+<h2 data-en="Ideal gas law: PV = nRT" data-ar="قانون الغاز المثالي: PV = nRT">Ideal gas law: PV = nRT</h2>
+<p data-en="Use T in kelvin. R = 0.082057 L·atm/(mol·K) when P is in atm and V in litres." data-ar="استخدم درجة الحرارة بالكلفن. R = 0.082057 L·atm/(mol·K) عندما يكون الضغط بالضغط الجوي والحجم باللتر.">Use T in kelvin. R = 0.082057 L·atm/(mol·K) when P is in atm and V in litres.</p>
+<div class="grid">
+<div><label for="gN">n (mol)</label><input id="gN" type="number" step="any" value="1"></div>
+<div><label for="gT">T (K)</label><input id="gT" type="number" step="any" value="273.15"></div>
+<div><label for="gP">P (atm)</label><input id="gP" type="number" step="any" value="1"></div>
+</div>
+<button class="calc" id="gasBtn" type="button" data-en="Calculate volume V" data-ar="احسب الحجم V">Calculate volume V</button>
+<div class="result" id="gasResult" aria-live="polite"></div>
+</section>
+<section>
+<h2 data-en="Combined gas law & Dalton's law" data-ar="القانون العام للغازات وقانون دالتون">Combined gas law & Dalton's law</h2>
+<p><span class="formula">P₁V₁/T₁ = P₂V₂/T₂</span> · <span class="formula">P<sub>total</sub> = P₁ + P₂ + …</span></p>
+<div class="grid">
+<div><label for="cP1">P₁</label><input id="cP1" type="number" step="any" value="1"></div>
+<div><label for="cV1">V₁</label><input id="cV1" type="number" step="any" value="2"></div>
+<div><label for="cT1">T₁ (K)</label><input id="cT1" type="number" step="any" value="300"></div>
+<div><label for="cP2">P₂</label><input id="cP2" type="number" step="any" value="2"></div>
+<div><label for="cT2">T₂ (K)</label><input id="cT2" type="number" step="any" value="600"></div>
+</div>
+<button class="calc" id="combBtn" type="button" data-en="Calculate V₂" data-ar="احسب V₂">Calculate V₂</button>
+<div class="result" id="combResult" aria-live="polite"></div>
+</section>
+<section id="gibbs">
+<h2 data-en="Gibbs free energy: ΔG = ΔH − TΔS" data-ar="طاقة جيبس الحرة: ΔG = ΔH − TΔS">Gibbs free energy: ΔG = ΔH − TΔS</h2>
+<p data-en="ΔG &lt; 0 means spontaneous under the stated conditions; ΔG &gt; 0 means non-spontaneous; ΔG = 0 is equilibrium. Watch units: ΔS is often J/(mol·K), ΔH kJ/mol." data-ar="ΔG &lt; 0 تعني تلقائيًا في الظروف المذكورة؛ ΔG &gt; 0 غير تلقائي؛ ΔG = 0 اتزان. انتبه للوحدات: ΔS غالبًا J/(mol·K) وΔH بوحدة kJ/mol.">ΔG &lt; 0 means spontaneous under the stated conditions; ΔG &gt; 0 means non-spontaneous; ΔG = 0 is equilibrium. Watch units: ΔS is often J/(mol·K), ΔH kJ/mol.</p>
+<div class="grid">
+<div><label for="dH">ΔH (kJ/mol)</label><input id="dH" type="number" step="any" value="-100"></div>
+<div><label for="dS">ΔS (J/(mol·K))</label><input id="dS" type="number" step="any" value="-100"></div>
+<div><label for="gibT">T (K)</label><input id="gibT" type="number" step="any" value="298"></div>
+</div>
+<button class="calc" id="gibBtn" type="button" data-en="Calculate ΔG" data-ar="احسب ΔG">Calculate ΔG</button>
+<div class="result" id="gibResult" aria-live="polite"></div>
+</section>
+<section>
+<h2 data-en="Calorimetry: q = mcΔT" data-ar="قياس الحرارة: q = mcΔT">Calorimetry: q = mcΔT</h2>
+<div class="grid">
+<div><label for="qM" data-en="Mass m (g)" data-ar="الكتلة m (g)">Mass m (g)</label><input id="qM" type="number" step="any" value="100"></div>
+<div><label for="qC">c (J/(g·°C))</label><input id="qC" type="number" step="any" value="4.184"></div>
+<div><label for="qDT">ΔT (°C)</label><input id="qDT" type="number" step="any" value="10"></div>
+</div>
+<button class="calc" id="qBtn" type="button" data-en="Calculate q" data-ar="احسب q">Calculate q</button>
+<div class="result" id="qResult" aria-live="polite"></div>
+</section>
+<section>
+<h2 data-en="Flashcards (tap to flip)" data-ar="بطاقات تعليمية (اضغط للقلب)">Flashcards (tap to flip)</h2>
+<div class="grid" id="flashGrid"></div>
+</section>
+<section id="quiz">
+<h2 data-en="Quick quiz" data-ar="اختبار سريع">Quick quiz</h2>
+<div id="quizBox"></div>
+<p id="quizScore" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+<p data-en="Built by Ali Zahran, third-year Special Chemistry student — beginner programmer building with AI. Original summaries only; no private course material." data-ar="من إعداد علي زهران، طالب الفرقة الثالثة كيمياء خاصة — مبرمج مبتدئ يبني بمساعدة الذكاء الاصطناعي. ملخصات أصلية فقط؛ لا مواد خاصة.">Built by Ali Zahran, third-year Special Chemistry student — beginner programmer building with AI. Original summaries only; no private course material.</p>
+</footer>
+<script>
+let lang='en';try{lang=localStorage.getItem('deskscan-lang')||'en'}catch(e){}
+const T={en:{invalid:'Please enter valid non-zero numbers (T in kelvin).',spont:'spontaneous',nonspont:'non-spontaneous',equil:'at equilibrium',score:'Score'},ar:{invalid:'أدخل أرقامًا صحيحة غير صفرية (T بالكلفن).',spont:'تلقائي',nonspont:'غير تلقائي',equil:'عند الاتزان',score:'النتيجة'}};
+const $=id=>document.getElementById(id);
+function show(id,html){const r=$(id);r.innerHTML=html;r.classList.add('show')}
+function num(id){return parseFloat($(id).value)}
+$('gasBtn').onclick=()=>{const n=num('gN'),t=num('gT'),p=num('gP');if(![n,t,p].every(x=>isFinite(x)&&x!==0))return show('gasResult',T[lang].invalid);const v=n*0.082057*t/p;show('gasResult','V = nRT/P = <b>'+v.toFixed(3)+' L</b>')};
+$('combBtn').onclick=()=>{const p1=num('cP1'),v1=num('cV1'),t1=num('cT1'),p2=num('cP2'),t2=num('cT2');if(![p1,v1,t1,p2,t2].every(x=>isFinite(x)&&x!==0))return show('combResult',T[lang].invalid);show('combResult','V₂ = P₁V₁T₂/(T₁P₂) = <b>'+(p1*v1*t2/(t1*p2)).toFixed(3)+'</b> (same volume unit as V₁)')};
+$('gibBtn').onclick=()=>{const h=num('dH'),s=num('dS'),t=num('gibT');if(![h,s,t].every(isFinite))return show('gibResult',T[lang].invalid);const g=h-t*s/1000;const word=g<0?T[lang].spont:g>0?T[lang].nonspont:T[lang].equil;show('gibResult','ΔG = <b>'+g.toFixed(2)+' kJ/mol</b> — '+word)};
+$('qBtn').onclick=()=>{const m=num('qM'),c=num('qC'),dt=num('qDT');if(![m,c,dt].every(isFinite))return show('qResult',T[lang].invalid);const q=m*c*dt;show('qResult','q = mcΔT = <b>'+q.toFixed(1)+' J</b> = '+(q/1000).toFixed(3)+' kJ')};
+const CARDS=[
+{enQ:'Boyle\'s law (constant T, n)?',arQ:'قانون بويل (T و n ثابتان)؟',enA:'P₁V₁ = P₂V₂',arA:'P₁V₁ = P₂V₂'},
+{enQ:'Charles\'s law (constant P, n)?',arQ:'قانون شارل (P و n ثابتان)؟',enA:'V₁/T₁ = V₂/T₂, T in kelvin',arA:'V₁/T₁ = V₂/T₂، وT بالكلفن'},
+{enQ:'Sign of ΔG for a spontaneous process?',arQ:'إشارة ΔG للعملية التلقائية؟',enA:'Negative (ΔG < 0)',arA:'سالبة (ΔG < 0)'},
+{enQ:'Exothermic reaction: sign of ΔH?',arQ:'التفاعل الطارد للحرارة: إشارة ΔH؟',enA:'Negative',arA:'سالبة'}];
+function renderCards(){$('flashGrid').innerHTML='';CARDS.forEach(c=>{const d=document.createElement('div');d.className='card flash';d.tabIndex=0;d.setAttribute('role','button');let flip=false;const draw=()=>d.textContent=flip?(lang==='ar'?c.arA:c.enA):(lang==='ar'?c.arQ:c.enQ);d.onclick=()=>{flip=!flip;draw()};d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip=!flip;draw()}};draw();$('flashGrid').appendChild(d)})}
+const QUIZ=[
+{enQ:'1 mol ideal gas at STP (273.15 K, 1 atm) occupies about:',arQ:'حجم 1 مول غاز مثالي عند STP (273.15 K و1 atm) تقريبًا:',opts:['2.24 L','22.4 L','24.5 L','0.224 L'],a:1},
+{enQ:'Convert 25 °C to kelvin:',arQ:'حوّل 25 °C إلى كلفن:',opts:['248 K','273 K','298 K','325 K'],a:2},
+{enQ:'ΔH = −50 kJ/mol, ΔS = −100 J/(mol·K), T = 298 K. ΔG ≈',arQ:'ΔH = −50 kJ/mol وΔS = −100 J/(mol·K) وT = 298 K. قيمة ΔG تقريبًا:',opts:['−79.8 kJ/mol','−20.2 kJ/mol','+20.2 kJ/mol','−50 kJ/mol'],a:1}];
+let answered=0,correct=0;
+function renderQuiz(){answered=0;correct=0;$('quizScore').textContent='';$('quizBox').innerHTML='';QUIZ.forEach((q,qi)=>{const p=document.createElement('p');p.innerHTML='<b>'+(qi+1)+'.</b> '+(lang==='ar'?q.arQ:q.enQ);$('quizBox').appendChild(p);q.opts.forEach((o,oi)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o;b.onclick=()=>{if(b.dataset.done)return;[...$('quizBox').querySelectorAll('.opt')].forEach(x=>{});const siblings=[...p.parentNode.querySelectorAll('.opt')].slice(qi*4,qi*4+4);siblings.forEach(x=>x.dataset.done=1);b.classList.add(oi===q.a?'correct':'wrong');if(oi!==q.a)siblings[q.a].classList.add('correct');answered++;if(oi===q.a)correct++;$('quizScore').textContent=T[lang].score+': '+correct+' / '+answered};$('quizBox').appendChild(b)})})}
+function setLang(l){lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[l]);$('langBtn').textContent=l==='ar'?'English':'العربية';try{localStorage.setItem('deskscan-lang',l)}catch(e){}renderCards();renderQuiz()}
+$('langBtn').onclick=()=>setLang(lang==='ar'?'en':'ar');
+try{if(localStorage.getItem('deskscan-theme')==='dark')document.body.classList.add('dark')}catch(e){}
+$('themeBtn').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('deskscan-theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}};
+setLang(lang);
+</script>
+<script src="i18n.js"></script>
+</body>
+</html>
