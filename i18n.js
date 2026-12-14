@@ -97,3 +97,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+/* Gas page dynamic results + gas cross-link */
+(function(){function wire(){var lb=document.getElementById('langBtn');if(lb)lb.addEventListener('click',function(){setTimeout(function(){[['gasResult','gasBtn'],['combResult','combBtn'],['gibResult','gibBtn'],['qResult','qBtn']].forEach(function(p){var r=document.getElementById(p[0]),b=document.getElementById(p[1]);if(r&&b&&r.classList.contains('show'))b.click()})},0)});var f=document.querySelector('footer .cross-links');if(f&&!f.querySelector('a[href$="gas.html"]')){f.insertAdjacentHTML('beforeend',' · <a href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/gas.html">🌡️ Gas Laws</a>')}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire()})();
