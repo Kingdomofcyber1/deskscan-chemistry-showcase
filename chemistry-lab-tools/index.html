@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemistry Lab Tools — أدوات معمل الكيمياء</title>
+<meta name="description" content="Free concentration calculator and lab data organizer for chemistry students. حاسبة تركيزات ومنظم بيانات معمل مجاني لطلبة الكيمياء.">
+<style>
+  :root{--bg:#f4f7f5;--card:#fff;--ink:#17352a;--muted:#5c7268;--accent:#0e7c5b;--accent2:#0a5c44;--line:#d8e4de;--warn:#b3261e}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;padding:28px 16px;text-align:center}
+  header h1{margin:0 0 6px;font-size:1.7rem}
+  header p{margin:0;opacity:.92}
+  main{max-width:920px;margin:0 auto;padding:18px 14px 40px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .tabs button{flex:1;min-width:150px;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:12px;font-size:1rem;cursor:pointer;color:var(--ink)}
+  .tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
+  h2{margin-top:0;font-size:1.25rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+  label{display:block;font-size:.92rem;color:var(--muted);margin-bottom:4px}
+  input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:#fff;color:var(--ink)}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{padding:11px 20px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-size:1rem;cursor:pointer;font-weight:700}
+  .btn.secondary{background:#e7f0ec;color:var(--accent2)}
+  .btn.danger{background:#f7e3e1;color:var(--warn)}
+  .result{margin-top:14px;padding:14px;border-radius:12px;background:#eaf5f0;border:1px solid #bfe0d2;display:none}
+  .result.show{display:block}
+  .result strong{font-size:1.15rem}
+  .error{color:var(--warn);margin-top:10px;display:none}
+  .error.show{display:block}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:8px;text-align:start;vertical-align:top}
+  th{background:#eef4f1}
+  .table-wrap{overflow-x:auto}
+  .empty{color:var(--muted);text-align:center;padding:18px 0}
+  footer{text-align:center;color:var(--muted);padding:0 14px 30px;font-size:.92rem}
+  .en{direction:ltr;text-align:left}
+  @media(max-width:560px){header h1{font-size:1.35rem}section.card{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🧪 Chemistry Lab Tools</h1>
+  <p>حاسبة تركيزات + منظم بيانات معمل — مجاني لطلبة الكيمياء<br><span class="en">Concentration calculator + lab data organizer for chemistry students</span></p>
+</header>
+<main>
+  <nav class="tabs" aria-label="Tools">
+    <button id="tab-calc" class="active" onclick="showTab('calc')">حاسبة التركيزات<br><small>Calculator</small></button>
+    <button id="tab-lab" onclick="showTab('lab')">بيانات المعمل<br><small>Lab Data</small></button>
+  </nav>
+
+  <div id="panel-calc">
+    <section class="card">
+      <h2>المولارية — Molarity</h2>
+      <p>M = n ÷ V &nbsp;|&nbsp; n = الكتلة ÷ الكتلة المولية</p>
+      <div class="grid">
+        <div><label for="mass">الكتلة (g) — Mass</label><input id="mass" type="number" step="any" min="0" placeholder="5.844"></div>
+        <div><label for="mw">الكتلة المولية (g/mol) — Molar mass</label><input id="mw" type="number" step="any" min="0" placeholder="58.44"></div>
+        <div><label for="vol">الحجم (mL) — Volume</label><input id="vol" type="number" step="any" min="0" placeholder="500"></div>
+      </div>
+      <div class="row"><button class="btn" onclick="calcMolarity()">احسب — Calculate</button></div>
+      <div class="error" id="err-molarity"></div>
+      <div class="result" id="res-molarity"></div>
+    </section>
+
+    <section class="card">
+      <h2>التخفيف — Dilution (C₁V₁ = C₂V₂)</h2>
+      <div class="grid">
+        <div><label for="c1">C₁ التركيز الأصلي (M)</label><input id="c1" type="number" step="any" min="0" placeholder="1"></div>
+        <div><label for="c2">C₂ التركيز المطلوب (M)</label><input id="c2" type="number" step="any" min="0" placeholder="0.1"></div>
+        <div><label for="v2">V₂ الحجم النهائي (mL)</label><input id="v2" type="number" step="any" min="0" placeholder="250"></div>
+      </div>
+      <div class="row"><button class="btn" onclick="calcDilution()">احسب — Calculate</button></div>
+      <div class="error" id="err-dilution"></div>
+      <div class="result" id="res-dilution"></div>
+    </section>
+
+    <section class="card">
+      <h2>تحضير محلول — Mass needed</h2>
+      <p>الكتلة المطلوبة لتحضير تركيز وحجم معينين</p>
+      <div class="grid">
+        <div><label for="pm">التركيز المطلوب (M)</label><input id="pm" type="number" step="any" min="0" placeholder="0.5"></div>
+        <div><label for="pv">الحجم (mL)</label><input id="pv" type="number" step="any" min="0" placeholder="1000"></div>
+        <div><label for="pmw">الكتلة المولية (g/mol)</label><input id="pmw" type="number" step="any" min="0" placeholder="40"></div>
+      </div>
+      <div class="row"><button class="btn" onclick="calcMass()">احسب — Calculate</button></div>
+      <div class="error" id="err-mass"></div>
+      <div class="result" id="res-mass"></div>
+    </section>
+  </div>
+
+  <div id="panel-lab" hidden>
+    <section class="card">
+      <h2>تسجيل تجربة — Add experiment</h2>
+      <div class="grid">
+        <div><label for="exp-name">اسم التجربة — Experiment</label><input id="exp-name" type="text" placeholder="Titration of HCl"></div>
+        <div><label for="exp-date">التاريخ — Date</label><input id="exp-date" type="date"></div>
+        <div><label for="exp-sample">العينة — Sample</label><input id="exp-sample" type="text" placeholder="0.1 M NaOH"></div>
+        <div><label for="exp-result">النتيجة — Result</label><input id="exp-result" type="text" placeholder="24.6 mL"></div>
+      </div>
+      <div style="margin-top:12px"><label for="exp-notes">ملاحظات — Notes</label><textarea id="exp-notes" rows="2"></textarea></div>
+      <div class="row">
+        <button class="btn" onclick="addExperiment()">أضف — Add</button>
+        <button class="btn secondary" onclick="exportCSV()">تصدير CSV — Export</button>
+        <button class="btn danger" onclick="clearAll()">مسح الكل — Clear</button>
+      </div>
+      <div class="error" id="err-lab"></div>
+      <div class="table-wrap">
+        <table id="exp-table">
+          <thead><tr><th>التجربة</th><th>التاريخ</th><th>العينة</th><th>النتيجة</th><th>ملاحظات</th><th></th></tr></thead>
+          <tbody id="exp-body"></tbody>
+        </table>
+        <p class="empty" id="exp-empty">لسه مفيش تجارب مسجلة — No experiments yet. البيانات بتتحفظ في متصفحك بس.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  Built by Ali Zahran — 3rd-year Special Chemistry student, Capital University.<br>
+  Beginner project built with AI assistance. Data stays in your browser (localStorage), nothing is uploaded.
+</footer>
+<script>
+"use strict";
+function showTab(name){
+  document.getElementById('panel-calc').hidden = name!=='calc';
+  document.getElementById('panel-lab').hidden = name!=='lab';
+  document.getElementById('tab-calc').classList.toggle('active',name==='calc');
+  document.getElementById('tab-lab').classList.toggle('active',name==='lab');
+}
+function num(id){return parseFloat(document.getElementById(id).value);}
+function showError(id,msg){var e=document.getElementById(id);e.textContent=msg;e.classList.add('show');}
+function hideError(id){document.getElementById(id).classList.remove('show');}
+function showResult(id,html){var r=document.getElementById(id);r.innerHTML=html;r.classList.add('show');}
+function fmt(x){return Number(x.toPrecision(6)).toString();}
+
+function calcMolarity(){
+  hideError('err-molarity');
+  var mass=num('mass'),mw=num('mw'),vol=num('vol');
+  if(!(mass>0&&mw>0&&vol>0)){showError('err-molarity','دخل أرقام موجبة في الخانات التلاتة — Enter positive numbers in all three fields.');return;}
+  var moles=mass/mw, liters=vol/1000, molarity=moles/liters;
+  showResult('res-molarity','عدد المولات n = <strong>'+fmt(moles)+' mol</strong><br>المولارية M = <strong>'+fmt(molarity)+' mol/L</strong>');
+}
+function calcDilution(){
+  hideError('err-dilution');
+  var c1=num('c1'),c2=num('c2'),v2=num('v2');
+  if(!(c1>0&&c2>0&&v2>0)){showError('err-dilution','دخل أرقام موجبة في الخانات التلاتة — Enter positive numbers in all three fields.');return;}
+  if(c2>=c1){showError('err-dilution','التركيز المطلوب لازم يكون أقل من الأصلي في التخفيف — C₂ must be lower than C₁.');return;}
+  var v1=c2*v2/c1, solvent=v2-v1;
+  showResult('res-dilution','خد <strong>'+fmt(v1)+' mL</strong> من المحلول الأصلي<br>وكمل بالمذيب لحد <strong>'+fmt(v2)+' mL</strong> (حوالي '+fmt(solvent)+' mL مذيب)');
+}
+function calcMass(){
+  hideError('err-mass');
+  var m=num('pm'),v=num('pv'),mw=num('pmw');
+  if(!(m>0&&v>0&&mw>0)){showError('err-mass','دخل أرقام موجبة في الخانات التلاتة — Enter positive numbers in all three fields.');return;}
+  var mass=m*(v/1000)*mw;
+  showResult('res-mass','الكتلة المطلوبة = <strong>'+fmt(mass)+' g</strong>');
+}
+
+/* Lab data organizer — localStorage only, no server */
+var KEY='chemistry-lab-tools-experiments';
+function loadExps(){try{return JSON.parse(localStorage.getItem(KEY))||[];}catch(e){return[];}}
+function saveExps(list){localStorage.setItem(KEY,JSON.stringify(list));}
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderExps(){
+  var list=loadExps(),body=document.getElementById('exp-body');
+  body.innerHTML='';
+  document.getElementById('exp-empty').style.display=list.length?'none':'block';
+  list.forEach(function(x,i){
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td>'+esc(x.name)+'</td><td>'+esc(x.date)+'</td><td>'+esc(x.sample)+'</td><td>'+esc(x.result)+'</td><td>'+esc(x.notes)+'</td>'+
+      '<td><button class="btn danger" onclick="deleteExperiment('+i+')">حذف</button></td>';
+    body.appendChild(tr);
+  });
+}
+function addExperiment(){
+  hideError('err-lab');
+  var name=document.getElementById('exp-name').value.trim();
+  if(!name){showError('err-lab','اكتب اسم التجربة الأول — Enter the experiment name first.');return;}
+  var list=loadExps();
+  list.push({name:name,
+    date:document.getElementById('exp-date').value,
+    sample:document.getElementById('exp-sample').value.trim(),
+    result:document.getElementById('exp-result').value.trim(),
+    notes:document.getElementById('exp-notes').value.trim()});
+  saveExps(list);renderExps();
+  ['exp-name','exp-sample','exp-result','exp-notes'].forEach(function(id){document.getElementById(id).value='';});
+}
+function deleteExperiment(i){var list=loadExps();list.splice(i,1);saveExps(list);renderExps();}
+function clearAll(){if(confirm('مسح كل التجارب المسجلة؟ Delete all experiments?')){saveExps([]);renderExps();}}
+function exportCSV(){
+  var list=loadExps();
+  if(!list.length){showError('err-lab','مفيش بيانات للتصدير — Nothing to export yet.');return;}
+  function cell(s){return '"'+String(s||'').replace(/"/g,'""')+'"';}
+  var rows=[['Experiment','Date','Sample','Result','Notes']].concat(list.map(function(x){return[x.name,x.date,x.sample,x.result,x.notes];}));
+  var csv=rows.map(function(r){return r.map(cell).join(',');}).join('\n');
+  var blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='lab-experiments.csv';a.click();
+  URL.revokeObjectURL(a.href);
+}
+renderExps();
+</script>
+</body>
+</html>
