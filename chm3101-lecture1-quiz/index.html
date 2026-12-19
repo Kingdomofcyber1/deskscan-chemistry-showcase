@@ -103,6 +103,7 @@
   .topic-bar>div{height:100%;background:var(--topic);width:0;transition:width .45s ease}
   .timer{font-weight:900;color:var(--accent);font-size:1.05rem}
   .timer.low{color:var(--bad)}
+  .opt-btn.selected{border-color:var(--accent);outline:2px solid var(--accent);font-weight:750}
   @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   @keyframes pop{0%{transform:scale(.98)}55%{transform:scale(1.015)}100%{transform:scale(1)}}
   @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
@@ -543,7 +544,7 @@ function render() {
       btn.type = "button";
       let prefix = labels[oIdx] + ". ";
       const revealAnswer = userChoice !== undefined && (!examMode || examSubmitted);
-      if (examMode && !examSubmitted && userChoice === oIdx) btn.classList.add("correct");
+      if (examMode && !examSubmitted && userChoice === oIdx) btn.classList.add("selected");
       if (revealAnswer) {
         btn.disabled = true;
         if (oIdx === item.answer) { btn.classList.add("correct"); prefix = "✓ " + prefix; }
