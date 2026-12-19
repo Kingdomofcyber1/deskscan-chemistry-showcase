@@ -21,3 +21,11 @@ Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lect
 
 Built by Ali Zahran, third-year Special Chemistry student at Capital University,
 beginner programmer, with AI assistance. Verify explanations against course notes.
+
+## Update 2026-12-19
+- Arabic "سبب الاختيار" and "شرح المحاضرة" beside the exact English reason/explanation for every question (RTL).
+- Topic colours: AAS / AES / AFS / IR, with a legend.
+- Light animation (fade/pop/shake), respecting reduced-motion.
+- Exam mode: 15-minute timer, explanations hidden until submit or time up.
+- Result-by-topic analysis with weakest-topic revision hint.
+- Coloured progress bar with live answered percentage.
