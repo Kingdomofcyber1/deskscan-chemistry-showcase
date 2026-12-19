@@ -29,3 +29,5 @@ beginner programmer, with AI assistance. Verify explanations against course note
 - Exam mode: 15-minute timer, explanations hidden until submit or time up.
 - Result-by-topic analysis with weakest-topic revision hint.
 - Coloured progress bar with live answered percentage.
+- Optional scientific Arabic translation of each question (toggle per question),
+  tap-a-word meanings in the question, and a per-question glossary of key terms.

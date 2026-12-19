@@ -115,6 +115,21 @@
     .feedback{display:block!important;background:#fff}
     .opt-btn{background:#fff;color:#000}
   }
+
+  .q-help{margin:0 0 12px}
+  .help-controls{display:flex;flex-wrap:wrap;gap:8px}
+  .help-btn{background:transparent;color:var(--accent);border:1px dashed var(--accent);border-radius:999px;padding:6px 12px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;min-height:40px}
+  .help-btn[aria-expanded="true"]{background:var(--card2)}
+  .q-translation,.word-box,.glossary-box{display:none;margin-top:10px;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+  .q-translation.show,.word-box.show,.glossary-box.show{display:block;animation:fadeUp .3s ease both}
+  .q-translation{border-right:4px solid var(--topic,var(--accent))}
+  .word-help{background:none;border:0;border-bottom:2px dotted var(--accent);color:inherit;font:inherit;font-weight:inherit;padding:0 1px;cursor:pointer}
+  .word-help:hover,.word-help:focus-visible{color:var(--accent)}
+  .glossary-box dl{margin:0;display:grid;gap:6px}
+  .glossary-box dt{font-weight:800;color:var(--accent)}
+  .glossary-box dd{margin:0}
+  .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
+  @media print{.help-controls,.help-hint{display:none!important}.q-translation,.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
 </style>
 </head>
 <body>
@@ -416,6 +431,179 @@ const questions = [
   }
 ];
 
+
+const qTranslations = [
+  "ما المبدأ الأساسي لمطيافية الامتصاص الذري؟",
+  "يبقى تركيز المادة المراد تحليلها ومعدل إدخال العينة ثابتين أثناء تحليل ICP-OES، لكن انحرافًا صغيرًا في درجة حرارة البلازما يسبب تغيرًا قابلًا للقياس في شدة الخط. ما التفسير الأكثر مباشرة؟",
+  "مطيافية الانبعاث باللهب فعالة بشكل خاص لتقدير الصوديوم والبوتاسيوم. ما الخاصية الذرية التي تفسر إلى حد كبير إشارات الانبعاث القوية التي تُحصل لهذين العنصرين تحت ظروف لهب يمكن الوصول إليها؟",
+  "في مطيافية الفلورة الذرية، تتناسب شدة الفلورة مع تركيز المادة المراد تحليلها عندما:",
+  "أُجري قياسان للفلورة على النظام الجزيئي نفسه: القياس I: إثارة عند 400 nm وانبعاث عند 500 nm. القياس II: إثارة عند 500 nm وانبعاث عند 400 nm. ما التفسير الصحيح؟",
+  "يُستخدم كل من AFS وAAS لتقدير فلز نزر (trace metal). ما العبارة التي تميز الإشارتين التحليليتين تمييزًا صحيحًا؟",
+  "تنتج عينة إشارة فلورة أقل بعد إدخال تركيز عالٍ من غاز غريب إلى خلية التذرية. التفسير الأرجح هو:",
+  "في AAS، يجب أن تكون الذرات في:",
+  "في AES، تنبعث الإشعاعات من الذرات عندما:",
+  "يتضمن AFS قياس:",
+  "حساسية AFS أعلى من حساسية AAS لأن:",
+  "في AFS، تحدث فلورة الرنين عندما:",
+  "تتناسب شدة الفلورة مع:",
+  "يشير الإخماد (quenching) في AFS إلى:",
+  "تعتمد مطيافية IR على:"
+];
+questions.forEach((q,i)=>{ q.qAr = qTranslations[i]; });
+const GLOSSARY = {
+  "atomic absorption spectroscopy": "مطيافية الامتصاص الذري (AAS)",
+  "atomic fluorescence spectrometry": "مطيافية الفلورة الذرية (AFS)",
+  "flame emission spectroscopy": "مطيافية الانبعاث باللهب",
+  "hollow cathode lamp": "مصباح الكاثود المجوف (HCL)",
+  "electrodeless discharge lamp": "مصباح التفريغ عديم الأقطاب (EDL)",
+  "background correction": "تصحيح الخلفية",
+  "calibration blank": "بلانك المعايرة: محلول من دون المادة المراد تحليلها لقياس استجابة الخلفية",
+  "calibration curve": "منحنى المعايرة: علاقة الإشارة بالتركيز",
+  "calibration standard": "محلول قياسي للمعايرة معلوم التركيز",
+  "standard-additions method": "طريقة الإضافات القياسية",
+  "standard addition": "الإضافة القياسية: إضافة كميات معلومة من المادة إلى العينة نفسها",
+  "fundamental principle": "المبدأ الأساسي",
+  "characteristic wavelengths": "الأطوال الموجية المميزة للعنصر",
+  "ground-state": "الحالة الأرضية: أقل حالة طاقة",
+  "ground state": "الحالة الأرضية: أقل حالة طاقة",
+  "excited state": "الحالة المثارة: حالة طاقة أعلى",
+  "excited atoms": "ذرات مثارة",
+  "analyte": "المادة أو العنصر المراد تحليله",
+  "concentration": "التركيز",
+  "plasma temperature": "درجة حرارة البلازما",
+  "line intensity": "شدة الخط الطيفي",
+  "population": "عدد الذرات الموجودة في حالة معينة",
+  "ionization energies": "طاقات التأين",
+  "electronic transitions": "الانتقالات الإلكترونية",
+  "fluorescence intensity": "شدة الفلورة",
+  "excitation source": "مصدر الإثارة",
+  "self-absorption": "الامتصاص الذاتي",
+  "quenching": "الإخماد: فقد طاقة الإثارة من دون انبعاث مفيد",
+  "collisional quenching": "الإخماد بالتصادم",
+  "atomization cell": "خلية التذرية: مكان تحويل العينة إلى ذرات حرة",
+  "atomizer": "المذرّي: الجزء الذي يحوّل العينة إلى ذرات",
+  "trace metal": "فلز نزر: فلز بتركيز منخفض جدًا",
+  "resonance fluorescence": "فلورة الرنين: طول موجة الانبعاث يساوي طول موجة الامتصاص",
+  "Stokes fluorescence": "فلورة ستوكس: الانبعاث عند طول موجي أطول من الإثارة",
+  "anti-Stokes fluorescence": "فلورة ضد ستوكس: الانبعاث عند طول موجي أقصر من الإثارة",
+  "vibrational transitions": "الانتقالات الاهتزازية",
+  "infrared": "الأشعة تحت الحمراء (IR)",
+  "wavelength": "الطول الموجي",
+  "radiation": "الإشعاع",
+  "absorb": "يمتص",
+  "emit": "ينبعث / يُصدر",
+  "emission": "الانبعاث",
+  "absorption": "الامتصاص",
+  "fluorescence": "الفلورة: انبعاث ضوء بعد الإثارة بالضوء",
+  "molecules": "الجزيئات",
+  "ions": "الأيونات",
+  "mass-to-charge ratios": "نسب الكتلة إلى الشحنة",
+  "drift": "انحراف تدريجي صغير في القيمة",
+  "detector": "الكاشف",
+  "saturated": "مشبَّع: وصل إلى حد لا يستجيب بعده لزيادة الإشارة",
+  "quantum yield": "العائد الكمي: كفاءة تحويل الإثارة إلى فلورة",
+  "foreign gas": "غاز غريب غير مكوّنات العينة",
+  "spectral-line broadening": "اتساع الخط الطيفي",
+  "excessively high current": "تيار عالٍ بشكل مفرط",
+  "lamp current": "تيار المصباح",
+  "matrix": "المصفوفة: كل مكوّنات العينة عدا المادة المراد تحليلها",
+  "reagent": "الكاشف الكيميائي",
+  "diluted": "مخفَّفة",
+  "dilution": "التخفيف",
+  "volumetric flask": "الدورق الحجمي",
+  "absorbance": "الامتصاصية (A)",
+  "linear": "خطي",
+  "extrapolate": "الاستقراء: مدّ الخط خارج المدى المقاس",
+  "x-intercept": "تقاطع المحور السيني",
+  "deuterium": "الديوتيريوم: نظير الهيدروجين",
+  "scattering": "التشتت",
+  "continuum": "طيف متصل غير مقسّم إلى خطوط",
+  "line spectrum": "طيف خطي",
+  "cathode": "الكاثود: القطب السالب",
+  "radiofrequency": "ترددات الراديو (RF)",
+  "microwave": "الموجات الميكروية",
+  "slit width": "عرض الشق",
+  "boiling point": "درجة الغليان",
+  "sample introduction rate": "معدل إدخال العينة",
+  "accessible flame conditions": "ظروف لهب يمكن الوصول إليها عمليًا",
+  "alkali": "قلوي",
+  "sodium": "الصوديوم",
+  "potassium": "البوتاسيوم",
+  "zinc": "الزنك",
+  "copper": "النحاس",
+  "signal": "الإشارة",
+  "validated": "مُتحقق من صلاحيته",
+  "range": "المدى"
+};
+const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
+const translated = new Set();
+const glossaryOpen = new Set();
+const wordHelp = new Map();
+function glossaryMatches(item){
+  const text = (item.q + " " + item.options.join(" ")).toLowerCase();
+  return glossaryTerms.filter(t => text.includes(t.toLowerCase()));
+}
+function buildQuestionTitle(position, item, qIdx){
+  const title = el("span","q-title");
+  title.append(document.createTextNode((position+1)+". "));
+  let rest = item.q;
+  while(rest.length){
+    let best=null, bestAt=-1;
+    const lower=rest.toLowerCase();
+    for(const term of glossaryTerms){
+      const at=lower.indexOf(term.toLowerCase());
+      if(at>=0 && (bestAt<0 || at<bestAt || (at===bestAt && term.length>best.length))){best=term;bestAt=at;}
+    }
+    if(!best){ title.append(document.createTextNode(rest)); break; }
+    if(bestAt>0) title.append(document.createTextNode(rest.slice(0,bestAt)));
+    const shown=rest.slice(bestAt,bestAt+best.length);
+    const b=el("button","word-help",shown); b.type="button";
+    b.title="معنى الكلمة"; b.setAttribute("aria-label","معنى: "+shown);
+    b.addEventListener("click",()=>{
+      if(wordHelp.get(qIdx)===best) wordHelp.delete(qIdx); else wordHelp.set(qIdx,best);
+      render();
+      const card=document.getElementById("question-"+qIdx);
+      const box=card && card.querySelector(".word-box.show");
+      if(box) box.scrollIntoView({block:"nearest"});
+    });
+    title.appendChild(b);
+    rest=rest.slice(bestAt+best.length);
+  }
+  return title;
+}
+function buildHelp(item,qIdx){
+  const wrap=el("div","q-help");
+  const controls=el("div","help-controls");
+  const tBtn=el("button","help-btn", translated.has(qIdx)?"إخفاء ترجمة السؤال":"ترجمة السؤال علميًا 🌐");
+  tBtn.type="button"; tBtn.setAttribute("aria-expanded",String(translated.has(qIdx)));
+  tBtn.addEventListener("click",()=>{ translated.has(qIdx)?translated.delete(qIdx):translated.add(qIdx); save(); render(); });
+  const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
+  gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
+  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
+  controls.append(tBtn,gBtn);
+  wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
+  const tr=el("div","q-translation ar"+(translated.has(qIdx)?" show":""));
+  tr.lang="ar"; tr.dir="rtl";
+  const tp=el("p"); tp.append(el("span","label","ترجمة السؤال: "),document.createTextNode(item.qAr||""));
+  tr.appendChild(tp); wrap.appendChild(tr);
+  const term=wordHelp.get(qIdx);
+  const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
+  if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
+  wrap.appendChild(wb);
+  const gb=el("div","glossary-box"+(glossaryOpen.has(qIdx)?" show":""));
+  const matches=glossaryMatches(item);
+  if(matches.length){
+    const dl=el("dl");
+    matches.forEach(t=>{
+      const row=el("div"); const dd=el("dd",null,""); dd.lang="ar"; dd.dir="rtl"; dd.textContent=GLOSSARY[t];
+      row.append(el("dt","",t),dd); dl.appendChild(row);
+    });
+    gb.appendChild(dl);
+  } else gb.appendChild(el("p","","No glossary terms in this question."));
+  wrap.appendChild(gb);
+  return wrap;
+}
+
 const labels = ["A", "B", "C", "D"];
 const STORAGE_KEY = "chm3101-lecture1-quiz-v2";
 const picked = new Map();
@@ -447,6 +635,7 @@ function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
+      translated: [...translated], glossaryOpen: [...glossaryOpen],
       theme: document.documentElement.dataset.theme || "dark"
     }));
   } catch (_) { /* storage may be unavailable; quiz still works */ }
@@ -460,6 +649,8 @@ function load() {
       if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
     });
     (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
+    (s.translated || []).forEach(k => { if (questions[k]) translated.add(k); });
+    (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
     if (Array.isArray(s.order) && s.order.length === questions.length &&
         new Set(s.order).size === questions.length) order = s.order;
     shuffled = Boolean(s.shuffled);
@@ -533,8 +724,9 @@ function render() {
     const legend = el("legend");
     const meta = el("span", "q-meta");
     meta.append(el("span", "badge topic", item.topic), el("span", "badge", item.source), el("span", "badge", item.page));
-    legend.append(meta, el("span", "q-title", (position + 1) + ". " + item.q));
+    legend.append(meta, buildQuestionTitle(position, item, qIdx));
     fs.appendChild(legend);
+    fs.appendChild(buildHelp(item, qIdx));
 
     const opts = el("div", "options");
     opts.setAttribute("role", "group");
@@ -608,7 +800,7 @@ document.getElementById("revealAllBtn").addEventListener("click", () => {
   live.textContent = "All explanations revealed.";
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  picked.clear(); revealed.clear();
+  picked.clear(); revealed.clear(); translated.clear(); glossaryOpen.clear(); wordHelp.clear();
   stopExam();
   wrongOnly = false;
   document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");

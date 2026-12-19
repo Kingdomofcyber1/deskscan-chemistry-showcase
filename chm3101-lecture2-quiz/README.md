@@ -16,3 +16,5 @@ Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lect
 - Zero dependencies: plain HTML/CSS/JavaScript, no external library or CDN, works offline after first load and scales easily to 300+ students on GitHub Pages.
 
 Built by Ali Zahran, third-year Special Chemistry student at Capital University, beginner programmer, with AI assistance. Verify explanations against course notes.
+- Optional scientific Arabic translation of each question (toggle per question),
+  tap-a-word meanings in the question, and a per-question glossary of key terms.
