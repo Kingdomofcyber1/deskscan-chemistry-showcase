@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CHM 3101 Lecture 2 interactive quiz: Beer's Law, Calibration, HCL/EDL, Background and Chopper. 15 questions with sources, correct answers, and explanations in English and Arabic.">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CHM 3101 – Lecture 2 Interactive Quiz">
+<meta property="og:description" content="15 questions on Beer's Law, Calibration, HCL/EDL, Background and Chopper, with sources, correct answers, and explanations in English and Arabic.">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/">
+<title>CHM 3101 – Lecture 2 Interactive Quiz</title>
+<style>
+  :root{
+    --bg:#0f172a;--card:#1e293b;--card2:#16233a;--text:#f8fafc;--muted:#cbd5e1;
+    --accent:#38bdf8;--accent-ink:#0f172a;--ok:#22c55e;--ok-bg:rgba(22,163,74,.18);
+    --bad:#f87171;--bad-bg:rgba(220,38,38,.18);--border:#334155;--focus:#facc15;
+    --radius:14px;--font-scale:1;
+  }
+  html[data-theme="light"]{
+    --bg:#f1f5f9;--card:#ffffff;--card2:#e8eef7;--text:#0f172a;--muted:#475569;
+    --accent:#0369a1;--accent-ink:#ffffff;--ok:#15803d;--ok-bg:#dcfce7;
+    --bad:#b91c1c;--bad-bg:#fee2e2;--border:#cbd5e1;--focus:#b45309;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;padding:24px 16px 64px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.55;font-size:calc(16px * var(--font-scale))}
+  .container{max-width:920px;margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px 12px;background:var(--focus);color:#000}
+  header{background:linear-gradient(135deg,#134e4a,#0f172a);color:#f8fafc;border:1px solid var(--border);
+    border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
+  header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
+  header p{margin:0;color:#cbd5e1}
+  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+    border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .score{font-weight:800;color:var(--accent);font-size:1.05rem}
+  .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
+  .progress>div{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .btn{background:var(--accent);color:var(--accent-ink);border:1px solid transparent;border-radius:9px;
+    padding:9px 14px;font-weight:700;cursor:pointer;font:inherit;min-height:44px}
+  .btn.secondary{background:var(--card2);color:var(--text);border-color:var(--border)}
+  .btn[aria-pressed="true"]{outline:3px solid var(--focus);outline-offset:1px}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    padding:18px 20px;margin-bottom:16px;scroll-margin-top:150px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{padding:0;width:100%}
+  .q-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:.82rem}
+  .badge{background:var(--card2);color:var(--accent);border:1px solid var(--border);
+    padding:2px 9px;border-radius:999px;font-weight:650}
+  .q-title{font-size:1.06rem;font-weight:750;margin:0 0 12px;display:block;white-space:pre-line}
+  .options{display:grid;gap:8px}
+  .opt-btn{width:100%;text-align:left;background:var(--card2);color:var(--text);border:1px solid var(--border);
+    border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;min-height:48px}
+  .opt-btn:hover:not(:disabled){border-color:var(--accent)}
+  .opt-btn.correct{background:var(--ok-bg);border-color:var(--ok);font-weight:750}
+  .opt-btn.wrong{background:var(--bad-bg);border-color:var(--bad)}
+  .opt-btn:disabled{cursor:default;opacity:1}
+  .mark{font-weight:900;margin-right:6px}
+  .feedback{display:none;margin-top:12px;background:var(--card2);border-left:4px solid var(--ok);
+    border-radius:8px;padding:12px 14px}
+  .feedback.show{display:block}
+  .feedback p{margin:5px 0}
+  .label{color:var(--accent);font-weight:800}
+  .banner{display:none;background:var(--ok-bg);border:1px solid var(--ok);border-radius:var(--radius);
+    padding:16px 18px;margin-bottom:16px;font-weight:700}
+  .banner.show{display:block}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:24px}
+  @media (max-width:560px){
+    body{padding:14px 10px 48px}
+    header,.q-card{padding:16px}
+    .controls .btn{flex:1 1 calc(50% - 8px)}
+    .q-card{scroll-margin-top:210px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+  .progress>div{background:linear-gradient(90deg,#38bdf8,#22c55e,#facc15);transition:width .45s ease}
+  .progress-label{font-size:.85rem;color:var(--muted);font-weight:700;margin-top:-6px;margin-bottom:10px}
+  .topic-Calibration{--topic:#38bdf8}.topic-HCL{--topic:#f59e0b}.topic-EDL{--topic:#a78bfa}.topic-Background{--topic:#34d399}
+  .q-card{border-left:6px solid var(--topic,var(--border));animation:fadeUp .45s ease both}
+  .badge.topic{color:#0f172a;background:var(--topic);border-color:transparent}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .legend span{border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.85rem;font-weight:700;background:var(--card)}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--topic)}
+  .ar{direction:rtl;text-align:right;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif}
+  .ar .label{color:var(--topic,var(--accent))}
+  .feedback{animation:fadeUp .35s ease both}
+  .opt-btn.correct{animation:pop .35s ease}
+  .opt-btn.wrong{animation:shake .35s ease}
+  .banner.show{animation:pop .5s ease}
+  .analysis{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px}
+  .analysis h2{margin:0 0 10px;font-size:1.05rem}
+  .topic-row{display:grid;grid-template-columns:92px 1fr auto;gap:10px;align-items:center;margin:8px 0}
+  .topic-bar{height:10px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden}
+  .topic-bar>div{height:100%;background:var(--topic);width:0;transition:width .45s ease}
+  .timer{font-weight:900;color:var(--accent);font-size:1.05rem}
+  .timer.low{color:var(--bad)}
+  .opt-btn.selected{border-color:var(--accent);outline:2px solid var(--accent);font-weight:750}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pop{0%{transform:scale(.98)}55%{transform:scale(1.015)}100%{transform:scale(1)}}
+  @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+  @media print{
+    .toolbar,.controls,.skip,.legend{display:none!important}
+    body{background:#fff;color:#000;padding:0}
+    .q-card,header{break-inside:avoid;border-color:#999;background:#fff;color:#000}
+    header p{color:#333}
+    .feedback{display:block!important;background:#fff}
+    .opt-btn{background:#fff;color:#000}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#quizRoot">Skip to questions</a>
+<div class="container">
+  <header>
+    <h1>CHM 3101 – Lecture 2 Interactive Quiz</h1>
+    <p>Exact questions from your previously sent exams mapped to Lecture 2 (Beer's Law, Calibration, HCL/EDL, Background &amp; Chopper)</p>
+  </header>
+
+  <div class="toolbar" aria-label="Quiz controls">
+    <div class="score" id="scoreBox" role="status">Score: 0 / 15 | Answered: 0 / 15</div>
+    <div class="progress" role="progressbar" id="progressBar" aria-label="Quiz progress"
+         aria-valuemin="0" aria-valuemax="15" aria-valuenow="0">
+      <div id="progressFill"></div>
+    </div>
+    <div class="progress-label" id="progressLabel">0% answered</div>
+    <div class="controls">
+      <button type="button" class="btn secondary" id="revealAllBtn">Reveal All Explanations</button>
+      <button type="button" class="btn" id="resetBtn">Reset Quiz</button>
+      <button type="button" class="btn secondary" id="shuffleBtn" aria-pressed="false">Shuffle Questions</button>
+      <button type="button" class="btn secondary" id="nextBtn">Next Unanswered</button>
+      <button type="button" class="btn secondary" id="wrongBtn" aria-pressed="false">Review Wrong Only</button>
+      <button type="button" class="btn secondary" id="themeBtn" aria-pressed="false">Light Theme</button>
+      <button type="button" class="btn secondary" id="fontBtn">Larger Text</button>
+      <button type="button" class="btn secondary" id="copyBtn">Copy Result</button>
+      <button type="button" class="btn secondary" id="printBtn">Print / Save PDF</button>
+      <button type="button" class="btn" id="examBtn" aria-pressed="false">Exam Mode (15 min)</button>
+      <button type="button" class="btn secondary" id="submitExamBtn" hidden>Submit Exam</button>
+      <span class="timer" id="timerBox" hidden>15:00</span>
+    </div>
+  </div>
+
+  <div class="legend" aria-label="Topic colours">
+    <span class="topic-Calibration"><i></i>Calibration · المعايرة</span>
+    <span class="topic-HCL"><i></i>HCL · مصباح الكاثود المجوف</span>
+    <span class="topic-EDL"><i></i>EDL · مصباح التفريغ بلا أقطاب</span>
+    <span class="topic-Background"><i></i>Background · الخلفية</span>
+  </div>
+  <section class="analysis" id="analysisBox" aria-label="Result by topic"></section>
+  <div class="banner" id="doneBanner" role="status"></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+  <main id="quizRoot"></main>
+  <footer>CHM 3101 – Lecture 2 (Beer's Law, Calibration, HCL/EDL, Background &amp; Chopper) · 15 questions · Progress is saved only in this browser.</footer>
+</div>
+
+<script>
+"use strict";
+const questions = [
+  {
+    "source": "Mid Term – Q6",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 10–12",
+    "q": "A hollow cathode lamp is operated at an excessively high current. What problem may occur? (1 Point)",
+    "options": [
+      "The analyte is completely removed from the sample.",
+      "The flame temperature necessarily falls to zero.",
+      "All spectral interference is eliminated.",
+      "Spectral-line broadening and self-absorption may impair analytical performance."
+    ],
+    "answer": 3,
+    "note": "Excessive lamp current increases sputtered atom density inside the HCL, leading to self-absorption and broader emission lines.",
+    "topic": "HCL",
+    "noteAr": "زيادة تيار المصباح أكثر من اللازم تزيد كثافة الذرات المقذوفة داخل مصباح الكاثود المجوف، فيحدث امتصاص ذاتي وتصبح خطوط الانبعاث أعرض."
+  },
+  {
+    "source": "Mid Term – Q9",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 2–3 & Book p. 25",
+    "q": "Why is a calibration blank used in AAS? (1 Point)",
+    "options": [
+      "To establish the response associated with the reagent or sample preparation matrix in the absence of added analyte.",
+      "To determine the analyte's boiling point.",
+      "To generate free atoms without a heat source.",
+      "To replace all calibration standards."
+    ],
+    "answer": 0,
+    "note": "A blank establishes the baseline response from reagents/solvent/matrix without added analyte.",
+    "topic": "Calibration",
+    "noteAr": "يحدد البلانك الاستجابة الأساسية الناتجة عن الكواشف أو المذيب أو مصفوفة العينة من دون إضافة المادة المراد تحليلها."
+  },
+  {
+    "source": "Mid Term – Q10",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slide 5",
+    "q": "A calibration standard and a sample contain the same analyte concentration, but the sample gives a different response because of its matrix. Which method of calibration is particularly useful for solve this problem? (1 Point)",
+    "options": [
+      "Remove the calibration curve and report the raw absorbance.",
+      "Use a lamp for an unrelated element.",
+      "Use the standard-additions method to reduce matrix effect.",
+      "Increase the slit width until both signals are identical."
+    ],
+    "answer": 2,
+    "note": "Standard addition adds known analyte increments directly to the sample matrix so matrix effects act equally on sample and additions.",
+    "topic": "Calibration",
+    "noteAr": "في طريقة الإضافات القياسية تُضاف كميات معلومة من المادة المراد تحليلها مباشرة إلى مصفوفة العينة، فيؤثر تأثير المصفوفة بالتساوي في العينة والإضافات."
+  },
+  {
+    "source": "Mid Term – Q13",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 13–15",
+    "q": "What is a potential limitation of an electrodeless discharge lamp (EDL) compared with a hollow cathode lamp (HCL) in atomic absorption spectroscopy (AAS)? (1 Point)",
+    "options": [
+      "EDLs cannot produce the characteristic emission lines required for AAS.",
+      "EDLs always produce lower radiation intensity than HCLs.",
+      "EDLs may require a separate radiofrequency or microwave excitation source and can be less convenient or more demanding to operate than conventional HCLs.",
+      "EDLs can be used only for flame atomization and not for GFAAS."
+    ],
+    "answer": 2,
+    "note": "EDLs need a separate RF/microwave power supply and stabilization period compared with conventional HCLs.",
+    "topic": "EDL",
+    "noteAr": "تحتاج مصابيح EDL إلى مصدر طاقة منفصل بترددات الراديو أو الميكروويف وإلى فترة استقرار، مقارنة بمصابيح HCL التقليدية."
+  },
+  {
+    "source": "Mid Term – Q14",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 2–3",
+    "q": "A calibration curve for zinc is given by: A=0.040C+0.010. If the measured absorbance is 0.210, what is the zinc concentration? (1 Point)",
+    "options": [
+      "5.0 mg/L",
+      "4.0 mg/L",
+      "5.25 mg/L",
+      "6.0 mg/L"
+    ],
+    "answer": 0,
+    "note": "0.210 = 0.040C + 0.010 → 0.200 = 0.040C → C = 5.0 mg/L.",
+    "topic": "Calibration",
+    "noteAr": "0.210 = 0.040C + 0.010 ← 0.200 = 0.040C ← C = 5.0 mg/L."
+  },
+  {
+    "source": "Mid Term – Q15",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slide 2",
+    "q": "For a copper standard, the absorbance is 0.300 at a concentration of 12 mg/L. Assuming a linear calibration through the origin, what absorbance would be expected at 8 mg/L? (1 Point)",
+    "options": [
+      "0.100",
+      "0.200",
+      "0.250",
+      "0.400"
+    ],
+    "answer": 1,
+    "note": "A = kC → A2 = 0.300 × (8 / 12) = 0.200.",
+    "topic": "Calibration",
+    "noteAr": "A = kC ← A2 = 0.300 × (8 / 12) = 0.200."
+  },
+  {
+    "source": "Mid Term – Q16",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 2–3",
+    "q": "A water sample is diluted by transferring 10 mL into a 100 mL volumetric flask and making up to the mark. FAAS gives a concentration of 2.5 mg/L for the diluted sample. What was the concentration in the original sample? (1 Point)",
+    "options": [
+      "0.25 mg/L",
+      "2.5 mg/L",
+      "25 mg/L",
+      "250 mg/L"
+    ],
+    "answer": 2,
+    "note": "Dilution factor = 100 / 10 = 10 → Original C = 2.5 × 10 = 25 mg/L.",
+    "topic": "Calibration",
+    "noteAr": "معامل التخفيف = 100 / 10 = 10 ← التركيز الأصلي C = 2.5 × 10 = 25 mg/L."
+  },
+  {
+    "source": "Mid Term – Q18",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slide 3",
+    "q": "A calibration curve is linear over a limited concentration range. What is the best analytical practice for a sample whose absorbance falls well above that range? (1 Point)",
+    "options": [
+      "Extrapolate the calibration line without checking its validity.",
+      "Report the highest calibration standard as the sample concentration.",
+      "Assume the detector has failed.",
+      "Dilute the sample appropriately and remeasure it within the validated calibration range."
+    ],
+    "answer": 3,
+    "note": "Diluting the sample brings its absorbance back inside the validated linear calibration range.",
+    "topic": "Calibration",
+    "noteAr": "تخفيف العينة يعيد امتصاصها إلى داخل مدى المعايرة الخطي المعتمد."
+  },
+  {
+    "source": "Mid Term – Q19",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 16–18",
+    "q": "What is the main purpose of a deuterium-lamp background correction system in conventional AAS? (1 Point)",
+    "options": [
+      "To generate the analyte's absorption spectrum.",
+      "To convert analyte ions into neutral atoms.",
+      "To measure only the analyte's fluorescence.",
+      "To estimate and correct for broad background absorption and scattering."
+    ],
+    "answer": 3,
+    "note": "Deuterium acts as a continuum source to estimate and subtract broad/smooth background absorption and scattering.",
+    "topic": "Background",
+    "noteAr": "يعمل الديوتيريوم كمصدر متصل لتقدير امتصاص الخلفية العريض أو السلس والتشتت وطرحهما."
+  },
+  {
+    "source": "Misc MCQ – Q3",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 9–11",
+    "q": "Hollow cathode lamps emit:",
+    "options": [
+      "A continuum spectrum",
+      "A line spectrum of the analyte",
+      "A blackbody radiation spectrum",
+      "UV broadband light"
+    ],
+    "answer": 1,
+    "note": "HCLs are line sources emitting discrete, narrow emission lines characteristic of the cathode element.",
+    "topic": "HCL",
+    "noteAr": "مصابيح HCL مصادر خطية تنبعث منها خطوط انبعاث منفصلة وضيقة مميزة لعنصر الكاثود."
+  },
+  {
+    "source": "Misc MCQ – Q4",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 16–18",
+    "q": "Background correction in AAS is used to compensate for:",
+    "options": [
+      "Spectral line broadening",
+      "Molecular absorption and flame scattering",
+      "Doppler shift",
+      "Noise from the detector"
+    ],
+    "answer": 1,
+    "note": "Background correction compensates for matrix molecular absorption and light scattering.",
+    "topic": "Background",
+    "noteAr": "يعوّض تصحيح الخلفية عن الامتصاص الجزيئي الناتج عن المصفوفة وعن تشتت الضوء."
+  },
+  {
+    "source": "Numerical MCQ – Q1",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 2–3",
+    "q": "A calibration curve for Cu by flame AAS gives:\nA = 0.002 + 0.010 C\n(Where C = mg/L).\nIf a sample gives A = 0.122, the Cu concentration is:",
+    "options": [
+      "11.0 mg/L",
+      "12.0 mg/L",
+      "10.0 mg/L",
+      "9.8 mg/L"
+    ],
+    "answer": 1,
+    "note": "0.122 = 0.002 + 0.010C → 0.120 = 0.010C → C = 12.0 mg/L.",
+    "topic": "Calibration",
+    "noteAr": "0.122 = 0.002 + 0.010C ← 0.120 = 0.010C ← C = 12.0 mg/L."
+  },
+  {
+    "source": "Numerical MCQ – Q2",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 2–3",
+    "q": "A sample containing Pb is diluted 5-fold before AAS measurement.\nMeasured concentration = 0.80 mg/L.\nOriginal concentration = ?",
+    "options": [
+      "3.0 mg/L",
+      "4.0 mg/L",
+      "5.0 mg/L",
+      "6.0 mg/L"
+    ],
+    "answer": 1,
+    "note": "Original concentration = 0.80 × 5 = 4.0 mg/L.",
+    "topic": "Calibration",
+    "noteAr": "التركيز الأصلي = 0.80 × 5 = 4.0 mg/L."
+  },
+  {
+    "source": "Numerical MCQ – Q4",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slides 10–12",
+    "q": "Lamp current is increased from 5 mA to 10 mA.\nSignal increases by 40%.\nOriginal signal = 0.250 Abs.\nNew signal ≈ ?",
+    "options": [
+      "0.250",
+      "0.300",
+      "0.350",
+      "0.400"
+    ],
+    "answer": 2,
+    "note": "0.250 × (1 + 0.40) = 0.350 Abs.",
+    "topic": "HCL",
+    "noteAr": "0.250 × (1 + 0.40) = 0.350 Abs."
+  },
+  {
+    "source": "Numerical MCQ – Q5",
+    "slide": "Lecture 2 (lecture 2_2.pdf), Slide 5",
+    "q": "A standard addition plot gives:\nAbs = 0.020 + 0.004C_std,\nand extrapolation gives x-intercept at –3.0 mg/L.\nSample concentration = ?",
+    "options": [
+      "0.5 mg/L",
+      "2.0 mg/L",
+      "3.0 mg/L",
+      "4.0 mg/L"
+    ],
+    "answer": 2,
+    "note": "In standard addition extrapolation, the magnitude of the x-intercept (|-3.0|) equals the sample concentration: 3.0 mg/L.",
+    "topic": "Calibration",
+    "noteAr": "عند الاستقراء في طريقة الإضافة القياسية، تساوي القيمة المطلقة لتقاطع المحور السيني (|-3.0|) تركيز العينة: 3.0 mg/L."
+  }
+];
+
+const labels = ["A", "B", "C", "D"];
+const STORAGE_KEY = "chm3101-lecture2-quiz-v2";
+const picked = new Map();
+const revealed = new Set();
+let order = questions.map((_, i) => i);
+let shuffled = false;
+let wrongOnly = false;
+let examMode = false;
+let examSubmitted = false;
+let examTimer = null;
+let examSecondsLeft = 15 * 60;
+
+const root = document.getElementById("quizRoot");
+const scoreBox = document.getElementById("scoreBox");
+const progressBar = document.getElementById("progressBar");
+const progressFill = document.getElementById("progressFill");
+const doneBanner = document.getElementById("doneBanner");
+const live = document.getElementById("live");
+const progressLabel = document.getElementById("progressLabel");
+const analysisBox = document.getElementById("analysisBox");
+const timerBox = document.getElementById("timerBox");
+
+function correctCount() {
+  let n = 0;
+  picked.forEach((choice, idx) => { if (choice === questions[idx].answer) n++; });
+  return n;
+}
+function save() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
+      theme: document.documentElement.dataset.theme || "dark"
+    }));
+  } catch (_) { /* storage may be unavailable; quiz still works */ }
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const s = JSON.parse(raw);
+    (s.picked || []).forEach(([k, v]) => {
+      if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
+    });
+    (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
+    if (Array.isArray(s.order) && s.order.length === questions.length &&
+        new Set(s.order).size === questions.length) order = s.order;
+    shuffled = Boolean(s.shuffled);
+    if (s.theme === "light") document.documentElement.dataset.theme = "light";
+  } catch (_) { /* ignore corrupted saved state */ }
+}
+function updateScore() {
+  const correct = correctCount();
+  scoreBox.textContent = (examMode && !examSubmitted)
+    ? "Exam mode | Answered: " + picked.size + " / " + questions.length
+    : "Score: " + correct + " / " + questions.length +
+      " | Answered: " + picked.size + " / " + questions.length;
+  progressBar.setAttribute("aria-valuenow", String(picked.size));
+  const pctAnswered = Math.round(picked.size / questions.length * 100);
+  progressFill.style.width = pctAnswered + "%";
+  progressLabel.textContent = pctAnswered + "% answered" +
+    (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+  renderAnalysis();
+  if (picked.size === questions.length && (!examMode || examSubmitted)) {
+    const pct = Math.round(correct / questions.length * 100);
+    doneBanner.textContent = "Quiz complete: " + correct + " / " + questions.length +
+      " (" + pct + "%). Use “Review Wrong Only” to revise mistakes, or Reset Quiz to try again.";
+    doneBanner.classList.add("show");
+  } else {
+    doneBanner.classList.remove("show");
+    doneBanner.textContent = "";
+  }
+}
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function renderAnalysis() {
+  const topics = ["Calibration", "HCL", "EDL", "Background"];
+  analysisBox.replaceChildren(el("h2", "", "Result by topic · النتيجة حسب الموضوع"));
+  if (examMode && !examSubmitted) {
+    analysisBox.appendChild(el("p", "", "Topic analysis appears after you submit the exam. · يظهر تحليل الموضوعات بعد تسليم الامتحان."));
+    return;
+  }
+  let weakest = null;
+  topics.forEach(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const answered = qs.filter(([, i]) => picked.has(i)).length;
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    const pct = qs.length ? Math.round(correct / qs.length * 100) : 0;
+    if (answered && (!weakest || pct < weakest.pct)) weakest = { topic, pct };
+    const row = el("div", "topic-row topic-" + topic);
+    const bar = el("div", "topic-bar"); const fill = el("div"); fill.style.width = pct + "%"; bar.appendChild(fill);
+    row.append(el("strong", "", topic), bar,
+      el("span", "", correct + " / " + qs.length + " (" + pct + "%) · answered " + answered));
+    analysisBox.appendChild(row);
+  });
+  analysisBox.appendChild(el("p", "", weakest
+    ? "Revise first: " + weakest.topic + " (" + weakest.pct + "%). · راجع أولًا موضوع " + weakest.topic + " لأنه الأضعف حتى الآن."
+    : "Answer questions to see which topic needs revision. · جاوب على الأسئلة لتعرف الموضوع الذي يحتاج مراجعة."));
+}
+function render() {
+  root.replaceChildren();
+  let shown = 0;
+  order.forEach((qIdx, position) => {
+    const item = questions[qIdx];
+    const userChoice = picked.get(qIdx);
+    if (wrongOnly && !(userChoice !== undefined && userChoice !== item.answer)) return;
+    shown++;
+
+    const card = el("section", "q-card topic-" + item.topic);
+    card.id = "question-" + qIdx;
+    const fs = el("fieldset");
+    const legend = el("legend");
+    const meta = el("span", "q-meta");
+    meta.append(el("span", "badge topic", item.topic), el("span", "badge", item.source), el("span", "badge", item.slide));
+    legend.append(meta, el("span", "q-title", (position + 1) + ". " + item.q));
+    fs.appendChild(legend);
+
+    const opts = el("div", "options");
+    opts.setAttribute("role", "group");
+    opts.setAttribute("aria-label", "Answer choices for question " + (position + 1));
+    item.options.forEach((optText, oIdx) => {
+      const btn = el("button", "opt-btn");
+      btn.type = "button";
+      let prefix = labels[oIdx] + ". ";
+      const revealAnswer = userChoice !== undefined && (!examMode || examSubmitted);
+      if (examMode && !examSubmitted && userChoice === oIdx) btn.classList.add("selected");
+      if (revealAnswer) {
+        btn.disabled = true;
+        if (oIdx === item.answer) { btn.classList.add("correct"); prefix = "✓ " + prefix; }
+        else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
+      }
+      btn.textContent = prefix + optText;
+      if (revealAnswer && oIdx === item.answer)
+        btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
+      if (revealAnswer && oIdx === userChoice && oIdx !== item.answer)
+        btn.setAttribute("aria-label", "Your answer, incorrect: " + labels[oIdx] + ". " + optText);
+      btn.addEventListener("click", () => {
+        picked.set(qIdx, oIdx);
+        if (!examMode || examSubmitted) revealed.add(qIdx);
+        live.textContent = (examMode && !examSubmitted) ? "Answer saved."
+          : oIdx === item.answer
+          ? "Correct. " + item.note
+          : "Incorrect. Correct answer: " + labels[item.answer] + ". " + item.options[item.answer];
+        save(); updateScore(); render();
+        const next = document.getElementById("question-" + qIdx);
+        if (next) next.scrollIntoView({ block: "nearest" });
+      });
+      opts.appendChild(btn);
+    });
+    fs.appendChild(opts);
+
+    const fb = el("div", "feedback" + (revealed.has(qIdx) && (!examMode || examSubmitted) ? " show" : ""));
+    const lines = [
+      ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
+      ["Explanation:", item.note]
+    ];
+    lines.forEach(([label, text]) => {
+      const p = el("p");
+      p.append(el("span", "label", label + " "), document.createTextNode(text));
+      fb.appendChild(p);
+    });
+    const arBox = el("div", "ar"); arBox.lang = "ar"; arBox.dir = "rtl";
+    [["الشرح:", item.noteAr]].forEach(([label, text]) => {
+      const p = el("p");
+      p.append(el("span", "label", label + " "), document.createTextNode(text));
+      arBox.appendChild(p);
+    });
+    fb.appendChild(arBox);
+    fs.appendChild(fb);
+    card.appendChild(fs);
+    root.appendChild(card);
+  });
+  if (shown === 0) {
+    root.appendChild(el("section", "q-card",
+      wrongOnly ? "No wrong answers to review yet. Answer questions first, then use this filter."
+                : "No questions to show."));
+  }
+  updateScore();
+}
+
+document.getElementById("revealAllBtn").addEventListener("click", () => {
+  if (examMode && !examSubmitted) { live.textContent = "Submit the exam first to reveal explanations."; return; }
+  questions.forEach((_, i) => revealed.add(i));
+  save(); render();
+  live.textContent = "All explanations revealed.";
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  picked.clear(); revealed.clear();
+  stopExam();
+  wrongOnly = false;
+  document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+  save(); render();
+  live.textContent = "Quiz reset.";
+  window.scrollTo({ top: 0 });
+});
+const shuffleBtn = document.getElementById("shuffleBtn");
+shuffleBtn.addEventListener("click", () => {
+  shuffled = !shuffled;
+  order = questions.map((_, i) => i);
+  if (shuffled) {
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+  }
+  shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+  shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+  save(); render();
+  live.textContent = shuffled ? "Questions shuffled. No information was removed."
+                              : "Questions restored to original order.";
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  const nextIdx = order.find(i => !picked.has(i));
+  if (nextIdx === undefined) { live.textContent = "All questions are answered."; return; }
+  if (wrongOnly) {
+    wrongOnly = false;
+    document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+    render();
+  }
+  const card = document.getElementById("question-" + nextIdx);
+  if (card) {
+    card.scrollIntoView();
+    const first = card.querySelector(".opt-btn:not(:disabled)");
+    if (first) first.focus({ preventScroll: true });
+  }
+});
+const wrongBtn = document.getElementById("wrongBtn");
+wrongBtn.addEventListener("click", () => {
+  wrongOnly = !wrongOnly;
+  wrongBtn.setAttribute("aria-pressed", String(wrongOnly));
+  render();
+});
+const themeBtn = document.getElementById("themeBtn");
+function syncThemeBtn() {
+  const light = document.documentElement.dataset.theme === "light";
+  themeBtn.setAttribute("aria-pressed", String(light));
+  themeBtn.textContent = light ? "Dark Theme" : "Light Theme";
+}
+themeBtn.addEventListener("click", () => {
+  const light = document.documentElement.dataset.theme === "light";
+  document.documentElement.dataset.theme = light ? "dark" : "light";
+  syncThemeBtn(); save();
+});
+let fontStep = 0;
+document.getElementById("fontBtn").addEventListener("click", (e) => {
+  fontStep = (fontStep + 1) % 3;
+  document.documentElement.style.setProperty("--font-scale", String(1 + fontStep * 0.125));
+  e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
+});
+document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const text = "CHM 3101 – Lecture 2 Interactive Quiz\nScore: " + correctCount() +
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length;
+  try {
+    await navigator.clipboard.writeText(text);
+    e.currentTarget.textContent = "Copied ✓";
+  } catch (_) {
+    e.currentTarget.textContent = "Copy unavailable";
+  }
+  setTimeout(() => { e.currentTarget.textContent = "Copy Result"; }, 2000);
+});
+document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+function formatTime(sec) {
+  return String(Math.floor(sec / 60)).padStart(2, "0") + ":" + String(sec % 60).padStart(2, "0");
+}
+function stopExam() {
+  examMode = false; examSubmitted = false;
+  if (examTimer) clearInterval(examTimer);
+  examTimer = null; examSecondsLeft = 15 * 60;
+  timerBox.hidden = true; timerBox.classList.remove("low");
+  document.getElementById("submitExamBtn").hidden = true;
+  const b = document.getElementById("examBtn");
+  b.setAttribute("aria-pressed", "false"); b.textContent = "Exam Mode (15 min)";
+}
+function submitExam(auto) {
+  if (!examMode || examSubmitted) return;
+  examSubmitted = true;
+  if (examTimer) clearInterval(examTimer);
+  examTimer = null;
+  questions.forEach((_, i) => revealed.add(i));
+  document.getElementById("submitExamBtn").hidden = true;
+  live.textContent = (auto ? "Time is up. " : "") + "Exam submitted. Score: " +
+    correctCount() + " / " + questions.length + ".";
+  save(); render();
+  window.scrollTo({ top: 0 });
+}
+document.getElementById("examBtn").addEventListener("click", (e) => {
+  if (examMode) { stopExam(); render(); live.textContent = "Exam mode off."; return; }
+  picked.clear(); revealed.clear(); wrongOnly = false;
+  document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+  examMode = true; examSubmitted = false; examSecondsLeft = 15 * 60;
+  e.currentTarget.setAttribute("aria-pressed", "true");
+  e.currentTarget.textContent = "Exit Exam Mode";
+  document.getElementById("submitExamBtn").hidden = false;
+  timerBox.hidden = false; timerBox.textContent = formatTime(examSecondsLeft);
+  examTimer = setInterval(() => {
+    examSecondsLeft--;
+    timerBox.textContent = formatTime(Math.max(0, examSecondsLeft));
+    timerBox.classList.toggle("low", examSecondsLeft <= 60);
+    if (examSecondsLeft <= 0) submitExam(true);
+  }, 1000);
+  save(); render();
+  live.textContent = "Exam mode started: 15 minutes, explanations hidden until submit.";
+  window.scrollTo({ top: 0 });
+});
+document.getElementById("submitExamBtn").addEventListener("click", () => submitExam(false));
+
+load();
+shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+syncThemeBtn();
+render();
+</script>
+</body>
+</html>
