@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CHM 3101 Lecture 1 interactive quiz: Introduction to Atomic Spectroscopy. 15 questions with sources, correct answers, reasons, and lecture-note explanations.">
+<meta name="theme-color" content="#0f172a">
+<title>CHM 3101 – Lecture 1 Interactive Quiz</title>
+<style>
+  :root{
+    --bg:#0f172a;--card:#1e293b;--card2:#16233a;--text:#f8fafc;--muted:#cbd5e1;
+    --accent:#38bdf8;--accent-ink:#0f172a;--ok:#22c55e;--ok-bg:rgba(22,163,74,.18);
+    --bad:#f87171;--bad-bg:rgba(220,38,38,.18);--border:#334155;--focus:#facc15;
+    --radius:14px;--font-scale:1;
+  }
+  html[data-theme="light"]{
+    --bg:#f1f5f9;--card:#ffffff;--card2:#e8eef7;--text:#0f172a;--muted:#475569;
+    --accent:#0369a1;--accent-ink:#ffffff;--ok:#15803d;--ok-bg:#dcfce7;
+    --bad:#b91c1c;--bad-bg:#fee2e2;--border:#cbd5e1;--focus:#b45309;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;padding:24px 16px 64px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.55;font-size:calc(16px * var(--font-scale))}
+  .container{max-width:920px;margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px 12px;background:var(--focus);color:#000}
+  header{background:linear-gradient(135deg,#1e3a8a,#0f172a);color:#f8fafc;border:1px solid var(--border);
+    border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
+  header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
+  header p{margin:0;color:#cbd5e1}
+  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+    border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .score{font-weight:800;color:var(--accent);font-size:1.05rem}
+  .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
+  .progress>div{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .btn{background:var(--accent);color:var(--accent-ink);border:1px solid transparent;border-radius:9px;
+    padding:9px 14px;font-weight:700;cursor:pointer;font:inherit;min-height:44px}
+  .btn.secondary{background:var(--card2);color:var(--text);border-color:var(--border)}
+  .btn[aria-pressed="true"]{outline:3px solid var(--focus);outline-offset:1px}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    padding:18px 20px;margin-bottom:16px;scroll-margin-top:150px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{padding:0;width:100%}
+  .q-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:.82rem}
+  .badge{background:var(--card2);color:var(--accent);border:1px solid var(--border);
+    padding:2px 9px;border-radius:999px;font-weight:650}
+  .q-title{font-size:1.06rem;font-weight:750;margin:0 0 12px;display:block}
+  .options{display:grid;gap:8px}
+  .opt-btn{width:100%;text-align:left;background:var(--card2);color:var(--text);border:1px solid var(--border);
+    border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;min-height:48px}
+  .opt-btn:hover:not(:disabled){border-color:var(--accent)}
+  .opt-btn.correct{background:var(--ok-bg);border-color:var(--ok);font-weight:750}
+  .opt-btn.wrong{background:var(--bad-bg);border-color:var(--bad)}
+  .opt-btn:disabled{cursor:default;opacity:1}
+  .mark{font-weight:900;margin-right:6px}
+  .feedback{display:none;margin-top:12px;background:var(--card2);border-left:4px solid var(--ok);
+    border-radius:8px;padding:12px 14px}
+  .feedback.show{display:block}
+  .feedback p{margin:5px 0}
+  .label{color:var(--accent);font-weight:800}
+  .banner{display:none;background:var(--ok-bg);border:1px solid var(--ok);border-radius:var(--radius);
+    padding:16px 18px;margin-bottom:16px;font-weight:700}
+  .banner.show{display:block}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:24px}
+  @media (max-width:560px){
+    body{padding:14px 10px 48px}
+    header,.q-card{padding:16px}
+    .controls .btn{flex:1 1 calc(50% - 8px)}
+    .q-card{scroll-margin-top:210px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+  @media print{
+    .toolbar,.controls,.skip{display:none!important}
+    body{background:#fff;color:#000;padding:0}
+    .q-card,header{break-inside:avoid;border-color:#999;background:#fff;color:#000}
+    header p{color:#333}
+    .feedback{display:block!important;background:#fff}
+    .opt-btn{background:#fff;color:#000}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#quizRoot">Skip to questions</a>
+<div class="container">
+  <header>
+    <h1>CHM 3101 – Lecture 1 Interactive Quiz</h1>
+    <p>Questions from your previously sent exams &amp; MCQs mapped directly to Lecture 1 (Introduction to Atomic Spectroscopy)</p>
+  </header>
+
+  <div class="toolbar" aria-label="Quiz controls">
+    <div class="score" id="scoreBox" role="status">Score: 0 / 15 | Answered: 0 / 15</div>
+    <div class="progress" role="progressbar" id="progressBar" aria-label="Quiz progress"
+         aria-valuemin="0" aria-valuemax="15" aria-valuenow="0">
+      <div id="progressFill"></div>
+    </div>
+    <div class="controls">
+      <button type="button" class="btn secondary" id="revealAllBtn">Reveal All Explanations</button>
+      <button type="button" class="btn" id="resetBtn">Reset Quiz</button>
+      <button type="button" class="btn secondary" id="shuffleBtn" aria-pressed="false">Shuffle Questions</button>
+      <button type="button" class="btn secondary" id="nextBtn">Next Unanswered</button>
+      <button type="button" class="btn secondary" id="wrongBtn" aria-pressed="false">Review Wrong Only</button>
+      <button type="button" class="btn secondary" id="themeBtn" aria-pressed="false">Light Theme</button>
+      <button type="button" class="btn secondary" id="fontBtn">Larger Text</button>
+      <button type="button" class="btn secondary" id="copyBtn">Copy Result</button>
+      <button type="button" class="btn secondary" id="printBtn">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <div class="banner" id="doneBanner" role="status"></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+  <main id="quizRoot"></main>
+  <footer>CHM 3101 – Lecture 1 (Introduction to Atomic Spectroscopy) · 15 questions · Progress is saved only in this browser.</footer>
+</div>
+
+<script>
+"use strict";
+const questions = [
+  {
+    source: "Mid Term – Q4",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3 & Slide 14–15",
+    q: "What is the fundamental principle of atomic absorption spectroscopy?",
+    options: [
+      "Excited atoms emit radiation at characteristic wavelengths.",
+      "Ground-state atoms absorb radiation at characteristic wavelengths.",
+      "Molecules absorb infrared radiation to produce vibrations.",
+      "Ions are separated according to their mass-to-charge ratios."
+    ],
+    answer: 1,
+    reason: "AAS measures the quantity of radiation absorbed by analyte atoms in their ground state at element-specific wavelengths.",
+    explanation: "In Lecture 1, atomic absorption transitions promote electrons from the ground state (E0) to an excited state (E*) using photons whose energy matches the exact orbital energy gap."
+  },
+  {
+    source: "2nd Exam – Q6",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 13 & Slide 16",
+    q: "The analyte concentration and sample introduction rate remain constant during ICP-OES analysis, but a small drift in plasma temperature causes a measurable change in line intensity. What is the most direct explanation?",
+    options: [
+      "The temperature changes the detector's wavelength calibration automatically.",
+      "The temperature changes the intrinsic energy difference of the analyte transition substantially.",
+      "The temperature changes the analyte concentration in the original solution.",
+      "The temperature changes the population of atoms occupying the emitting excited state."
+    ],
+    answer: 3,
+    reason: "Emission intensity depends directly on the population of excited-state atoms, which is sensitive to thermal excitation temperature.",
+    explanation: "Lecture 1 highlights that thermal/electrical energy excites electrons to higher atomic orbitals; changing temperature shifts how many atoms occupy the excited state and therefore alters emitted photon intensity."
+  },
+  {
+    source: "2nd Exam – Q8",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 13 & Slide 16",
+    q: "Flame emission spectroscopy is particularly effective for determining sodium and potassium. Which atomic property largely explains the strong emission signals obtained for these elements under accessible flame conditions?",
+    options: [
+      "Their signals arise mainly from molecular fluorescence in the flame.",
+      "Their atoms have exceptionally high ionization energies that prevent excitation.",
+      "Their emission lines are produced without electronic transitions.",
+      "Their relevant excited states can be populated readily at flame temperatures."
+    ],
+    answer: 3,
+    reason: "Alkali metals like Na have accessible electronic transitions (e.g., 3s–3p) that are thermally excited in a flame to emit strong characteristic light.",
+    explanation: "Slide 13 and Slide 16 explain that energy input (such as a flame) promotes outer electrons to excited states, and their return to the ground state yields strong emission lines (such as yellow sodium emission)."
+  },
+  {
+    source: "3rd Exam (AFS) – Q4",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3 & Slide 17",
+    q: "In atomic fluorescence spectrometry, the fluorescence intensity is proportional to analyte concentration when:",
+    options: [
+      "All analyte atoms are converted into excited atoms.",
+      "The excitation source intensity and experimental conditions remain constant, and fluorescence is not affected by significant self-absorption or quenching.",
+      "The excitation radiation is completely absorbed by the atomizer.",
+      "The detector operates under saturated conditions."
+    ],
+    answer: 1,
+    reason: "Linearity requires constant excitation conditions and the absence of signal-degrading losses such as self-absorption or quenching.",
+    explanation: "Lecture 1 notes that AFS fluorescence intensity is directly related to element concentration, while Slide 3 lists self-absorption and quenching (collisional/chemical) as key AFS interferences."
+  },
+  {
+    source: "3rd Exam (AFS) – Q7",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3 (AFS Legend)",
+    q: "Two fluorescence measurements are performed on the same molecular system: Measurement I: Excitation at 400 nm and emission at 500 nm. Measurement II: Excitation at 500 nm and emission at 400 nm. Which interpretation is correct?",
+    options: [
+      "Both measurements represent Stokes fluorescence.",
+      "Measurement I represents Stokes fluorescence, while Measurement II represents anti-Stokes fluorescence.",
+      "Measurement I represents anti-Stokes fluorescence, while Measurement II represents Stokes fluorescence.",
+      "Both measurements represent resonance fluorescence."
+    ],
+    answer: 1,
+    reason: "Emission at a longer wavelength (500 nm > 400 nm, lower energy) is Stokes fluorescence; emission at a shorter wavelength (400 nm < 500 nm, higher energy) is anti-Stokes.",
+    explanation: "Lecture 1's AFS outline explicitly defines fluorescence re-emission at a longer wavelength (Stokes shift), and shorter-wavelength emission relative to excitation corresponds to anti-Stokes fluorescence."
+  },
+  {
+    source: "3rd Exam (AFS) – Q8",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 14–17",
+    q: "AFS and AAS are both used for the determination of a trace metal. Which statement correctly distinguishes the analytical signals?",
+    options: [
+      "AAS measures emitted radiation, whereas AFS measures absorbed radiation.",
+      "Both techniques measure the decrease in transmitted excitation radiation.",
+      "AAS measures absorption of characteristic radiation, whereas AFS measures radiation emitted following optical excitation.",
+      "Both techniques rely exclusively on thermal excitation of atoms."
+    ],
+    answer: 2,
+    reason: "AAS quantifies absorbed light, whereas AFS quantifies fluorescence photons emitted after optical excitation.",
+    explanation: "Slide 14 contrasts AAS (observation: absorption of radiation) with AFS (basis: light excitation; observation: emission of radiation at 90 degrees as shown on Slide 17)."
+  },
+  {
+    source: "3rd Exam (AFS) – Q10",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3 (AFS Interferences)",
+    q: "A sample produces a lower fluorescence signal after introducing a high concentration of a foreign gas into the atomization cell. The most likely explanation is:",
+    options: [
+      "Increased fluorescence quantum yield.",
+      "Collisional quenching of excited analyte atoms.",
+      "Increased population of ground-state analyte atoms.",
+      "Enhanced excitation efficiency."
+    ],
+    answer: 1,
+    reason: "Collisions with foreign gas species deactivate excited atoms non-radiatively, lowering fluorescence intensity.",
+    explanation: "Slide 3 explicitly lists collisional quenching under Lecture 4 (AFS) interferences as a cause of reduced fluorescence signal."
+  },
+  {
+    source: "Misc MCQ – Q1",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3 & Slide 15",
+    q: "In AAS, atoms must be in the:",
+    options: ["Ionized state", "Molecular state", "Ground state", "Excited state"],
+    answer: 2,
+    reason: "Atomic absorption relies on ground-state atoms absorbing photons to reach higher electronic orbitals.",
+    explanation: "Lecture 1 states that AAS measures ground-state atoms absorbing element-specific radiation."
+  },
+  {
+    source: "Misc MCQ – Q11",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 13 & Slide 16",
+    q: "In AES, atoms emit radiation when they:",
+    options: [
+      "Are cooled",
+      "Return to ground state from excited state",
+      "Absorb UV light",
+      "Undergo ionization"
+    ],
+    answer: 1,
+    reason: "Photon emission occurs during spontaneous decay from an excited orbital back to a lower/ground orbital.",
+    explanation: "Slides 13 and 16 show that excited electrons are unstable and release a photon equal to the orbital energy gap when returning to the ground state."
+  },
+  {
+    source: "Misc MCQ – Q21",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 17 & Slide 18",
+    q: "AFS involves measurement of:",
+    options: [
+      "Emitted radiation after thermal excitation",
+      "Absorption of radiation only",
+      "Fluorescence after resonant excitation",
+      "Scattering of light"
+    ],
+    answer: 2,
+    reason: "AFS excites atoms with light and measures the resulting fluorescence emission.",
+    explanation: "Slides 17 and 18 depict optical excitation by a lamp/laser followed by fluorescence photon emission (including resonance fluorescence)."
+  },
+  {
+    source: "Misc MCQ – Q23",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 17",
+    q: "AFS has higher sensitivity than AAS because:",
+    options: [
+      "Fluorescence is measured against a dark background",
+      "Flame temperature is higher",
+      "It uses continuum sources",
+      "Lower atomization temperature"
+    ],
+    answer: 0,
+    reason: "90-degree detection minimizes direct source scatter, giving a low-background signal.",
+    explanation: "Slide 17 states that fluorescence light is detected at a 90-degree angle from the incoming light to reduce background interference and achieve high sensitivity."
+  },
+  {
+    source: "Misc MCQ – Q24",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 18",
+    q: "In AFS, resonance fluorescence occurs when:",
+    options: [
+      "Emitted wavelength = absorbed wavelength",
+      "Emission wavelength > absorption wavelength",
+      "Emission wavelength < absorption wavelength",
+      "No emission occurs"
+    ],
+    answer: 0,
+    reason: "Resonance fluorescence returns directly to the ground state, releasing a photon at the same wavelength as absorption.",
+    explanation: "Slide 18 illustrates Resonance Fluorescence as a direct transition between the excited state and ground state with emitted photon hv matching excitation."
+  },
+  {
+    source: "Misc MCQ – Q28",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 17",
+    q: "The fluorescence intensity is proportional to:",
+    options: [
+      "Concentration of atoms in excited state",
+      "Square of concentration",
+      "Flame height",
+      "Lamp power only"
+    ],
+    answer: 0,
+    reason: "Emitted fluorescence arises from excited atoms and scales directly with their population (and analyte concentration under controlled conditions).",
+    explanation: "Slide 17 notes that the intensity of emitted fluorescence light is directly related to the concentration of the element in the atomized sample."
+  },
+  {
+    source: "Misc MCQ – Q29",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 3",
+    q: "Quenching in AFS refers to:",
+    options: [
+      "Enhanced fluorescence",
+      "Reduced fluorescence by collisions",
+      "Increased atomization",
+      "Increased noise"
+    ],
+    answer: 1,
+    reason: "Quenching is a non-radiative loss of excitation energy that decreases fluorescence signal.",
+    explanation: "Slide 3 lists collisional and chemical quenching under AFS interferences."
+  },
+  {
+    source: "Misc MCQ – Q31",
+    page: "Lecture 1 (lecture 1_2.pdf), Slide 7, 11 & 12",
+    q: "IR spectroscopy is based on:",
+    options: [
+      "Electronic transitions",
+      "Nuclear energy transitions",
+      "Vibrational transitions",
+      "Ionization"
+    ],
+    answer: 2,
+    reason: "Molecular covalent bonds absorb IR radiation to undergo vibrational (and rotational) transitions.",
+    explanation: "Slides 7, 11, and 12 identify the IR region with molecular vibrational (and rotational) energy transitions, contrasting them with UV-Vis electronic transitions."
+  }
+];
+
+const labels = ["A", "B", "C", "D"];
+const STORAGE_KEY = "chm3101-lecture1-quiz-v2";
+const picked = new Map();
+const revealed = new Set();
+let order = questions.map((_, i) => i);
+let shuffled = false;
+let wrongOnly = false;
+
+const root = document.getElementById("quizRoot");
+const scoreBox = document.getElementById("scoreBox");
+const progressBar = document.getElementById("progressBar");
+const progressFill = document.getElementById("progressFill");
+const doneBanner = document.getElementById("doneBanner");
+const live = document.getElementById("live");
+
+function correctCount() {
+  let n = 0;
+  picked.forEach((choice, idx) => { if (choice === questions[idx].answer) n++; });
+  return n;
+}
+function save() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
+      theme: document.documentElement.dataset.theme || "dark"
+    }));
+  } catch (_) { /* storage may be unavailable; quiz still works */ }
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const s = JSON.parse(raw);
+    (s.picked || []).forEach(([k, v]) => {
+      if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
+    });
+    (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
+    if (Array.isArray(s.order) && s.order.length === questions.length &&
+        new Set(s.order).size === questions.length) order = s.order;
+    shuffled = Boolean(s.shuffled);
+    if (s.theme === "light") document.documentElement.dataset.theme = "light";
+  } catch (_) { /* ignore corrupted saved state */ }
+}
+function updateScore() {
+  const correct = correctCount();
+  scoreBox.textContent = "Score: " + correct + " / " + questions.length +
+    " | Answered: " + picked.size + " / " + questions.length;
+  progressBar.setAttribute("aria-valuenow", String(picked.size));
+  progressFill.style.width = (picked.size / questions.length * 100) + "%";
+  if (picked.size === questions.length) {
+    const pct = Math.round(correct / questions.length * 100);
+    doneBanner.textContent = "Quiz complete: " + correct + " / " + questions.length +
+      " (" + pct + "%). Use “Review Wrong Only” to revise mistakes, or Reset Quiz to try again.";
+    doneBanner.classList.add("show");
+  } else {
+    doneBanner.classList.remove("show");
+    doneBanner.textContent = "";
+  }
+}
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render() {
+  root.replaceChildren();
+  let shown = 0;
+  order.forEach((qIdx, position) => {
+    const item = questions[qIdx];
+    const userChoice = picked.get(qIdx);
+    if (wrongOnly && !(userChoice !== undefined && userChoice !== item.answer)) return;
+    shown++;
+
+    const card = el("section", "q-card");
+    card.id = "question-" + qIdx;
+    const fs = el("fieldset");
+    const legend = el("legend");
+    const meta = el("span", "q-meta");
+    meta.append(el("span", "badge", item.source), el("span", "badge", item.page));
+    legend.append(meta, el("span", "q-title", (position + 1) + ". " + item.q));
+    fs.appendChild(legend);
+
+    const opts = el("div", "options");
+    opts.setAttribute("role", "group");
+    opts.setAttribute("aria-label", "Answer choices for question " + (position + 1));
+    item.options.forEach((optText, oIdx) => {
+      const btn = el("button", "opt-btn");
+      btn.type = "button";
+      let prefix = labels[oIdx] + ". ";
+      if (userChoice !== undefined) {
+        btn.disabled = true;
+        if (oIdx === item.answer) { btn.classList.add("correct"); prefix = "✓ " + prefix; }
+        else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
+      }
+      btn.textContent = prefix + optText;
+      if (userChoice !== undefined && oIdx === item.answer)
+        btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
+      if (userChoice !== undefined && oIdx === userChoice && oIdx !== item.answer)
+        btn.setAttribute("aria-label", "Your answer, incorrect: " + labels[oIdx] + ". " + optText);
+      btn.addEventListener("click", () => {
+        picked.set(qIdx, oIdx);
+        revealed.add(qIdx);
+        live.textContent = oIdx === item.answer
+          ? "Correct. " + item.reason
+          : "Incorrect. Correct answer: " + labels[item.answer] + ". " + item.options[item.answer];
+        save(); updateScore(); render();
+        const next = document.getElementById("question-" + qIdx);
+        if (next) next.scrollIntoView({ block: "nearest" });
+      });
+      opts.appendChild(btn);
+    });
+    fs.appendChild(opts);
+
+    const fb = el("div", "feedback" + (revealed.has(qIdx) ? " show" : ""));
+    const lines = [
+      ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
+      ["Why This Choice:", item.reason],
+      ["Lecture Notes (" + item.page + "):", item.explanation]
+    ];
+    lines.forEach(([label, text]) => {
+      const p = el("p");
+      p.append(el("span", "label", label + " "), document.createTextNode(text));
+      fb.appendChild(p);
+    });
+    fs.appendChild(fb);
+    card.appendChild(fs);
+    root.appendChild(card);
+  });
+  if (shown === 0) {
+    root.appendChild(el("section", "q-card",
+      wrongOnly ? "No wrong answers to review yet. Answer questions first, then use this filter."
+                : "No questions to show."));
+  }
+  updateScore();
+}
+
+document.getElementById("revealAllBtn").addEventListener("click", () => {
+  questions.forEach((_, i) => revealed.add(i));
+  save(); render();
+  live.textContent = "All explanations revealed.";
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  picked.clear(); revealed.clear();
+  wrongOnly = false;
+  document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+  save(); render();
+  live.textContent = "Quiz reset.";
+  window.scrollTo({ top: 0 });
+});
+const shuffleBtn = document.getElementById("shuffleBtn");
+shuffleBtn.addEventListener("click", () => {
+  shuffled = !shuffled;
+  order = questions.map((_, i) => i);
+  if (shuffled) {
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+  }
+  shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+  shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+  save(); render();
+  live.textContent = shuffled ? "Questions shuffled. No information was removed."
+                              : "Questions restored to original order.";
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  const nextIdx = order.find(i => !picked.has(i));
+  if (nextIdx === undefined) { live.textContent = "All questions are answered."; return; }
+  if (wrongOnly) {
+    wrongOnly = false;
+    document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+    render();
+  }
+  const card = document.getElementById("question-" + nextIdx);
+  if (card) {
+    card.scrollIntoView();
+    const first = card.querySelector(".opt-btn:not(:disabled)");
+    if (first) first.focus({ preventScroll: true });
+  }
+});
+const wrongBtn = document.getElementById("wrongBtn");
+wrongBtn.addEventListener("click", () => {
+  wrongOnly = !wrongOnly;
+  wrongBtn.setAttribute("aria-pressed", String(wrongOnly));
+  render();
+});
+const themeBtn = document.getElementById("themeBtn");
+function syncThemeBtn() {
+  const light = document.documentElement.dataset.theme === "light";
+  themeBtn.setAttribute("aria-pressed", String(light));
+  themeBtn.textContent = light ? "Dark Theme" : "Light Theme";
+}
+themeBtn.addEventListener("click", () => {
+  const light = document.documentElement.dataset.theme === "light";
+  document.documentElement.dataset.theme = light ? "dark" : "light";
+  syncThemeBtn(); save();
+});
+let fontStep = 0;
+document.getElementById("fontBtn").addEventListener("click", (e) => {
+  fontStep = (fontStep + 1) % 3;
+  document.documentElement.style.setProperty("--font-scale", String(1 + fontStep * 0.125));
+  e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
+});
+document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const text = "CHM 3101 – Lecture 1 Interactive Quiz\nScore: " + correctCount() +
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length;
+  try {
+    await navigator.clipboard.writeText(text);
+    e.currentTarget.textContent = "Copied ✓";
+  } catch (_) {
+    e.currentTarget.textContent = "Copy unavailable";
+  }
+  setTimeout(() => { e.currentTarget.textContent = "Copy Result"; }, 2000);
+});
+document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+load();
+shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+syncThemeBtn();
+render();
+</script>
+</body>
+</html>
