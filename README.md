@@ -2,7 +2,30 @@
 
 **Live website:** https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/
 
-A free bilingual (Arabic/English) chemistry study website by **Ali Zahran** — a third-year Special Chemistry student at Capital University (formerly Helwan University), founder of Kings Shop, and a beginner programmer building with AI assistance.
+A free bilingual (Arabic/English) chemistry study website by **Ali Zahran** — a third-year Special Chemistry student at Capital University (formerly Helwan University), owner of Kings Shop, and a beginner programmer building with AI assistance.
+
+
+## 📝 CHM 3101 Interactive Quizzes — Lectures 1–3
+
+Interactive quizzes I built (beginner, AI-assisted) for my classmates to revise **CHM 3101** before the finals. Questions and options stay in English like the exam, with help available when you need it:
+
+| Lecture | Questions | Live quiz |
+|---|---:|---|
+| Lecture 1 | 15 | [Open Lecture 1 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/) |
+| Lecture 2 | 15 | [Open Lecture 2 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/) |
+| Lecture 3 | 16 | [Open Lecture 3 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/) |
+
+**Features in every quiz:**
+- 🌐 Optional scientific Arabic translation of each question (tap to show/hide)
+- 📖 Tappable scientific words with Arabic meanings + a glossary button
+- 🇬🇧🇪🇬 English explanation with Arabic explanation below it (RTL)
+- 🎨 Topic colours with topic analysis and weakest-topic hint
+- ⏱️ 15-minute exam mode (explanations hidden until you submit)
+- 📊 Coloured progress bar, autosave/resume, shuffle, review-wrong-only, copy result, print/PDF
+- 🌙 Light/dark theme, larger text, keyboard/screen-reader friendly, works on mobile
+- ⚡ Single static page, no external libraries — fast even for a whole class
+
+Source folders: [`chm3101-lecture1-quiz`](chm3101-lecture1-quiz) · [`chm3101-lecture2-quiz`](chm3101-lecture2-quiz) · [`chm3101-lecture3-quiz`](chm3101-lecture3-quiz)
 
 ## Features
 
