@@ -120,16 +120,15 @@
   .help-controls{display:flex;flex-wrap:wrap;gap:8px}
   .help-btn{background:transparent;color:var(--accent);border:1px dashed var(--accent);border-radius:999px;padding:6px 12px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;min-height:40px}
   .help-btn[aria-expanded="true"]{background:var(--card2)}
-  .q-translation,.word-box,.glossary-box{display:none;margin-top:10px;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
-  .q-translation.show,.word-box.show,.glossary-box.show{display:block;animation:fadeUp .3s ease both}
-  .q-translation{border-right:4px solid var(--topic,var(--accent))}
+  .word-box,.glossary-box{display:none;margin-top:10px;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+  .word-box.show,.glossary-box.show{display:block;animation:fadeUp .3s ease both}
   .word-help{background:none;border:0;border-bottom:2px dotted var(--accent);color:inherit;font:inherit;font-weight:inherit;padding:0 1px;cursor:pointer}
   .word-help:hover,.word-help:focus-visible{color:var(--accent)}
   .glossary-box dl{margin:0;display:grid;gap:6px}
   .glossary-box dt{font-weight:800;color:var(--accent)}
   .glossary-box dd{margin:0}
   .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
-  @media print{.help-controls,.help-hint{display:none!important}.q-translation,.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
+  @media print{.help-controls,.help-hint{display:none!important}.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
 
   /* Lecture 4 enhancements (Gemini-reviewed pattern) */
   body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
@@ -343,17 +342,6 @@ const questions = [
     "noteAr": "يمكن للفلزات الانتقالية أن تسبب تداخلات كيميائية/مصفوفية أثناء توليد الهيدريد، ما يتطلب فصلًا أو حجبًا مناسبًا."
   }
 ];
-const qTranslations = [
-  "ما الوظيفة الرئيسية للموحّد اللوني في جهاز AAS؟ أ. تحويل الأيونات إلى ذرات متعادلة. ب. عزل الطول الموجي التحليلي المطلوب ورفض الإشعاع غير المرغوب. ج. توليد إشعاع المصباح. د. زيادة تركيز المادة المراد تحليلها. (درجة واحدة)",
-  "لماذا يحسّن AAS بتوليد الهيدريد أو بالبخار البارد الحساسية التحليلية للعناصر المناسبة؟ (درجة واحدة)",
-  "ما العيب المحتمل لـ AAS بتوليد الهيدريد؟ (درجة واحدة)",
-  "تحتوي عينة على النحاس (Cu) والزرنيخ (As) والزئبق (Hg). ما تسلسل التقنيات الأنسب لتقدير هذه العناصر بمطيافية الامتصاص الذري (AAS)؟ (درجة واحدة)",
-  "الفلورة الذرية بتوليد الهيدريد (Hydride generation AFS) مناسبة لـ:",
-  "الفلورة الذرية بالبخار البارد (Cold vapor AFS) تُستخدم لـ:",
-  "تشمل كاشفات AFS عادةً:",
-  "في AFS بتوليد الهيدريد، حصل محلل على استرداد ضعيف للزرنيخ من عينة تحتوي على تركيزات عالية من الفلزات الانتقالية. ما الأسلوب الأنسب للتحقق منه؟ (درجة واحدة)"
-];
-questions.forEach((q,i)=>{ q.qAr = qTranslations[i]; });
 const whyNot = [
   [
     "Atomization, not the monochromator, produces neutral atoms.",
@@ -402,6 +390,56 @@ const whyNot = [
     null,
     "A wider slit does not remove chemical interference and can worsen selectivity/background.",
     "Changing to a tungsten-halogen lamp does not fix matrix interference during hydride generation."
+  ]
+];
+const whyNotAr = [
+  [
+    "المذرّي هو الذي ينتج الذرات المتعادلة، وليس الموحّد اللوني.",
+    "المصباح هو الذي يولّد الإشعاع؛ أما الموحّد اللوني فيختار منه فقط.",
+    "الموحّد اللوني لا يغيّر تركيز المادة المراد تحليلها.",
+    null
+  ],
+  [
+    "لا بد أن تتحول المادة المراد تحليلها إلى بخار/ذرات قادرة على الامتصاص.",
+    "كل عنصر يُقاس عند طوله الموجي المميز، وليس كل العناصر عند أطوال موجية متماثلة.",
+    null,
+    "امتصاص المادة للإشعاع هو القياس نفسه؛ ومنعه يزيل الإشارة."
+  ],
+  [
+    "هو مخصص تحديدًا لأشباه الفلزات/العناصر شبه المعدنية المناسبة التي تكوّن هيدريدات متطايرة.",
+    null,
+    "الكواشف الكيميائية ضرورية لتوليد الهيدريد.",
+    "يُستخدم للمحاليل بعد التحضير، وليس للعينات الصلبة فقط."
+  ],
+  [
+    "الزئبق يحتاج البخار البارد، والنحاس ليس عنصر بخار بارد؛ أما الزرنيخ فيحتاج توليد الهيدريد.",
+    null,
+    "الزرنيخ مكوّن للهيدريد، والنحاس يُقدَّر عادةً بـ FAAS، والزئبق بالبخار البارد — وهذا التسلسل يبدّل بينها.",
+    "استخدام GFAAS لكل شيء يتجاهل طرق البخار الخاصة بكل عنصر واعتبارات التركيز والإنتاجية."
+  ],
+  [
+    "الفلزات القلوية لا تكوّن الهيدريدات المتطايرة المستخدمة هنا.",
+    "الفلزات الانتقالية عمومًا ليست مواد تُحلَّل بتوليد الهيدريد؛ بل قد تسبب تداخلًا.",
+    null,
+    "الغازات النبيلة لا تكوّن هذه الهيدريدات."
+  ],
+  [
+    "الفضة لا تُقاس بتوليد البخار البارد.",
+    "الزرنيخ يستخدم توليد الهيدريد، وليس البخار البارد.",
+    null,
+    "الصوديوم عنصر يُقاس بـ FAAS باللهب، وليس بالبخار البارد."
+  ],
+  [
+    "البولومترات كاشفات حرارة للأشعة تحت الحمراء، وليست من كاشفات AFS الشائعة.",
+    null,
+    "مضخّم الشحنة ليس كاشف الضوء المعتاد في AFS.",
+    "مطيافات الكتلة تقيس نسبة الكتلة إلى الشحنة، وليس ضوء الفلورة."
+  ],
+  [
+    "زيادة جهد الكاشف لا تصلح ضعف توليد الهيدريد الناتج عن المصفوفة.",
+    null,
+    "اتساع الشق لا يزيل التداخل الكيميائي، وقد يضعف الانتقائية ويزيد الخلفية.",
+    "تغيير المصباح إلى تنجستن-هالوجين لا يصلح تداخل المصفوفة أثناء توليد الهيدريد."
   ]
 ];
 const GLOSSARY = {
@@ -608,7 +646,6 @@ const GLOSSARY = {
   "GFAAS": "الامتصاص الذري بفرن الجرافيت (GFAAS)"
 };
 const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
-const translated = new Set();
 const glossaryOpen = new Set();
 const wordHelp = new Map();
 function glossaryMatches(item){
@@ -646,18 +683,11 @@ function buildQuestionTitle(position, item, qIdx){
 function buildHelp(item,qIdx){
   const wrap=el("div","q-help");
   const controls=el("div","help-controls");
-  const tBtn=el("button","help-btn", translated.has(qIdx)?"إخفاء ترجمة السؤال":"ترجمة السؤال علميًا 🌐");
-  tBtn.type="button"; tBtn.setAttribute("aria-expanded",String(translated.has(qIdx)));
-  tBtn.addEventListener("click",()=>{ translated.has(qIdx)?translated.delete(qIdx):translated.add(qIdx); save(); render(); });
   const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
   gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
   gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
-  controls.append(tBtn,gBtn);
+  controls.append(gBtn);
   wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
-  const tr=el("div","q-translation ar"+(translated.has(qIdx)?" show":""));
-  tr.lang="ar"; tr.dir="rtl";
-  const tp=el("p"); tp.append(el("span","label","ترجمة السؤال: "),document.createTextNode(item.qAr||""));
-  tr.appendChild(tp); wrap.appendChild(tr);
   const term=wordHelp.get(qIdx);
   const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
   if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
@@ -707,7 +737,7 @@ function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
-      translated: [...translated], glossaryOpen: [...glossaryOpen],
+      glossaryOpen: [...glossaryOpen],
       theme: document.documentElement.dataset.theme || "dark"
     }));
   } catch (_) { /* storage may be unavailable; quiz still works */ }
@@ -721,7 +751,6 @@ function load() {
       if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
     });
     (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
-    (s.translated || []).forEach(k => { if (questions[k]) translated.add(k); });
     (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
     if (Array.isArray(s.order) && s.order.length === questions.length &&
         new Set(s.order).size === questions.length && s.order.every(k => Number.isInteger(k) && questions[k])) order = s.order;
@@ -847,7 +876,7 @@ function render() {
     const fb = el("div", "feedback" + (revealed.has(qIdx) && (!examMode || examSubmitted) ? " show" : ""));
     const lines = [
       ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
-      ["Explanation:", item.note]
+      ["Explanation / reason for the correct choice:", item.note]
     ];
     lines.forEach(([label, text]) => {
       const p = el("p", "en"); p.lang = "en"; p.dir = "ltr";
@@ -855,7 +884,7 @@ function render() {
       fb.appendChild(p);
     });
     const arBox = el("div", "ar"); arBox.lang = "ar"; arBox.dir = "rtl";
-    [["الشرح:", item.noteAr]].forEach(([label, text]) => {
+    [["الشرح وسبب الاختيار الصحيح:", item.noteAr]].forEach(([label, text]) => {
       const p = el("p");
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       arBox.appendChild(p);
@@ -869,6 +898,15 @@ function render() {
         ul.appendChild(el("li", "", labels[oIdx] + ". " + whyNot[qIdx][oIdx]));
     });
     wn.appendChild(ul); fb.appendChild(wn);
+    const wnAr = el("div", "why-not ar"); wnAr.lang = "ar"; wnAr.dir = "rtl";
+    wnAr.appendChild(el("p", "", ""));
+    wnAr.firstChild.append(el("span", "label", "ليه الاختيارات التانية غلط؟ "));
+    const ulAr = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNotAr[qIdx] && whyNotAr[qIdx][oIdx])
+        ulAr.appendChild(el("li", "", labels[oIdx] + ". " + whyNotAr[qIdx][oIdx]));
+    });
+    wnAr.appendChild(ulAr); arBox.appendChild(wnAr);
     fb.appendChild(arBox);
     fs.appendChild(fb);
     card.appendChild(fs);
@@ -889,7 +927,7 @@ document.getElementById("revealAllBtn").addEventListener("click", () => {
   live.textContent = "All explanations revealed.";
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  picked.clear(); revealed.clear(); translated.clear(); glossaryOpen.clear(); wordHelp.clear();
+  picked.clear(); revealed.clear(); glossaryOpen.clear(); wordHelp.clear();
   stopExam();
   wrongOnly = false;
   document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");

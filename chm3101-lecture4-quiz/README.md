@@ -5,7 +5,7 @@ Interactive quiz for Lecture 4 (HGAAS, CVAAS, Monochromator & Detectors): 8 exac
 Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/
 
 ## Features
-- English questions/options preserved exactly; English explanation plus Arabic translation (RTL)
+- English questions/options only, preserved exactly; explanation and reason for the correct choice in English and Arabic (RTL), plus why-not notes for wrong options in both languages
 - Topic colours and analysis: HGAAS (3), CVAAS (1), Monochromator (1), Detectors (1), Vapor Generation (1), Technique Choice (1), weakest-topic hint
 - Score, answered count, coloured progress bar with live percentage, completion summary
 - Exam mode: 15-minute timer, explanations hidden until submit or time up
@@ -13,7 +13,7 @@ Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lect
 - Progress saved in the browser (localStorage), light/dark theme, larger text
 - Light animation (fade/pop/shake) respecting reduced-motion; accessible, mobile responsive
 - Print / save as PDF with explanations, copy-result button
-- Optional scientific Arabic translation of each question (toggle per question), tap-a-word meanings in the question, and a per-question glossary of key terms
+- Tap-a-word meanings in the question and a per-question glossary of key terms (questions themselves stay English only)
 - Zero dependencies: plain HTML/CSS/JavaScript, no external library or CDN, works offline after first load and scales easily to 300+ students on GitHub Pages.
 
 Built by Ali Zahran, third-year Special Chemistry student at Capital University, beginner programmer, with AI assistance. Verify explanations against course notes.
