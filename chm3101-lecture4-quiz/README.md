@@ -25,3 +25,8 @@ Built by Ali Zahran, third-year Special Chemistry student at Capital University,
 - Questions/options English only verbatim; explanation + reason for the correct choice and why-not notes for wrong options in English and Arabic.
 - Cross-links to Lectures 1–4, collapsed quick-reference drawer, richer copy-result summary.
 - Static (non-sticky) toolbar that scrolls away; RTL/LTR isolation, keyboard arrows + 1–4, safe-area/44px targets, reduced-motion/contrast, guarded localStorage.
+
+## Update 2026-12-21 — dynamic in-place answers
+- Answering, glossary and word-meaning clicks now update only that question card in place; score/progress/topic analysis update without rebuilding all questions, reloading, or jumping scroll. Focus is preserved with `preventScroll`.
+- Compact dynamic header/toolbar/navigation for mobile: two-column controls, horizontally scrollable topic/lecture chips, static toolbar.
+- GitHub libraries considered: Idiomorph and morphdom (DOM morphing), Alpine.js (reactive markup), and htmx (server-driven swaps). None was added: targeted vanilla DOM replacement is smaller, keeps the single-file/offline GitHub Pages design, avoids CDN/rewrite/event-listener risks, and directly fixes the refresh/jump cause.

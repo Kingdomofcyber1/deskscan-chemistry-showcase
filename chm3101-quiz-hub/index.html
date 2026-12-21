@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CHM 3101 – Lectures 1–4 Quiz Hub</title>
 <meta name="description" content="CHM 3101 Spectrophotometric Methods of Analysis 2 interactive quizzes, Lectures 1 to 4, with unified progress and weakest-topic summary.">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/?v=20261221c">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/?v=20261221d">
 <style>
 :root{--bg:#0f172a;--card:#1e293b;--card2:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--border:#334155;--ok:#22c55e}
 *{box-sizing:border-box}body{margin:0;padding:24px max(16px,env(safe-area-inset-left)) max(64px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-right));font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
@@ -19,6 +19,10 @@ h1{margin:0 0 6px;font-size:1.5rem}header p{margin:0;color:var(--muted)}.ar{unic
 section{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin:16px 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}}
+
+/* Dynamic hub polish */
+body{overflow-anchor:none}.card{transition:border-color .18s ease,transform .15s ease}.card:active{transform:scale(.992)}
+.bar i{transition:width .45s ease}@media(max-width:560px){body{padding-top:14px}header{padding:16px}.grid{grid-template-columns:1fr 1fr;gap:9px}.card{padding:14px}section{padding:14px 16px}}
 </style>
 </head>
 <body>
@@ -52,7 +56,7 @@ try{shared=JSON.parse(localStorage.getItem("chm3101-progress-v1")||"{}")}catch(_
 const cards=document.getElementById("cards");
 lectures.forEach(L=>{
  const s=shared["lecture"+L.n];
- const a=document.createElement("a");a.className="card";a.href="../chm3101-lecture"+L.n+"-quiz/";
+ const a=document.createElement("a");a.className="card";a.href="../chm3101-lecture"+L.n+"-quiz/?v=20261221d";
  const pct=s?Math.round(s.answered/s.total*100):0;
  a.innerHTML="<strong>"+L.title+" quiz →</strong><span>"+L.desc+"</span><span>"+L.total+" questions</span>"+
   '<div class="prog">'+(s?("Score "+s.score+" / "+s.total+" · Answered "+s.answered+" / "+s.total):"Not started yet · لسه ما بدأتش")+'</div>'+

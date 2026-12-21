@@ -8,9 +8,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="CHM 3101 – Lecture 4 Interactive Quiz">
 <meta property="og:description" content="8 questions on HGAAS, CVAAS, Monochromator and Detectors, with sources, correct answers, and explanations in English and Arabic.">
-<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221c">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221d">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221c">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221d">
 <title>CHM 3101 – Lecture 4 Interactive Quiz</title>
 <style>
   :root{
@@ -155,6 +155,29 @@
   @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}html[data-theme="light"]{--muted:#1e293b;--border:#475569}.opt-btn,.btn,.help-btn{border-width:2px}}
   @media (forced-colors:active){.opt-btn.correct,.opt-btn.wrong,.badge.topic{forced-color-adjust:none}}
   @media print{.cross-links{display:none!important}.reference{break-inside:avoid}}
+
+  /* Dynamic in-place update polish (2026-12-21): no full-page flicker on answer */
+  html{scroll-behavior:auto}
+  body{overflow-anchor:none}
+  header{padding:18px 20px;margin-bottom:12px}
+  .toolbar{padding:12px 14px;margin-bottom:12px}
+  .progress{margin:8px 0 8px}.progress-label{margin-bottom:8px}
+  .controls{gap:7px}.controls .btn{padding:8px 11px}
+  .legend,.cross-links{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;margin-bottom:10px;scrollbar-width:thin}
+  .legend span,.cross-links a{flex:0 0 auto;scroll-snap-align:start}
+  .cross-links a{min-width:118px}
+  .cross-links.prev-next a{flex:1 1 0;min-width:0}
+  .reference{margin-bottom:12px}.analysis{margin-bottom:12px}
+  .q-card{animation:none;scroll-margin-top:16px}
+  .feedback{animation:none}
+  .q-card.just-updated .feedback.show{animation:fadeUp .28s ease both}
+  .opt-btn{transition:background-color .18s ease,border-color .18s ease,transform .12s ease}
+  .opt-btn:active:not(:disabled){transform:scale(.992)}
+  @media(max-width:560px){
+    body{padding-top:12px}header{padding:15px 16px}.toolbar{padding:11px 12px}
+    .controls{display:grid;grid-template-columns:1fr 1fr}.controls .btn{width:100%;min-width:0}
+    .timer{align-self:center;text-align:center}.q-card{scroll-margin-top:12px}
+  }
 </style>
 </head>
 <body>
@@ -197,13 +220,13 @@
     <span class="topic-Technique"><i></i>Technique · اختيار التقنية</span>
   </div>
   <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
-    <a href="../chm3101-quiz-hub/?v=20261221c">🏠 Course hub · كل المحاضرات</a>
-    <a href="../chm3101-lecture1-quiz/?v=20261221c">Lecture 1 quiz</a>
-    <a href="../chm3101-lecture2-quiz/?v=20261221c">Lecture 2 quiz</a>
-    <a href="../chm3101-lecture3-quiz/?v=20261221c">Lecture 3 quiz</a>
-    <a href="../chm3101-lecture4-quiz/?v=20261221c" aria-current="page">Lecture 4 quiz</a>
+    <a href="../chm3101-quiz-hub/?v=20261221d">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/?v=20261221d">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/?v=20261221d">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/?v=20261221d">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/?v=20261221d" aria-current="page">Lecture 4 quiz</a>
   </nav>
-  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture3-quiz/?v=20261221c">← Previous: Lecture 3</a><span></span></nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture3-quiz/?v=20261221d">← Previous: Lecture 3</a><span></span></nav>
   <details class="reference">
     <summary>HGAAS vs CVAAS — quick reference · مرجع سريع</summary>
     <table>
@@ -676,10 +699,7 @@ function buildQuestionTitle(position, item, qIdx){
     b.title="معنى الكلمة"; b.setAttribute("aria-label","معنى: "+shown);
     b.addEventListener("click",()=>{
       if(wordHelp.get(qIdx)===best) wordHelp.delete(qIdx); else wordHelp.set(qIdx,best);
-      render();
-      const card=document.getElementById("question-"+qIdx);
-      const box=card && card.querySelector(".word-box.show");
-      if(box) box.scrollIntoView&&box.scrollIntoView({block:"nearest"});
+      updateCard(qIdx,{focusWord:shown});
     });
     title.appendChild(b);
     rest=rest.slice(bestAt+best.length);
@@ -691,7 +711,7 @@ function buildHelp(item,qIdx){
   const controls=el("div","help-controls");
   const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
   gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
-  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
+  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); updateCard(qIdx,{focusGlossary:true}); });
   controls.append(gBtn);
   wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
   const term=wordHelp.get(qIdx);
@@ -829,14 +849,10 @@ function renderAnalysis() {
     ? "Revise first: " + weakest.topic + " (" + weakest.pct + "%). · راجع أولًا موضوع " + weakest.topic + " لأنه الأضعف حتى الآن."
     : "Answer questions to see which topic needs revision. · جاوب على الأسئلة لتعرف الموضوع الذي يحتاج مراجعة."));
 }
-function render() {
-  root.replaceChildren();
-  let shown = 0;
-  order.forEach((qIdx, position) => {
+function buildCard(qIdx, position) {
     const item = questions[qIdx];
     const userChoice = picked.get(qIdx);
-    if (wrongOnly && !(userChoice !== undefined && userChoice !== item.answer)) return;
-    shown++;
+    if (wrongOnly && !(userChoice !== undefined && userChoice !== item.answer)) return null;
 
     const card = el("section", "q-card topic-" + item.topic);
     card.id = "question-" + qIdx;
@@ -884,9 +900,7 @@ function render() {
           : oIdx === item.answer
           ? "Correct. " + item.note
           : "Incorrect. Correct answer: " + labels[item.answer] + ". " + item.options[item.answer];
-        save(); updateScore(); render();
-        const next = document.getElementById("question-" + qIdx);
-        if (next) next.scrollIntoView&&next.scrollIntoView({ block: "nearest" });
+        save(); updateScorePreservingScroll(); updateCard(qIdx,{focusChoice:oIdx});
       });
       opts.appendChild(btn);
     });
@@ -929,14 +943,45 @@ function render() {
     fb.appendChild(arBox);
     fs.appendChild(fb);
     card.appendChild(fs);
-    root.appendChild(card);
+    return card;
+}
+function render() {
+  const fragment = document.createDocumentFragment();
+  let shown = 0;
+  order.forEach((qIdx, position) => {
+    const card = buildCard(qIdx, position);
+    if (card) { fragment.appendChild(card); shown++; }
   });
   if (shown === 0) {
-    root.appendChild(el("section", "q-card",
+    fragment.appendChild(el("section", "q-card",
       wrongOnly ? "No wrong answers to review yet. Answer questions first, then use this filter."
                 : "No questions to show."));
   }
+  root.replaceChildren(fragment);
   updateScore();
+}
+function updateScorePreservingScroll() {
+  const y = window.scrollY;
+  const before = analysisBox.offsetHeight + doneBanner.offsetHeight;
+  updateScore();
+  const delta = (analysisBox.offsetHeight + doneBanner.offsetHeight) - before;
+  if (delta) window.scrollTo({top:y+delta,behavior:"instant"});
+}
+function updateCard(qIdx, focus = {}) {
+  const old = document.getElementById("question-" + qIdx);
+  if (!old) { render(); return; }
+  const y = window.scrollY;
+  const fresh = buildCard(qIdx, order.indexOf(qIdx));
+  if (!fresh) { old.remove(); return; }
+  fresh.classList.add("just-updated");
+  old.replaceWith(fresh);
+  let target = null;
+  if (Number.isInteger(focus.focusChoice)) target = fresh.querySelectorAll(".opt-btn")[focus.focusChoice];
+  else if (focus.focusGlossary) target = fresh.querySelector(".help-btn");
+  else if (focus.focusWord) target = [...fresh.querySelectorAll(".word-help")].find(b => b.textContent === focus.focusWord);
+  if (target && !target.disabled) target.focus({preventScroll:true});
+  else if (Number.isInteger(focus.focusChoice)) { fresh.tabIndex = -1; fresh.focus({preventScroll:true}); }
+  if (window.scrollY !== y) window.scrollTo({top:y,behavior:"instant"});
 }
 
 document.getElementById("revealAllBtn").addEventListener("click", () => {
@@ -1019,7 +1064,7 @@ document.getElementById("copyBtn").addEventListener("click", async (e) => {
   const text = "CHM 3101 – Lecture 4 Interactive Quiz\nScore: " + correctCount() +
     " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
     "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
-    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221c";
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/?v=20261221d";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";
