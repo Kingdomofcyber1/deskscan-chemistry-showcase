@@ -1,9 +1,9 @@
 # CHM 3101 – Final Exam Simulator
 
-Random final exam from a 128-question mega bank (Final 2026 Form A 45, Final 2025 Form D 28, Mid Term 22, 2nd Exam 14, 3rd Exam AFS 7, Misc/Numerical 12) + 2 worked problems.
+Random final exam from a 128-question mega bank (Final 2026 Form A 45, Final 2025 Form D 28, Mid Term 22, 2nd Exam 14, 3rd Exam AFS 7, Misc/Numerical 12) + 2 essay problems.
 
 - Questions and options shuffle every attempt (Mulberry32 seeded RNG + Fisher–Yates); same seed code reproduces the same exam.
-- Timer, category filter, exam/practice modes, bilingual EN/AR explanations, glossary, weak-topic practice (≥3 answered, <70%), wrong-only review, autosave in localStorage.
+- Timer, category filter, exam/practice modes, bilingual EN/AR explanations, glossary, weak-topic practice (≥3 answered, <70%), wrong-only review, autosave in localStorage; essay answers self-checked against model solutions.
 - Toolbar is static (not sticky), answers update in place without refresh.
 
 ## Build (Python + CSS + C++)

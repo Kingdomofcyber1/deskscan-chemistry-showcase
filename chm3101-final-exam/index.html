@@ -6,7 +6,7 @@
 <title>CHM 3101 – Final Exam Simulator (Random Mega Bank)</title>
 <meta name="description" content="Random CHM 3101 final exam from 128 questions: Finals 2025/2026, Mid Term, 2nd Exam, AFS, misc and numerical, bilingual explanations.">
 <link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-final-exam/">
-<link rel="stylesheet" href="style.css?v=20261221i">
+<link rel="stylesheet" href="style.css?v=20261221j">
 </head>
 <body>
 <div class="container">
@@ -15,17 +15,17 @@
 <p id="bankInfo">Loading question bank…</p>
 <p>Every attempt shuffles questions <b>and</b> options with a seed code — same seed = same exam, new seed = new exam.</p>
 <p class="ar" lang="ar" dir="rtl">كل محاولة أسئلة واختيارات عشوائية مختلفة، وبعد الإجابة شرح عربي وإنجليزي. التولبار مش ثابت، بيتحرك مع الصفحة.</p>
-<p><a href="../chm3101-quiz-hub/?v=20261221i" style="color:#7dd3fc">← Lectures 1–7 Hub / هب المحاضرات</a></p>
+<p><a href="../chm3101-quiz-hub/?v=20261221j" style="color:#7dd3fc">← Lectures 1–7 Hub / هب المحاضرات</a></p>
 </header>
 
 <section class="panel" aria-label="Exam setup">
 <div class="controls">
-<label>Category / الفئة<select id="cat"></select></label>
+<label class="wide">Category / الفئة<select id="cat"></select></label>
 <label>Questions / عدد الأسئلة<select id="count"><option>20</option><option selected>40</option><option>60</option><option value="all">All / الكل</option></select></label>
 <label>Time (minutes) / الوقت<select id="mins"><option>15</option><option selected>45</option><option>60</option><option>90</option><option>120</option></select></label>
-<label>Mode / الوضع<select id="mode"><option value="exam">Exam — feedback at end / فاينل</option><option value="practice">Practice — instant feedback / تدريب</option></select></label>
+<label>Mode / الوضع<select id="mode"><option value="exam">Exam / فاينل</option><option value="practice">Practice / تدريب</option></select></label>
 <label>Explanation / الشرح<select id="lang"><option value="both">English + عربي</option><option value="en">English only</option><option value="ar">عربي فقط</option></select></label>
-<label>Seed code / كود الامتحان<input id="seed" inputmode="numeric" placeholder="empty = random"></label>
+<label class="wide">Seed code / كود الامتحان<input id="seed" inputmode="numeric" placeholder="empty = random"></label>
 </div>
 <div class="row">
 <button class="btn amber" id="newBtn">🎲 New random exam / امتحان عشوائي جديد</button>
@@ -46,16 +46,11 @@
 <main id="quiz"></main>
 
 <section class="panel">
-<h2>Final 5 Jan 2025 – Worked Problems / مسائل محلولة</h2>
+<h2>Final 5 Jan 2025 – Essay Problems / أسئلة مقالية</h2><p>Write your full solution first, then reveal the model answer and self-check. <span class="ar" lang="ar" dir="rtl">اكتب حلك كامل الأول، وبعدين اظهر الحل النموذجي وراجع نفسك.</span></p>
 <div id="problems"></div>
 </section>
 
-<section class="panel">
-<h2>How it was built / اتبنى إزاي</h2>
-<p>Python builds and validates the question bank (<code>tools/build.py</code> → <code>questions.json</code>), CSS is a separate file (<code>style.css</code>), and a compiled C++ utility (<code>tools/validator.cpp</code>) independently validates the bank and reproduces the seeded shuffle. The browser itself runs JavaScript because GitHub Pages is static hosting — Python/C++ cannot run in your browser there.</p>
-<p class="ar" lang="ar" dir="rtl">بايثون بيبني ويتحقق من البنك، وCSS ملف لوحده، وC++ أداة تحقق وخلط بتتجمع وتتختبر في الريبو. المتصفح بيشتغل JavaScript لأن GitHub Pages استضافة ثابتة.</p>
-</section>
 </div>
-<script src="app.js?v=20261221i"></script>
+<script src="app.js?v=20261221j"></script>
 </body>
 </html>

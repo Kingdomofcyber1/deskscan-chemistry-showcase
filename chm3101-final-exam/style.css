@@ -34,3 +34,17 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px}
 @media(max-width:560px){header{padding:16px}.q-card,.panel{padding:14px}h1{font-size:1.25rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 @media(prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}}
+
+.essay-card{border:1px solid var(--border);border-radius:10px;padding:16px;margin-top:14px}.essay-label{display:block;font-weight:700}.essay-card textarea{width:100%;box-sizing:border-box;margin-top:8px;padding:12px;border-radius:8px;border:1px solid var(--border);background:#0f172a;color:var(--text);font:inherit;line-height:1.6}.check{display:flex;gap:10px;align-items:flex-start;margin:10px 0}.check input{width:22px;height:22px;flex:0 0 auto}.essay-status{color:var(--muted)}
+
+.controls label{min-width:0}.controls select,.controls input{width:100%;min-width:0;max-width:100%}
+@media(max-width:640px){
+ .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .controls .wide{grid-column:1/-1}
+ .controls label{font-size:.9rem;line-height:1.35;overflow-wrap:anywhere}
+ .controls select,.controls input{padding:10px 8px;font-size:.95rem}
+ .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .row .btn{width:100%;min-width:0;padding:10px 8px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+ .row .btn:first-child{grid-column:1/-1}
+}
+@media(max-width:340px){.controls{grid-template-columns:1fr}.row{grid-template-columns:1fr}.row .btn:first-child{grid-column:auto}}

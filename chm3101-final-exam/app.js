@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 let BANK=[],PROBLEMS=[],exam=[],picked={},finished=false,deadline=null,timerInt=null,seed=0;
-const KEY="chm3101-final-exam-v1";
+const KEY="chm3101-final-exam-v1",EKEY="chm3101-final-essays-v1";let essays={};try{essays=JSON.parse(localStorage.getItem(EKEY))||{}}catch(e){} function saveEssays(){try{localStorage.setItem(EKEY,JSON.stringify(essays))}catch(e){}}
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function shuffle(arr,rng){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -37,7 +37,7 @@ function topics(){const m={};exam.forEach(q=>{m[q.topic]=m[q.topic]||{n:0,c:0,ar
 function renderResults(){const m=topics();let h=`<h2>Result / النتيجة: ${score()} / ${exam.length} (${exam.length?Math.round(score()/exam.length*100):0}%)</h2>`;
  Object.entries(m).sort((a,b)=>(a[1].c/Math.max(1,a[1].n))-(b[1].c/Math.max(1,b[1].n))).forEach(([t,v])=>{const pct=v.n?Math.round(v.c/v.n*100):0;const weak=v.n>=3&&pct<70;
   h+=`<div class="topic-row"><span>${esc(t)} · <span class="ar" lang="ar" dir="rtl">${esc(v.ar)}</span> ${weak?"⚠️ weak / ضعيف":""}</span><b>${v.c}/${v.n} (${pct}%)</b></div><div class="bar"><i style="width:${pct}%"></i></div>`});
- $("results").innerHTML=h;$("results").hidden=false}
+ const done=PROBLEMS.filter((p,i)=>(essays[i]&&essays[i].text&&essays[i].text.trim())).length;h+=`<p><b>Essay problems / الأسئلة المقالية:</b> ${done}/${PROBLEMS.length} attempted / تمت محاولتها — self-checked, not auto-graded / مراجعة ذاتية بدون تصحيح تلقائي.</p>`;$("results").innerHTML=h;$("results").hidden=false}
 function startTimer(){clearInterval(timerInt);const tick=()=>{if(!deadline){$("timer").textContent="";return}let s=Math.max(0,Math.round((deadline-Date.now())/1000));
   $("timer").textContent="⏱ "+String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
   if(s<=0&&!finished)finish()};tick();timerInt=setInterval(tick,500)}
@@ -47,16 +47,28 @@ function newExam(pool){seed=($("seed").value?parseInt($("seed").value,10):Math.f
  exam=shuffle(src,rng).slice(0,n).map(q=>({...q,options:shuffle(q.options,rng)}));
  picked={};finished=false;deadline=Date.now()+parseInt($("mins").value,10)*60000;
  $("results").hidden=true;renderAll(false);startTimer();save();scrollTo({top:0})}
-function finish(){finished=true;deadline=null;clearInterval(timerInt);$("timer").textContent="⏱ 00:00";renderAll(false);renderResults();save()}
+function finish(){finished=true;deadline=null;clearInterval(timerInt);$("timer").textContent="⏱ 00:00";renderAll(false);renderProblems();renderResults();save()}
 function restore(){try{const s=JSON.parse(localStorage.getItem(KEY));if(!s||!s.ids||!s.ids.length)return false;
   seed=s.seed;$("seed").value=seed;$("cat").value=s.cat;$("count").value=s.count;$("mins").value=s.mins;$("mode").value=s.mode;$("lang").value=s.lang;
   exam=s.ids.map((id,i)=>{const q=BANK.find(x=>x.id===id);if(!q)return null;return{...q,options:s.optOrder[i].map(oid=>q.options.find(o=>o.id===oid))}}).filter(Boolean);
   picked=s.picked||{};finished=!!s.finished;deadline=finished?null:s.deadline;
   renderAll(false);if(finished)renderResults();startTimer();return true}catch(e){return false}}
-async function init(){const r=await fetch("questions.json?v=20261221i");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
+
+const RUBRICS=[
+[["Set up calibration / slope from standards","عملت المعايرة وحسبت الميل من القياسيات"],["Used sample signal 238 in the calibration equation","استخدمت إشارة العينة 238 في معادلة المعايرة"],["Got about 5.28 mg Na/L with units","وصلت لحوالي 5.28 mg Na/L بالوحدات"]],
+[["Regression slope and intercept calculated","حسبت ميل الانحدار والجزء المقطوع"],["Found phosphorus concentration about 5146 mg/L","وجدت تركيز الفوسفور حوالي 5146 mg/L"],["Converted P mass to Na₂HPO₄ mass using molar masses","حوّلت كتلة الفوسفور لكتلة Na₂HPO₄ بالكتل المولية"],["Purity about 95.5%","النقاوة حوالي 95.5%"]]];
+function renderProblems(){const root=$("problems");root.innerHTML="";PROBLEMS.forEach((p,i)=>{essays[i]=essays[i]||{text:"",revealed:false,checks:[]};const st=essays[i];const card=document.createElement("article");card.className="essay-card";
+card.innerHTML=`<h3 dir="ltr">Essay ${i+1}. ${esc(p.title)}</h3><p dir="ltr">${esc(p.body)}</p><label class="essay-label">Your solution / حلك<textarea rows="7" dir="auto" placeholder="Write your steps, equations, units and final answer… / اكتب الخطوات والمعادلات والوحدات والنتيجة النهائية…">${esc(st.text||"")}</textarea></label><div class="row"><button type="button" class="btn amber reveal">Reveal model solution / اظهر الحل النموذجي</button><span class="essay-status">${st.text&&st.text.trim()?"Attempt saved ✓ / المحاولة محفوظة":"Write an attempt first / اكتب محاولة الأول"}</span></div><div class="model" ${st.revealed?"":"hidden"}><p dir="ltr"><b>Model solution:</b> ${esc(p.sol_en)}</p><p class="ar" lang="ar" dir="rtl"><b>الحل النموذجي:</b> ${esc(p.sol_ar)}</p><h4>Self-check / راجع نفسك</h4>${(RUBRICS[i]||[]).map((r,j)=>`<label class="check"><input type="checkbox" data-j="${j}" ${st.checks&&st.checks[j]?"checked":""}> <span>${esc(r[0])} — <span class="ar" lang="ar" dir="rtl">${esc(r[1])}</span></span></label>`).join("")}</div>`;
+const ta=card.querySelector("textarea"),btn=card.querySelector(".reveal"),status=card.querySelector(".essay-status"),model=card.querySelector(".model");
+const sync=()=>{btn.disabled=!(ta.value.trim()||finished);status.textContent=ta.value.trim()?"Attempt saved ✓ / المحاولة محفوظة":"Write an attempt first / اكتب محاولة الأول"};
+ta.oninput=()=>{st.text=ta.value;saveEssays();sync()};sync();
+btn.onclick=()=>{st.revealed=true;saveEssays();model.hidden=false;btn.disabled=true};
+card.querySelectorAll(".check input").forEach(c=>c.onchange=()=>{st.checks=st.checks||[];st.checks[+c.dataset.j]=c.checked;saveEssays()});
+root.appendChild(card)})}
+async function init(){const r=await fetch("questions.json?v=20261221j");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
  $("bankInfo").textContent=`${BANK.length} questions · Final 2026 (45) · Final 2025 (28) · Mid Term (22) · 2nd Exam (14) · AFS (7) · Misc/Num (12) · + 2 worked problems`;
  const cats=["All",...new Set(BANK.map(q=>q.category))];$("cat").innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join("");
- $("problems").innerHTML=PROBLEMS.map(p=>`<details><summary dir="ltr">${esc(p.title)}</summary><p dir="ltr">${esc(p.body)}</p><p dir="ltr"><b>Solution:</b> ${esc(p.sol_en)}</p><p class="ar" lang="ar" dir="rtl"><b>الحل:</b> ${esc(p.sol_ar)}</p></details>`).join("");
+ renderProblems();
  if(!restore())newExam()}
 $("newBtn").onclick=()=>{$("seed").value="";newExam()};
 $("seedBtn").onclick=()=>newExam();
