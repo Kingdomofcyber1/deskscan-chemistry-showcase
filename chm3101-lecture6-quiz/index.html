@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CHM 3101 Lecture 6 interactive quiz: AFS transitions, sources and interferences. 8 questions with sources, correct answers, and explanations in English and Arabic.">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CHM 3101 – Lecture 6 Interactive Quiz">
+<meta property="og:description" content="20 questions on AES/OES, FES, ICP-OES, MIP-AES and LIBS, with sources, correct answers, and explanations in English and Arabic.">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture6-quiz/?v=20261221g">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture6-quiz/?v=20261221g">
+<title>CHM 3101 – Lecture 6 Interactive Quiz</title>
+<style>
+  :root{
+    --bg:#0f172a;--card:#1e293b;--card2:#16233a;--text:#f8fafc;--muted:#cbd5e1;
+    --accent:#38bdf8;--accent-ink:#0f172a;--ok:#22c55e;--ok-bg:rgba(22,163,74,.18);
+    --bad:#f87171;--bad-bg:rgba(220,38,38,.18);--border:#334155;--focus:#facc15;
+    --radius:14px;--font-scale:1;
+  }
+  html[data-theme="light"]{
+    --bg:#f1f5f9;--card:#ffffff;--card2:#e8eef7;--text:#0f172a;--muted:#475569;
+    --accent:#0369a1;--accent-ink:#ffffff;--ok:#15803d;--ok-bg:#dcfce7;
+    --bad:#b91c1c;--bad-bg:#fee2e2;--border:#cbd5e1;--focus:#b45309;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;padding:24px 16px 64px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.55;font-size:calc(16px * var(--font-scale))}
+  .container{max-width:920px;margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px 12px;background:var(--focus);color:#000}
+  header{background:linear-gradient(135deg,#134e4a,#0f172a);color:#f8fafc;border:1px solid var(--border);
+    border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
+  header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
+  header p{margin:0;color:#cbd5e1}
+  .toolbar{position:static;background:var(--card);border:1px solid var(--border);
+    border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .score{font-weight:800;color:var(--accent);font-size:1.05rem}
+  .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
+  .progress>div{height:100%;width:0;background:var(--accent);transition:width .3s ease}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .btn{background:var(--accent);color:var(--accent-ink);border:1px solid transparent;border-radius:9px;
+    padding:9px 14px;font-weight:700;cursor:pointer;font:inherit;min-height:48px}
+  .btn.secondary{background:var(--card2);color:var(--text);border-color:var(--border)}
+  .btn[aria-pressed="true"]{outline:3px solid var(--focus);outline-offset:1px}
+  button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .q-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    padding:18px 20px;margin-bottom:16px;scroll-margin-top:150px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{padding:0;width:100%}
+  .q-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;font-size:.82rem}
+  .badge{background:var(--card2);color:var(--accent);border:1px solid var(--border);
+    padding:2px 9px;border-radius:999px;font-weight:650}
+  .q-title{font-size:1.06rem;font-weight:750;margin:0 0 12px;display:block;white-space:pre-line;line-height:1.75;text-align:left}
+  .options{display:grid;gap:8px}
+  .opt-btn{width:100%;text-align:left;background:var(--card2);color:var(--text);border:1px solid var(--border);
+    border-radius:10px;padding:12px 14px;font:inherit;cursor:pointer;min-height:48px}
+  .opt-btn:hover:not(:disabled){border-color:var(--accent)}
+  .opt-btn.correct{background:var(--ok-bg);border-color:var(--ok);font-weight:750}
+  .opt-btn.wrong{background:var(--bad-bg);border-color:var(--bad)}
+  .opt-btn:disabled{cursor:default;opacity:1}
+  .mark{font-weight:900;margin-right:6px}
+  .feedback{display:none;margin-top:12px;background:var(--card2);border-left:4px solid var(--ok);
+    border-radius:8px;padding:12px 14px}
+  .feedback.show{display:block}
+  .feedback p{margin:5px 0}
+  .label{color:var(--accent);font-weight:800}
+  .banner{display:none;background:var(--ok-bg);border:1px solid var(--ok);border-radius:var(--radius);
+    padding:16px 18px;margin-bottom:16px;font-weight:700}
+  .banner.show{display:block}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:24px}
+  @media (max-width:560px){
+    body{padding:14px 10px 48px}
+    header,.q-card{padding:16px}
+    .controls .btn{flex:1 1 calc(50% - 8px)}
+    .q-card{scroll-margin-top:210px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+  .progress>div{background:linear-gradient(90deg,#38bdf8,#22c55e,#facc15);transition:width .45s ease}
+  .progress-label{font-size:.85rem;color:var(--muted);font-weight:700;margin-top:-6px;margin-bottom:10px}
+  .topic-Signal{--topic:#38bdf8}.topic-Sources{--topic:#34d399}.topic-Interferences{--topic:#f59e0b}.topic-Transitions{--topic:#a78bfa}.topic-Technique{--topic:#fb7185}
+  .q-card{border-left:6px solid var(--topic,var(--border));animation:fadeUp .45s ease both}
+  .badge.topic{color:#0f172a;background:var(--topic);border-color:transparent}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .legend span{border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.85rem;font-weight:700;background:var(--card)}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--topic)}
+  .ar{direction:rtl;text-align:right;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif}
+  .ar .label{color:var(--topic,var(--accent))}
+  .feedback{animation:fadeUp .35s ease both}
+  .opt-btn.correct{animation:pop .35s ease}
+  .opt-btn.wrong{animation:shake .35s ease}
+  .banner.show{animation:pop .5s ease}
+  .analysis{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin-bottom:16px}
+  .analysis h2{margin:0 0 10px;font-size:1.05rem}
+  .topic-row{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;margin:8px 0}
+  .topic-bar{height:10px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden}
+  .topic-bar>div{height:100%;background:var(--topic);width:0;transition:width .45s ease}
+  .timer{font-weight:900;color:var(--accent);font-size:1.05rem}
+  .timer.low{color:var(--bad)}
+  .opt-btn.selected{border-color:var(--accent);outline:2px solid var(--accent);font-weight:750}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pop{0%{transform:scale(.98)}55%{transform:scale(1.015)}100%{transform:scale(1)}}
+  @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+  @media print{
+    .toolbar,.controls,.skip,.legend{display:none!important}
+    body{background:#fff;color:#000;padding:0}
+    .q-card,header{break-inside:avoid;border-color:#999;background:#fff;color:#000}
+    header p{color:#333}
+    .feedback{display:block!important;background:#fff}
+    .opt-btn{background:#fff;color:#000}
+  }
+
+  .q-help{margin:0 0 12px}
+  .help-controls{display:flex;flex-wrap:wrap;gap:8px}
+  .help-btn{background:transparent;color:var(--accent);border:1px dashed var(--accent);border-radius:999px;padding:6px 12px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;min-height:40px}
+  .help-btn[aria-expanded="true"]{background:var(--card2)}
+  .word-box,.glossary-box{display:none;margin-top:10px;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+  .word-box.show,.glossary-box.show{display:block;animation:fadeUp .3s ease both}
+  .word-help{display:inline;background:none;border:0;color:inherit;font:inherit;font-weight:inherit;line-height:inherit;padding:0;margin:0;cursor:pointer;direction:ltr;unicode-bidi:isolate;vertical-align:baseline;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-decoration-skip-ink:none}
+  .word-help:hover,.word-help:focus-visible{color:var(--accent)}
+  .glossary-box dl{margin:0;display:grid;gap:6px}
+  .glossary-box dt{font-weight:800;color:var(--accent)}
+  .glossary-box dd{margin:0}
+  .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
+  @media print{.help-controls,.help-hint{display:none!important}.glossary-box{display:block!important;background:#fff}.word-help{text-decoration:none}}
+
+
+  /* Lectures 1-4 unified enhancements */
+  .toolbar{position:static;top:auto;z-index:auto}
+  body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
+  .help-btn{min-height:48px}
+  .word-help{padding-block:0;margin-block:0}
+  .q-title,.opt-btn,.feedback .en{direction:ltr;unicode-bidi:isolate}
+  .ar{unicode-bidi:isolate}
+  bdi{unicode-bidi:isolate}
+  .cross-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .cross-links a{flex:1 1 120px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:48px}
+  .cross-links a:hover,.cross-links a:focus-visible{border-color:var(--accent)}
+  .cross-links a[aria-current="page"]{background:var(--accent);color:#082f49;border-color:var(--accent)}
+  .reference{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:6px 18px;margin:0 0 16px}
+  .reference summary{cursor:pointer;font-weight:800;color:var(--accent);padding:12px 0;min-height:48px}
+  .reference table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.93rem}
+  .reference th,.reference td{border:1px solid var(--border);padding:9px 10px;text-align:left;vertical-align:top}
+  .reference th{background:var(--card2)}
+  .why-not{margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
+  .why-not ul{margin:6px 0 0;padding-left:20px}
+  .why-not li{margin:4px 0}
+  @media (max-width:560px){.reference{padding:4px 12px}.reference th,.reference td{padding:7px}.topic-row{grid-template-columns:112px 1fr auto}}
+  @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}html[data-theme="light"]{--muted:#1e293b;--border:#475569}.opt-btn,.btn,.help-btn{border-width:2px}}
+  @media (forced-colors:active){.opt-btn.correct,.opt-btn.wrong,.badge.topic{forced-color-adjust:none}}
+  @media print{.cross-links{display:none!important}.reference{break-inside:avoid}}
+
+  /* Dynamic in-place update polish (2026-12-21): no full-page flicker on answer */
+  html{scroll-behavior:auto}
+  body{overflow-anchor:none}
+  header{padding:18px 20px;margin-bottom:12px}
+  .toolbar{padding:12px 14px;margin-bottom:12px}
+  .progress{margin:8px 0 8px}.progress-label{margin-bottom:8px}
+  .controls{gap:7px}.controls .btn{padding:8px 11px}
+  .legend,.cross-links{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px;margin-bottom:10px;scrollbar-width:thin}
+  .legend span,.cross-links a{flex:0 0 auto;scroll-snap-align:start}
+  .cross-links a{min-width:118px}
+  .cross-links.prev-next a{flex:1 1 0;min-width:0}
+  .reference{margin-bottom:12px}.analysis{margin-bottom:12px}
+  .q-card{animation:none;scroll-margin-top:16px}
+  .feedback{animation:none}
+  .q-card.just-updated .feedback.show{animation:fadeUp .28s ease both}
+  .opt-btn{transition:background-color .18s ease,border-color .18s ease,transform .12s ease}
+  .opt-btn:active:not(:disabled){transform:scale(.992)}
+  @media(max-width:560px){
+    body{padding-top:12px}header{padding:15px 16px}.toolbar{padding:11px 12px}
+    .controls{display:grid;grid-template-columns:1fr 1fr}.controls .btn{width:100%;min-width:0}
+    .timer{align-self:center;text-align:center}.q-card{scroll-margin-top:12px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#quizRoot">Skip to questions</a>
+<div class="container">
+  <header>
+    <h1>CHM 3101 – Lecture 6 Interactive Quiz</h1>
+    <p>Exact questions from your previously sent exams mapped to Lecture 6 (AFS Transitions, Sources &amp; Interferences)</p>
+  </header>
+
+  <div class="toolbar" aria-label="Quiz controls">
+    <div class="score" id="scoreBox" role="status">Score: 0 / 8 | Answered: 0 / 8</div>
+    <div class="progress" role="progressbar" id="progressBar" aria-label="Quiz progress"
+         aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+      <div id="progressFill"></div>
+    </div>
+    <div class="progress-label" id="progressLabel">0% answered</div>
+    <div class="controls">
+      <button type="button" class="btn secondary" id="revealAllBtn">Reveal All Explanations</button>
+      <button type="button" class="btn" id="resetBtn">Reset Quiz</button>
+      <button type="button" class="btn secondary" id="shuffleBtn" aria-pressed="false">Shuffle Questions</button>
+      <button type="button" class="btn secondary" id="nextBtn">Next Unanswered</button>
+      <button type="button" class="btn secondary" id="wrongBtn" aria-pressed="false">Review Wrong Only</button>
+      <button type="button" class="btn secondary" id="themeBtn" aria-pressed="false">Light Theme</button>
+      <button type="button" class="btn secondary" id="fontBtn">Larger Text</button>
+      <button type="button" class="btn secondary" id="copyBtn">Copy Result</button>
+      <button type="button" class="btn secondary" id="printBtn">Print / Save PDF</button>
+      <button type="button" class="btn" id="examBtn" aria-pressed="false">Exam Mode (15 min)</button>
+      <button type="button" class="btn secondary" id="submitExamBtn" hidden>Submit Exam</button>
+      <span class="timer" id="timerBox" hidden>15:00</span>
+    </div>
+  </div>
+
+  <div class="legend" aria-label="Topic colours">
+    <span class="topic-Signal"><i></i>Signal · الإشارة</span>
+    <span class="topic-Sources"><i></i>Sources · المصادر</span>
+    <span class="topic-Interferences"><i></i>Interferences · التداخلات</span>
+    <span class="topic-Transitions"><i></i>Transitions · الانتقالات</span>
+    <span class="topic-Technique"><i></i>Technique · اختيار التقنية</span>
+  </div>
+  <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 6">
+    <a href="../chm3101-quiz-hub/?v=20261221g">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/?v=20261221g">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/?v=20261221g">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/?v=20261221g">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/?v=20261221g">Lecture 4 quiz</a>
+    <a href="../chm3101-lecture5-quiz/?v=20261221g">Lecture 5 quiz</a>
+    <a href="../chm3101-lecture6-quiz/?v=20261221g" aria-current="page">Lecture 6 quiz</a>
+  </nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture5-quiz/?v=20261221g">← Previous: Lecture 5</a><span></span></nav>
+  <details class="reference">
+    <summary>AFS vs AAS vs AES — quick reference · مرجع سريع</summary>
+    <table>
+      <thead><tr><th scope="col">Point</th><th scope="col">AAS</th><th scope="col">AFS</th><th scope="col">AES/OES</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Excitation</th><td>Line source absorbed by ground-state atoms</td><td>Optical excitation (HCL/EDL/laser)</td><td>Thermal: flame/plasma/laser plasma</td></tr>
+        <tr><th scope="row">Measured signal</th><td>Decrease in transmitted radiation</td><td>Fluorescence emitted after excitation</td><td>Emission from thermally excited species</td></tr>
+        <tr><th scope="row">Watch out</th><td>Background &amp; chemical interference</td><td>Self-absorption &amp; collisional quenching</td><td>Spectral overlap &amp; ionization</td></tr>
+      </tbody>
+    </table>
+    <p lang="en" dir="ltr"><strong>Common misconceptions:</strong> AFS is not absorption — it measures emitted fluorescence. Stokes emission is longer wavelength than excitation; anti-Stokes is shorter. More concentration does not always mean more fluorescence: self-absorption/quenching can bend or reverse the response.</p>
+    <p class="ar" lang="ar" dir="rtl">الخلاصة: AAS امتصاص، وAFS فلورة منبعثة بعد إثارة ضوئية، وAES انبعاث حراري. انتبه للامتصاص الذاتي والإخماد التصادمي عند التركيز العالي أو وجود غاز غريب.</p>
+  </details>
+  <section class="analysis" id="analysisBox" aria-label="Result by topic"></section>
+  <div class="banner" id="doneBanner" role="status"></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+  <main id="quizRoot"></main>
+  <footer>CHM 3101 – Lecture 6 (AFS Transitions, Sources &amp; Interferences) · 8 questions · Progress is saved only in this browser.</footer>
+</div>
+
+<script>
+"use strict";
+const questions = [
+  {
+    "source": "3rd Exam (AFS) – Q4",
+    "slide": "Lecture 6 (lecture 6.pdf), Slides 2, 9 & 17",
+    "q": "In atomic fluorescence spectrometry, the fluorescence intensity is proportional to analyte concentration when: (1 Point)",
+    "options": [
+      "All analyte atoms are converted into excited atoms.",
+      "The excitation source intensity and experimental conditions remain constant, and fluorescence is not affected by significant self-absorption or quenching.",
+      "The excitation radiation is completely absorbed by the atomizer.",
+      "The detector operates under saturated conditions."
+    ],
+    "answer": 1,
+    "note": "Linear fluorescence response requires constant excitation intensity and experimental conditions, free from significant self-absorption or quenching.",
+    "topic": "Signal",
+    "noteAr": "الاستجابة الخطية للفلورة تحتاج شدة إثارة وظروف تجريبية ثابتة، من غير امتصاص ذاتي أو إخماد مؤثر."
+  },
+  {
+    "source": "3rd Exam (AFS) – Q5",
+    "slide": "Lecture 6 (lecture 6.pdf), Slide 12",
+    "q": "Which of the following is most suitable as an excitation source for conventional atomic fluorescence spectrometry? (1 Point)",
+    "options": [
+      "A tungsten-halogen lamp.",
+      "A deuterium lamp.",
+      "An element-specific hollow cathode lamp.",
+      "A broadband infrared source."
+    ],
+    "answer": 2,
+    "note": "Element-specific line sources (such as HCL/EDL) provide selective excitation matching the analyte's atomic transition.",
+    "topic": "Sources",
+    "noteAr": "المصادر الخطية الخاصة بالعنصر مثل HCL وEDL تثير انتقال الذرة المطلوب انتقائيًا."
+  },
+  {
+    "source": "3rd Exam (AFS) – Q6",
+    "slide": "Lecture 6 (lecture 6.pdf), Slides 4 & 17",
+    "q": "An analyst observes that fluorescence intensity decreases when analyte concentration becomes very high, despite maintaining constant excitation-source intensity. Which phenomenon could explain this behaviour? (1 Point)",
+    "options": [
+      "Self-absorption of emitted fluorescence by ground-state analyte atoms.",
+      "Improved atomization efficiency.",
+      "Increased detector sensitivity.",
+      "Complete elimination of spectral interference."
+    ],
+    "answer": 0,
+    "note": "At very high concentrations, abundant ground-state atoms reabsorb emitted fluorescence photons before they reach the detector.",
+    "topic": "Interferences",
+    "noteAr": "عند التركيز العالي جدًا تعيد ذرات الحالة الأرضية الكثيرة امتصاص فوتونات الفلورة قبل وصولها للكاشف."
+  },
+  {
+    "source": "3rd Exam (AFS) – Q7",
+    "slide": "Lecture 6 (lecture 6.pdf), Slides 5–6 & 8",
+    "q": "Two fluorescence measurements are performed on the same molecular system: Measurement I: Excitation at 400 nm and emission at 500 nm. Measurement II: Excitation at 500 nm and emission at 400 nm. Which interpretation is correct? (1 Point)",
+    "options": [
+      "Both measurements represent Stokes fluorescence.",
+      "Measurement I represents Stokes fluorescence, while Measurement II represents anti-Stokes fluorescence.",
+      "Measurement I represents anti-Stokes fluorescence, while Measurement II represents Stokes fluorescence.",
+      "Both measurements represent resonance fluorescence."
+    ],
+    "answer": 1,
+    "note": "Measurement I emits at a longer wavelength (500 nm > 400 nm, Stokes shift); Measurement II emits at a shorter wavelength (400 nm < 500 nm, anti-Stokes).",
+    "topic": "Transitions",
+    "noteAr": "القياس I ينبعث عند طول موجي أطول (500 أكبر من 400 نانومتر، إزاحة ستوكس)، والقياس II عند طول موجي أقصر (400 أصغر من 500، ضد ستوكس)."
+  },
+  {
+    "source": "3rd Exam (AFS) – Q8",
+    "slide": "Lecture 6 (lecture 6.pdf), Slides 2 & 9",
+    "q": "AFS and AAS are both used for the determination of a trace metal. Which statement correctly distinguishes the analytical signals? A. AAS measures emitted radiation, whereas AFS measures absorbed radiation. B. Both techniques measure the decrease in transmitted excitation radiation. C. AAS measures absorption of characteristic radiation, whereas AFS measures radiation emitted following optical excitation. D. Both techniques rely exclusively on thermal excitation of atoms. Correct answer: C (1 Point)",
+    "options": [
+      "AAS measures emitted radiation, whereas AFS measures absorbed radiation.",
+      "Both techniques measure the decrease in transmitted excitation radiation.",
+      "AAS measures absorption of characteristic radiation, whereas AFS measures radiation emitted following optical excitation.",
+      "Both techniques rely exclusively on thermal excitation of atoms."
+    ],
+    "answer": 2,
+    "note": "AAS measures absorbed characteristic light, while AFS measures fluorescence photons emitted after optical excitation.",
+    "topic": "Technique",
+    "noteAr": "AAS يقيس الضوء المميز الممتص، بينما AFS يقيس فوتونات الفلورة المنبعثة بعد الإثارة الضوئية."
+  },
+  {
+    "source": "3rd Exam (AFS) – Q10",
+    "slide": "Lecture 6 (lecture 6.pdf), Slide 17",
+    "q": "A sample produces a lower fluorescence signal after introducing a high concentration of a foreign gas into the atomization cell. The most likely explanation is: (1 Point)",
+    "options": [
+      "Increased fluorescence quantum yield.",
+      "Collisional quenching of excited analyte atoms.",
+      "Increased population of ground-state analyte atoms.",
+      "Enhanced excitation efficiency."
+    ],
+    "answer": 1,
+    "note": "Collisions with foreign gas molecules deactivate excited atoms non-radiatively (collisional quenching), reducing fluorescence intensity.",
+    "topic": "Interferences",
+    "noteAr": "تصادمات جزيئات الغاز الغريب تعطّل الذرات المثارة من غير إشعاع (إخماد تصادمي)، فتقل شدة الفلورة."
+  },
+  {
+    "source": "Misc MCQ – Q22",
+    "slide": "Lecture 6 (lecture 6.pdf), Slide 12",
+    "q": "Which light source is commonly used in AFS?",
+    "options": [
+      "Deuterium lamp",
+      "Laser",
+      "IR source",
+      "Tungsten filament lamp"
+    ],
+    "answer": 1,
+    "note": "Lasers (along with EDLs/line sources) are commonly used in AFS for high-intensity, narrow-band excitation.",
+    "topic": "Sources",
+    "noteAr": "الليزر، ومعه EDL والمصادر الخطية، شائع في AFS لإثارة عالية الشدة وضيقة النطاق."
+  },
+  {
+    "source": "Misc MCQ – Q25",
+    "slide": "Lecture 6 (lecture 6.pdf), Slides 9 & 17",
+    "q": "Chemical interferences in AFS are:",
+    "options": [
+      "More severe than in AAS",
+      "Less severe because atoms are in ground states",
+      "Eliminated completely",
+      "Only from ionization"
+    ],
+    "answer": 1,
+    "note": "Selective optical excitation of ground-state atoms and vapor-generation separation generally reduce chemical/matrix interferences compared with thermal emission.",
+    "topic": "Interferences",
+    "noteAr": "الإثارة الضوئية الانتقائية لذرات الحالة الأرضية وفصل توليد البخار يقللان عمومًا التداخلات الكيميائية والمصفوفة مقارنة بالانبعاث الحراري."
+  }
+];
+const whyNot = [
+  [
+    "Fluorescence needs only a fraction excited; complete conversion is unrealistic and unnecessary.",
+    "",
+    "Complete absorption would break proportionality and cause self-absorption.",
+    "Saturation destroys the concentration relationship."
+  ],
+  [
+    "Tungsten-halogen is a broad continuum source, mainly visible, not element-selective.",
+    "Deuterium is a UV continuum source used for background correction, not selective excitation.",
+    "",
+    "Infrared cannot excite the usual UV-visible atomic transitions."
+  ],
+  [
+    "",
+    "Better atomization would raise, not lower, the signal.",
+    "Higher detector sensitivity would raise the measured signal.",
+    "Removing spectral interference would not cause the fall."
+  ],
+  [
+    "Measurement II emits at shorter wavelength, so it is not Stokes.",
+    "",
+    "The labels are reversed: I is Stokes, II is anti-Stokes.",
+    "Resonance fluorescence emits at the excitation wavelength."
+  ],
+  [
+    "The techniques are reversed in this option.",
+    "Only AAS is based on decreased transmitted radiation.",
+    "",
+    "AFS uses optical excitation; AAS absorption is not thermal emission."
+  ],
+  [
+    "Higher quantum yield would increase fluorescence.",
+    "",
+    "More ground-state atoms alone does not explain quenching by foreign gas.",
+    "Better excitation would increase, not decrease, signal."
+  ],
+  [
+    "Deuterium is a continuum/background source, not the usual intense AFS excitation.",
+    "",
+    "Infrared lacks energy for typical atomic fluorescence transitions.",
+    "Tungsten filament is a broad visible continuum source."
+  ],
+  [
+    "AFS is generally less, not more, prone to chemical interference in this comparison.",
+    "",
+    "Interferences are reduced, not eliminated completely.",
+    "Ionization is not the only possible source."
+  ]
+];
+const whyNotAr = [
+  [
+    "الفلورة تحتاج إثارة جزء فقط؛ التحويل الكامل غير واقعي وغير لازم.",
+    "",
+    "الامتصاص الكامل يكسر التناسب ويسبب امتصاصًا ذاتيًا.",
+    "التشبع يدمر العلاقة مع التركيز."
+  ],
+  [
+    "التونجستن-هالوجين مصدر مستمر واسع، أساسًا في المرئي، وليس انتقائيًا للعنصر.",
+    "الديوتيريوم مصدر UV مستمر لتصحيح الخلفية، وليس إثارة انتقائية.",
+    "",
+    "الأشعة تحت الحمراء لا تثير الانتقالات الذرية المعتادة في UV والمرئي."
+  ],
+  [
+    "",
+    "تحسن التذرية يرفع الإشارة لا يخفضها.",
+    "زيادة حساسية الكاشف ترفع الإشارة المقاسة.",
+    "إزالة التداخل الطيفي لا تسبب الانخفاض."
+  ],
+  [
+    "القياس II ينبعث عند طول موجي أقصر، فليس ستوكس.",
+    "",
+    "التسميتان معكوستان: I ستوكس وII ضد ستوكس.",
+    "فلورة الرنين تنبعث عند طول موجة الإثارة نفسه."
+  ],
+  [
+    "التقنيتان معكوستان في هذا الاختيار.",
+    "AAS فقط يعتمد على نقص الإشعاع النافذ.",
+    "",
+    "AFS يستخدم إثارة ضوئية، وامتصاص AAS ليس انبعاثًا حراريًا."
+  ],
+  [
+    "زيادة العائد الكمي تزيد الفلورة.",
+    "",
+    "زيادة ذرات الحالة الأرضية وحدها لا تفسر الإخماد بالغاز الغريب.",
+    "تحسن الإثارة يزيد الإشارة لا ينقصها."
+  ],
+  [
+    "الديوتيريوم مصدر مستمر/خلفية، وليس إثارة AFS الشديدة المعتادة.",
+    "",
+    "الأشعة تحت الحمراء طاقتها لا تكفي لانتقالات الفلورة الذرية المعتادة.",
+    "فتيلة التونجستن مصدر مرئي مستمر واسع."
+  ],
+  [
+    "AFS عمومًا أقل عرضة للتداخل الكيميائي في هذه المقارنة، لا أكثر.",
+    "",
+    "التداخلات تقل ولا تختفي تمامًا.",
+    "التأين ليس المصدر الوحيد الممكن."
+  ]
+];
+const GLOSSARY = {
+  "saturated conditions": "ظروف التشبع",
+  "broadband": "واسع النطاق",
+  "deuterium lamp": "مصباح الديوتيريوم",
+  "ground-state atoms": "ذرات الحالة الأرضية",
+  "gate delay": "تأخير البوابة الزمنية (انتظار قبل بدء الكشف)",
+  "radial viewing": "المشاهدة الشعاعية (من جانب البلازما)",
+  "axial viewing": "المشاهدة المحورية (على طول البلازما، حساسية أعلى)",
+  "spray chamber": "غرفة الرش (تفصل القطرات الكبيرة قبل البلازما)",
+  "plasma torch": "مشعل البلازما (الأنبوبة التي تتكون فيها البلازما)",
+  "Boltzmann distribution": "توزيع بولتزمان (توزيع الذرات على مستويات الطاقة حسب الحرارة)",
+  "graphite furnace AAS": "مطيافية الامتصاص الذري بفرن الجرافيت (GFAAS)",
+  "graphite furnace atomic absorption spectrometry": "مطيافية الامتصاص الذري بفرن الجرافيت (GFAAS)",
+  "flame atomic absorption spectroscopy": "مطيافية الامتصاص الذري باللهب (FAAS)",
+  "flame AAS": "الامتصاص الذري باللهب (FAAS)",
+  "cold-vapor AAS": "الامتصاص الذري بالبخار البارد",
+  "hydride-generation AAS": "الامتصاص الذري بتوليد الهيدريد",
+  "detection limits": "حدود الكشف: أقل تركيز يمكن كشفه بثقة",
+  "detection limit": "حد الكشف: أقل تركيز يمكن كشفه بثقة",
+  "sample throughput": "إنتاجية العينات: عدد العينات المحللة في زمن معين",
+  "throughput": "الإنتاجية: عدد العينات في زمن معين",
+  "trace-element analysis": "تحليل العناصر النزرة: عناصر بتركيزات منخفضة جدًا",
+  "fuel-to-oxidant ratio": "نسبة الوقود إلى المؤكسد",
+  "characteristic wavelength": "الطول الموجي المميز للعنصر",
+  "oxide formation": "تكوّن الأكاسيد",
+  "chemical interferences": "التداخلات الكيميائية",
+  "chemical interference": "التداخل الكيميائي",
+  "interference management": "إدارة التداخلات والتحكم فيها",
+  "quality control": "مراقبة الجودة",
+  "sample matrix": "مصفوفة العينة: كل مكوّناتها عدا المادة المراد تحليلها",
+  "environmental laboratory": "مختبر بيئي",
+  "aqueous samples": "عينات مائية",
+  "pyrolysis": "التحلل الحراري",
+  "ashing": "الترميد: إزالة المصفوفة بالحرارة قبل التذرية",
+  "drying": "التجفيف",
+  "cleaning": "التنظيف",
+  "atomization": "التذرية: تحويل العينة إلى ذرات حرة",
+  "residual analyte": "المادة المتبقية المراد تحليلها",
+  "contamination": "التلوث",
+  "graphite tube": "أنبوب الجرافيت",
+  "furnace program": "برنامج الفرن: تسلسل درجات الحرارة والأزمنة",
+  "viscous sample": "عينة لزجة",
+  "viscosity": "اللزوجة",
+  "reproducibility": "قابلية التكرار: تقارب النتائج عند إعادة القياس",
+  "sample aspiration": "سحب العينة إلى الجهاز",
+  "aspiration": "السحب/الشفط",
+  "aerosol formation": "تكوّن الرذاذ",
+  "aerosol droplets": "قطرات الرذاذ",
+  "aerosol": "الرذاذ: قطرات سائل دقيقة معلقة في غاز",
+  "nebulizer": "المرذاذ: يحوّل السائل إلى رذاذ",
+  "nebulization": "الترذاذ: تحويل السائل إلى قطرات رذاذ",
+  "monochromator": "الموحّد اللوني: يختار طولًا موجيًا محددًا",
+  "atomic number": "العدد الذري",
+  "nuclear spin": "اللف النووي",
+  "replicates": "قياسات مكررة للعينة نفسها",
+  "isotopes": "النظائر",
+  "element-specific radiation": "إشعاع خاص بالعنصر",
+  "sodium": "الصوديوم",
+  "atomizer": "المذرّي: يحوّل العينة إلى ذرات حرة",
+  "flame burner": "موقد اللهب",
+  "ICP torch": "شعلة البلازما المقترنة حثيًا (ICP)",
+  "microwave cavity": "تجويف الميكروويف",
+  "sensitivity": "الحساسية: تغير الإشارة مقابل تغير التركيز",
+  "acetylene": "الأسيتيلين: غاز وقود اللهب",
+  "nitrous oxide": "أكسيد النيتروز: غاز مؤكسد ل لهب أسخن",
+  "releasing agents": "العوامل المحرِّرة: تحرر المادة من المتداخلات",
+  "matrix components": "مكوّنات المصفوفة",
+  "excitation": "الإثارة: رفع الذرات لحالة طاقة أعلى",
+  "plasma": "البلازما: غاز مؤين شديد الحرارة",
+  "molecular vapor": "بخار جزيئي",
+  "solid particulates": "جسيمات صلبة",
+  "slope": "الميل",
+  "atomization efficiency": "كفاءة التذرية: نسبة العينة المتحولة لذرات حرة",
+  "detected mass": "الكتلة المكتشفة",
+  "hydride-forming": "مكوِّن للهيدريد",
+  "metals": "الفلزات",
+  "flame temperature": "درجة حرارة اللهب",
+  "efficient atomization": "تذرية كفؤة/فعالة",
+  "atomic absorption spectroscopy": "مطيافية الامتصاص الذري (AAS)",
+  "atomic fluorescence spectrometry": "مطيافية الفلورة الذرية (AFS)",
+  "flame emission spectroscopy": "مطيافية الانبعاث باللهب",
+  "hollow cathode lamp": "مصباح الكاثود المجوف (HCL)",
+  "electrodeless discharge lamp": "مصباح التفريغ عديم الأقطاب (EDL)",
+  "background correction": "تصحيح الخلفية",
+  "calibration blank": "بلانك المعايرة: محلول من دون المادة المراد تحليلها لقياس استجابة الخلفية",
+  "calibration curve": "منحنى المعايرة: علاقة الإشارة بالتركيز",
+  "calibration standard": "محلول قياسي للمعايرة معلوم التركيز",
+  "standard-additions method": "طريقة الإضافات القياسية",
+  "standard addition": "الإضافة القياسية: إضافة كميات معلومة من المادة إلى العينة نفسها",
+  "fundamental principle": "المبدأ الأساسي",
+  "characteristic wavelengths": "الأطوال الموجية المميزة للعنصر",
+  "ground-state": "الحالة الأرضية: أقل حالة طاقة",
+  "ground state": "الحالة الأرضية: أقل حالة طاقة",
+  "excited state": "الحالة المثارة: حالة طاقة أعلى",
+  "excited atoms": "ذرات مثارة",
+  "analyte": "المادة أو العنصر المراد تحليله",
+  "concentration": "التركيز",
+  "plasma temperature": "درجة حرارة البلازما",
+  "line intensity": "شدة الخط الطيفي",
+  "population": "عدد الذرات الموجودة في حالة معينة",
+  "ionization energies": "طاقات التأين",
+  "electronic transitions": "الانتقالات الإلكترونية",
+  "fluorescence intensity": "شدة الفلورة",
+  "excitation source": "مصدر الإثارة",
+  "self-absorption": "الامتصاص الذاتي",
+  "quenching": "الإخماد: فقد طاقة الإثارة من دون انبعاث مفيد",
+  "collisional quenching": "الإخماد بالتصادم",
+  "atomization cell": "خلية التذرية: مكان تحويل العينة إلى ذرات حرة",
+  "atomizer": "المذرّي: الجزء الذي يحوّل العينة إلى ذرات",
+  "trace metal": "فلز نزر: فلز بتركيز منخفض جدًا",
+  "resonance fluorescence": "فلورة الرنين: طول موجة الانبعاث يساوي طول موجة الامتصاص",
+  "Stokes fluorescence": "فلورة ستوكس: الانبعاث عند طول موجي أطول من الإثارة",
+  "anti-Stokes fluorescence": "فلورة ضد ستوكس: الانبعاث عند طول موجي أقصر من الإثارة",
+  "vibrational transitions": "الانتقالات الاهتزازية",
+  "infrared": "الأشعة تحت الحمراء (IR)",
+  "wavelength": "الطول الموجي",
+  "radiation": "الإشعاع",
+  "absorb": "يمتص",
+  "emit": "ينبعث / يُصدر",
+  "emission": "الانبعاث",
+  "absorption": "الامتصاص",
+  "fluorescence": "الفلورة: انبعاث ضوء بعد الإثارة بالضوء",
+  "molecules": "الجزيئات",
+  "ions": "الأيونات",
+  "mass-to-charge ratios": "نسب الكتلة إلى الشحنة",
+  "drift": "انحراف تدريجي صغير في القيمة",
+  "detector": "الكاشف",
+  "saturated": "مشبَّع: وصل إلى حد لا يستجيب بعده لزيادة الإشارة",
+  "quantum yield": "العائد الكمي: كفاءة تحويل الإثارة إلى فلورة",
+  "foreign gas": "غاز غريب غير مكوّنات العينة",
+  "spectral-line broadening": "اتساع الخط الطيفي",
+  "excessively high current": "تيار عالٍ بشكل مفرط",
+  "lamp current": "تيار المصباح",
+  "matrix": "المصفوفة: كل مكوّنات العينة عدا المادة المراد تحليلها",
+  "reagent": "الكاشف الكيميائي",
+  "diluted": "مخفَّفة",
+  "dilution": "التخفيف",
+  "volumetric flask": "الدورق الحجمي",
+  "absorbance": "الامتصاصية (A)",
+  "linear": "خطي",
+  "extrapolate": "الاستقراء: مدّ الخط خارج المدى المقاس",
+  "x-intercept": "تقاطع المحور السيني",
+  "deuterium": "الديوتيريوم: نظير الهيدروجين",
+  "scattering": "التشتت",
+  "continuum": "طيف متصل غير مقسّم إلى خطوط",
+  "line spectrum": "طيف خطي",
+  "cathode": "الكاثود: القطب السالب",
+  "radiofrequency": "ترددات الراديو (RF)",
+  "microwave": "الموجات الميكروية",
+  "slit width": "عرض الشق",
+  "boiling point": "درجة الغليان",
+  "sample introduction rate": "معدل إدخال العينة",
+  "accessible flame conditions": "ظروف لهب يمكن الوصول إليها عمليًا",
+  "alkali": "قلوي",
+  "sodium": "الصوديوم",
+  "potassium": "البوتاسيوم",
+  "zinc": "الزنك",
+  "copper": "النحاس",
+  "signal": "الإشارة",
+  "validated": "مُتحقق من صلاحيته",
+  "range": "المدى",
+  "hydride-generation AFS": "الفلورة الذرية بتوليد الهيدريد",
+  "hydride generation AFS": "الفلورة الذرية بتوليد الهيدريد",
+  "cold vapor AFS": "الفلورة الذرية بالبخار البارد",
+  "cold-vapor": "البخار البارد",
+  "cold vapor": "البخار البارد",
+  "hydride generation": "توليد الهيدريد: تحويل العنصر إلى هيدريد غازي متطاير",
+  "hydride-generation": "توليد الهيدريد: تحويل العنصر إلى هيدريد غازي متطاير",
+  "hydride-forming elements": "العناصر المكوّنة للهيدريدات",
+  "analytical wavelength": "الطول الموجي التحليلي: الطول الموجي المستخدم للقياس",
+  "unwanted radiation": "الإشعاع غير المرغوب",
+  "neutral atoms": "ذرات متعادلة: ذرات بلا شحنة صافية",
+  "lamp radiation": "إشعاع المصباح",
+  "analytical sensitivity": "الحساسية التحليلية",
+  "vapor phase": "الطور البخاري/الغازي",
+  "measurement system": "نظام القياس",
+  "metalloid": "شبه فلز",
+  "reaction conditions": "ظروف التفاعل",
+  "chemical form": "الصورة/الحالة الكيميائية",
+  "chemical reagents": "الكواشف الكيميائية",
+  "solid samples": "عينات صلبة",
+  "arsenic": "الزرنيخ (As)",
+  "mercury": "الزئبق (Hg)",
+  "alkali metals": "الفلزات القلوية",
+  "transition metals": "الفلزات الانتقالية",
+  "noble gases": "الغازات النبيلة",
+  "silver": "الفضة",
+  "photomultiplier tubes": "أنابيب المضاعف الضوئي (PMTs): كاشفات تضخّم الإشارة الضوئية الضعيفة",
+  "IR bolometers": "البولومترات تحت الحمراء: كاشفات حرارة للأشعة تحت الحمراء",
+  "charge amplifier": "مضخّم الشحنة",
+  "mass spectrometers": "مطيافات الكتلة",
+  "arsenic recovery": "استرداد الزرنيخ: نسبة ما يُقاس فعليًا مما هو موجود",
+  "recovery": "الاسترداد: نسبة المقاس إلى الموجود فعليًا",
+  "matrix interference": "تداخل المصفوفة: تأثير مكوّنات العينة الأخرى على القياس",
+  "masking procedures": "إجراءات الحجب: ربط المتداخلات لمنع تأثيرها",
+  "masking": "الحجب: منع المتداخل من التأثير بربطه كيميائيًا",
+  "fluorescence detector": "كاشف الفلورة",
+  "sample preparation": "تحضير العينة",
+  "tungsten-halogen lamp": "مصباح التنجستن-هالوجين",
+  "excitation lamp": "مصباح الإثارة",
+  "resonance line": "خط الرنين: الخط الطيفي الرئيسي لامتصاص العنصر",
+  "filler-gas": "غاز الملء داخل المصباح",
+  "optical path": "المسار البصري: مسار الضوء داخل الجهاز",
+  "volatile": "متطاير: يتحول بسهولة إلى بخار/غاز",
+  "arsine": "الأرسين (AsH₃): هيدريد الزرنيخ الغازي المتطاير",
+  "dynode": "الداينود: قطب داخل PMT يضخّم الإلكترونات",
+  "room temperature": "درجة حرارة الغرفة",
+  "AFS": "مطيافية الفلورة الذرية (AFS)",
+  "HGAAS": "الامتصاص الذري بتوليد الهيدريد (HGAAS)",
+  "CVAAS": "الامتصاص الذري بالبخار البارد (CVAAS)",
+  "FAAS": "الامتصاص الذري باللهب (FAAS)",
+  "GFAAS": "الامتصاص الذري بفرن الجرافيت (GFAAS)",
+  "ICP-OES": "مطيافية الانبعاث البصري بالبلازما المقترنة حثيًا (ICP-OES)",
+  "ICP-AES": "مطيافية الانبعاث الذري بالبلازما المقترنة حثيًا (ICP-AES)",
+  "MP-AES": "مطيافية الانبعاث الذري ببلازما الميكروويف (MP-AES)",
+  "MIP-OES": "مطيافية الانبعاث البصري ببلازما الميكروويف (MIP-OES)",
+  "LIBS": "مطيافية الانهيار المستحث بالليزر (LIBS)",
+  "laser-induced breakdown spectroscopy": "مطيافية الانهيار المستحث بالليزر (LIBS)",
+  "atomic emission spectroscopy": "مطيافية الانبعاث الذري (AES)",
+  "axial observation": "المشاهدة المحورية: على طول البلازما",
+  "radial observation": "المشاهدة الشعاعية: عبر البلازما",
+  "axial": "محوري: على طول المحور",
+  "radial": "شعاعي: عبر القطر",
+  "trace element": "عنصر نزر: بتركيز منخفض جدًا",
+  "dilute aqueous sample": "عينة مائية مخففة",
+  "emission lines": "خطوط الانبعاث",
+  "emission line": "خط الانبعاث",
+  "ionic emission": "الانبعاث الأيوني",
+  "atomic emission": "الانبعاث الذري",
+  "interfering element": "عنصر متداخل",
+  "spectral overlap": "التداخل الطيفي",
+  "adjacent background correction": "تصحيح الخلفية المجاورة",
+  "conveyor belt": "حزام ناقل",
+  "metal alloys": "سبائك معدنية",
+  "alloy": "سبيكة",
+  "recycling": "إعادة التدوير",
+  "multielement": "متعدد العناصر",
+  "multi-element": "متعدد العناصر",
+  "time-gated detection": "الكشف بالبوابة الزمنية: تأخير القياس لتجاوز الخلفية المبكرة",
+  "continuum emission": "انبعاث الطيف المتصل",
+  "ablation": "الاستئصال: إزالة مادة من السطح بالليزر",
+  "laser pulse": "نبضة ليزر",
+  "dissolved salts": "أملاح ذائبة",
+  "dissolved-solids": "مواد صلبة ذائبة",
+  "environmental sample": "عينة بيئية",
+  "digest": "محلول الهضم: العينة بعد إذابتها بالهضم",
+  "nebulizer gas flow": "تدفق غاز المرذاذ",
+  "residence time": "زمن البقاء في البلازما",
+  "RF power": "قدرة الترددات الراديوية",
+  "aspiration rate": "معدل السحب",
+  "salt deposition": "ترسب الأملاح",
+  "blockage": "انسداد",
+  "geological digests": "هضمات جيولوجية",
+  "nitrogen generator": "مولّد نيتروجين من الهواء",
+  "argon supply": "إمداد الأرجون",
+  "excitation temperature": "درجة حرارة الإثارة",
+  "self-absorption": "الامتصاص الذاتي",
+  "natural broadening": "الاتساع الطبيعي للخط",
+  "Doppler broadening": "اتساع دوبلر الحراري للخط",
+  "pressure broadening": "اتساع الضغط/التصادم للخط",
+  "line width": "عرض الخط الطيفي",
+  "DC arc": "قوس التيار المستمر",
+  "arc/spark emission": "انبعاث القوس/الشرارة",
+  "flame photometry": "قياس الانبعاث باللهب",
+  "matrix effect": "تأثير المصفوفة",
+  "internal standards": "معايير داخلية",
+  "internal standard": "معيار داخلي",
+  "matrix matching": "مطابقة المصفوفة",
+  "counts": "عدّات الكاشف",
+  "corrected analytical signal": "الإشارة التحليلية المصححة",
+  "background contribution": "مساهمة الخلفية",
+  "robust plasma": "بلازما متانة/قوية التحمل",
+  "complex matrices": "مصفوفات معقدة",
+  "observation region": "منطقة المشاهدة",
+  "destabilized": "مزعزع الاستقرار",
+  "quartz torch": "شعلة الكوارتز",
+  "nitrogen stream": "تيار النيتروجين",
+  "microwave power": "قدرة الميكروويف",
+  "remote mining area": "منطقة تعدين نائية",
+  "validated capability": "قدرة مُتحقق من صلاحيتها",
+  "reabsorb": "يعيد الامتصاص",
+  "photons": "فوتونات",
+  "cheaper gases": "غازات أرخص",
+  "spectral interference": "التداخل الطيفي"
+};
+const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
+const glossaryOpen = new Set();
+const wordHelp = new Map();
+function glossaryMatches(item){
+  const text = (item.q + " " + item.options.join(" ")).toLowerCase();
+  return glossaryTerms.filter(t => text.includes(t.toLowerCase()));
+}
+function buildQuestionTitle(position, item, qIdx){
+  const title = el("span","q-title"); title.lang="en"; title.dir="ltr";
+  title.append(document.createTextNode((position+1)+". "));
+  let rest = item.q;
+  while(rest.length){
+    let best=null, bestAt=-1;
+    const lower=rest.toLowerCase();
+    for(const term of glossaryTerms){
+      const at=lower.indexOf(term.toLowerCase());
+      if(at>=0 && (bestAt<0 || at<bestAt || (at===bestAt && term.length>best.length))){best=term;bestAt=at;}
+    }
+    if(!best){ title.append(document.createTextNode(rest)); break; }
+    if(bestAt>0) title.append(document.createTextNode(rest.slice(0,bestAt)));
+    const shown=rest.slice(bestAt,bestAt+best.length);
+    const b=el("button","word-help",shown); b.type="button";
+    b.title="معنى الكلمة"; b.setAttribute("aria-label","معنى: "+shown);
+    b.addEventListener("click",()=>{
+      if(wordHelp.get(qIdx)===best) wordHelp.delete(qIdx); else wordHelp.set(qIdx,best);
+      updateCard(qIdx,{focusWord:shown});
+    });
+    title.appendChild(b);
+    rest=rest.slice(bestAt+best.length);
+  }
+  return title;
+}
+function buildHelp(item,qIdx){
+  const wrap=el("div","q-help");
+  const controls=el("div","help-controls");
+  const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
+  gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
+  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); updateCard(qIdx,{focusGlossary:true}); });
+  controls.append(gBtn);
+  wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
+  const term=wordHelp.get(qIdx);
+  const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
+  if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
+  wrap.appendChild(wb);
+  const gb=el("div","glossary-box"+(glossaryOpen.has(qIdx)?" show":""));
+  const matches=glossaryMatches(item);
+  if(matches.length){
+    const dl=el("dl");
+    matches.forEach(t=>{
+      const row=el("div"); const dd=el("dd",null,""); dd.lang="ar"; dd.dir="rtl"; dd.textContent=GLOSSARY[t];
+      row.append(el("dt","",t),dd); dl.appendChild(row);
+    });
+    gb.appendChild(dl);
+  } else gb.appendChild(el("p","","No glossary terms in this question."));
+  wrap.appendChild(gb);
+  return wrap;
+}
+
+const labels = ["A", "B", "C", "D"];
+const STORAGE_KEY = "chm3101-lecture6-quiz-v2";
+const picked = new Map();
+const revealed = new Set();
+let order = questions.map((_, i) => i);
+let shuffled = false;
+let wrongOnly = false;
+let examMode = false;
+let examSubmitted = false;
+let examTimer = null;
+let examSecondsLeft = 15 * 60;
+
+const root = document.getElementById("quizRoot");
+const scoreBox = document.getElementById("scoreBox");
+const progressBar = document.getElementById("progressBar");
+const progressFill = document.getElementById("progressFill");
+const doneBanner = document.getElementById("doneBanner");
+const live = document.getElementById("live");
+const progressLabel = document.getElementById("progressLabel");
+const analysisBox = document.getElementById("analysisBox");
+const timerBox = document.getElementById("timerBox");
+
+function correctCount() {
+  let n = 0;
+  picked.forEach((choice, idx) => { if (choice === questions[idx].answer) n++; });
+  return n;
+}
+function save() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
+      glossaryOpen: [...glossaryOpen],
+      theme: document.documentElement.dataset.theme || "dark"
+    }));
+  } catch (_) { /* storage may be unavailable; quiz still works */ }
+}
+function load() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const s = JSON.parse(raw);
+    (s.picked || []).forEach(([k, v]) => {
+      if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
+    });
+    (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
+    (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
+    if (Array.isArray(s.order) && s.order.length === questions.length &&
+        new Set(s.order).size === questions.length && s.order.every(k => Number.isInteger(k) && questions[k])) order = s.order;
+    shuffled = Boolean(s.shuffled);
+    if (s.theme === "light") document.documentElement.dataset.theme = "light";
+  } catch (_) { /* ignore corrupted saved state */ }
+}
+function updateScore() {
+  const correct = correctCount();
+  scoreBox.textContent = (examMode && !examSubmitted)
+    ? "Exam mode | Answered: " + picked.size + " / " + questions.length
+    : "Score: " + correct + " / " + questions.length +
+      " | Answered: " + picked.size + " / " + questions.length;
+  progressBar.setAttribute("aria-valuenow", String(picked.size));
+  const pctAnswered = Math.round(picked.size / questions.length * 100);
+  progressFill.style.width = pctAnswered + "%";
+  progressLabel.textContent = pctAnswered + "% answered" +
+    (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+
+  try {
+    const shared = JSON.parse(localStorage.getItem("chm3101-progress-v1") || "{}");
+    const topicStats = {};
+    questions.forEach((q, i) => {
+      topicStats[q.topic] = topicStats[q.topic] || {correct:0,total:0,answered:0};
+      topicStats[q.topic].total++;
+      if (picked.has(i)) topicStats[q.topic].answered++;
+      if (picked.get(i) === q.answer) topicStats[q.topic].correct++;
+    });
+    shared["lecture6"] = {score: correct, answered: picked.size, total: questions.length, topics: topicStats, updated: Date.now()};
+    localStorage.setItem("chm3101-progress-v1", JSON.stringify(shared));
+  } catch (_) {}
+  renderAnalysis();
+  if (picked.size === questions.length && (!examMode || examSubmitted)) {
+    const pct = Math.round(correct / questions.length * 100);
+    doneBanner.textContent = "Quiz complete: " + correct + " / " + questions.length +
+      " (" + pct + "%). Use “Review Wrong Only” to revise mistakes, or Reset Quiz to try again.";
+    doneBanner.classList.add("show");
+  } else {
+    doneBanner.classList.remove("show");
+    doneBanner.textContent = "";
+  }
+}
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function renderAnalysis() {
+  const topics = ["ICP-OES", "LIBS", "MP-AES", "AES", "Interferences", "Quantitative", "Technique"];
+  analysisBox.replaceChildren(el("h2", "", "Result by topic · النتيجة حسب الموضوع"));
+  if (examMode && !examSubmitted) {
+    analysisBox.appendChild(el("p", "", "Topic analysis appears after you submit the exam. · يظهر تحليل الموضوعات بعد تسليم الامتحان."));
+    return;
+  }
+  let weakest = null;
+  topics.forEach(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const answered = qs.filter(([, i]) => picked.has(i)).length;
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    const pct = qs.length ? Math.round(correct / qs.length * 100) : 0;
+    if (answered && (!weakest || pct < weakest.pct)) weakest = { topic, pct };
+    const row = el("div", "topic-row topic-" + topic);
+    const bar = el("div", "topic-bar"); const fill = el("div"); fill.style.width = pct + "%"; bar.appendChild(fill);
+    row.append(el("strong", "", topic), bar,
+      el("span", "", correct + " / " + qs.length + " (" + pct + "%) · answered " + answered));
+    analysisBox.appendChild(row);
+  });
+  analysisBox.appendChild(el("p", "", weakest
+    ? "Revise first: " + weakest.topic + " (" + weakest.pct + "%). · راجع أولًا موضوع " + weakest.topic + " لأنه الأضعف حتى الآن."
+    : "Answer questions to see which topic needs revision. · جاوب على الأسئلة لتعرف الموضوع الذي يحتاج مراجعة."));
+}
+function buildCard(qIdx, position) {
+    const item = questions[qIdx];
+    const userChoice = picked.get(qIdx);
+    if (wrongOnly && !(userChoice !== undefined && userChoice !== item.answer)) return null;
+
+    const card = el("section", "q-card topic-" + item.topic);
+    card.id = "question-" + qIdx;
+    const fs = el("fieldset");
+    const legend = el("legend");
+    const meta = el("span", "q-meta");
+    meta.append(el("span", "badge topic", item.topic), el("span", "badge", item.source), el("span", "badge", item.slide));
+    legend.append(meta, buildQuestionTitle(position, item, qIdx));
+    fs.appendChild(legend);
+    fs.appendChild(buildHelp(item, qIdx));
+
+    const opts = el("div", "options");
+    opts.setAttribute("role", "group");
+    opts.setAttribute("aria-label", "Answer choices for question " + (position + 1));
+    item.options.forEach((optText, oIdx) => {
+      const btn = el("button", "opt-btn");
+      btn.type = "button";
+      let prefix = labels[oIdx] + ". ";
+      const revealAnswer = userChoice !== undefined && (!examMode || examSubmitted);
+      if (examMode && !examSubmitted && userChoice === oIdx) btn.classList.add("selected");
+      if (revealAnswer) {
+        btn.disabled = true;
+        if (oIdx === item.answer) { btn.classList.add("correct"); prefix = "✓ " + prefix; }
+        else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
+      }
+      btn.textContent = prefix + optText;
+      btn.lang = "en"; btn.dir = "ltr";
+      btn.setAttribute("aria-pressed", String(userChoice === oIdx));
+      btn.setAttribute("aria-keyshortcuts", String(oIdx + 1));
+      if (revealAnswer && oIdx === item.answer)
+        btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
+      if (revealAnswer && oIdx === userChoice && oIdx !== item.answer)
+        btn.setAttribute("aria-label", "Your answer, incorrect: " + labels[oIdx] + ". " + optText);
+      btn.addEventListener("keydown", (e) => {
+        const btns = [...opts.querySelectorAll(".opt-btn:not(:disabled)")];
+        const at = btns.indexOf(btn);
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); (btns[at + 1] || btns[0]).focus(); }
+        else if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); (btns[at - 1] || btns[btns.length - 1]).focus(); }
+        else if (["1","2","3","4"].includes(e.key)) { const t = btns[Number(e.key) - 1]; if (t) { e.preventDefault(); t.click(); } }
+      });
+      btn.addEventListener("click", () => {
+        picked.set(qIdx, oIdx);
+        if (!examMode || examSubmitted) revealed.add(qIdx);
+        live.textContent = (examMode && !examSubmitted) ? "Answer saved."
+          : oIdx === item.answer
+          ? "Correct. " + item.note
+          : "Incorrect. Correct answer: " + labels[item.answer] + ". " + item.options[item.answer];
+        save(); updateScorePreservingScroll(); updateCard(qIdx,{focusChoice:oIdx});
+      });
+      opts.appendChild(btn);
+    });
+    fs.appendChild(opts);
+
+    const fb = el("div", "feedback" + (revealed.has(qIdx) && (!examMode || examSubmitted) ? " show" : ""));
+    const lines = [
+      ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
+      ["Explanation / reason for the correct choice:", item.note]
+    ];
+    lines.forEach(([label, text]) => {
+      const p = el("p", "en"); p.lang = "en"; p.dir = "ltr";
+      p.append(el("span", "label", label + " "), document.createTextNode(text));
+      fb.appendChild(p);
+    });
+    const arBox = el("div", "ar"); arBox.lang = "ar"; arBox.dir = "rtl";
+    [["الشرح وسبب الاختيار الصحيح:", item.noteAr]].forEach(([label, text]) => {
+      const p = el("p");
+      p.append(el("span", "label", label + " "), document.createTextNode(text));
+      arBox.appendChild(p);
+    });
+    const wn = el("div", "why-not en"); wn.lang = "en"; wn.dir = "ltr";
+    wn.appendChild(el("p", "", ""));
+    wn.firstChild.append(el("span", "label", "Why not the others? "));
+    const ul = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNot[qIdx] && whyNot[qIdx][oIdx])
+        ul.appendChild(el("li", "", labels[oIdx] + ". " + whyNot[qIdx][oIdx]));
+    });
+    wn.appendChild(ul); fb.appendChild(wn);
+    const wnAr = el("div", "why-not ar"); wnAr.lang = "ar"; wnAr.dir = "rtl";
+    wnAr.appendChild(el("p", "", ""));
+    wnAr.firstChild.append(el("span", "label", "ليه الاختيارات التانية غلط؟ "));
+    const ulAr = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNotAr[qIdx] && whyNotAr[qIdx][oIdx])
+        ulAr.appendChild(el("li", "", labels[oIdx] + ". " + whyNotAr[qIdx][oIdx]));
+    });
+    wnAr.appendChild(ulAr); arBox.appendChild(wnAr);
+    fb.appendChild(arBox);
+    fs.appendChild(fb);
+    card.appendChild(fs);
+    return card;
+}
+function render() {
+  const fragment = document.createDocumentFragment();
+  let shown = 0;
+  order.forEach((qIdx, position) => {
+    const card = buildCard(qIdx, position);
+    if (card) { fragment.appendChild(card); shown++; }
+  });
+  if (shown === 0) {
+    fragment.appendChild(el("section", "q-card",
+      wrongOnly ? "No wrong answers to review yet. Answer questions first, then use this filter."
+                : "No questions to show."));
+  }
+  root.replaceChildren(fragment);
+  updateScore();
+}
+function updateScorePreservingScroll() {
+  const y = window.scrollY;
+  const before = analysisBox.offsetHeight + doneBanner.offsetHeight;
+  updateScore();
+  const delta = (analysisBox.offsetHeight + doneBanner.offsetHeight) - before;
+  if (delta) window.scrollTo({top:y+delta,behavior:"instant"});
+}
+function updateCard(qIdx, focus = {}) {
+  const old = document.getElementById("question-" + qIdx);
+  if (!old) { render(); return; }
+  const y = window.scrollY;
+  const fresh = buildCard(qIdx, order.indexOf(qIdx));
+  if (!fresh) { old.remove(); return; }
+  fresh.classList.add("just-updated");
+  old.replaceWith(fresh);
+  let target = null;
+  if (Number.isInteger(focus.focusChoice)) target = fresh.querySelectorAll(".opt-btn")[focus.focusChoice];
+  else if (focus.focusGlossary) target = fresh.querySelector(".help-btn");
+  else if (focus.focusWord) target = [...fresh.querySelectorAll(".word-help")].find(b => b.textContent === focus.focusWord);
+  if (target && !target.disabled) target.focus({preventScroll:true});
+  else if (Number.isInteger(focus.focusChoice)) { fresh.tabIndex = -1; fresh.focus({preventScroll:true}); }
+  if (window.scrollY !== y) window.scrollTo({top:y,behavior:"instant"});
+}
+
+document.getElementById("revealAllBtn").addEventListener("click", () => {
+  if (examMode && !examSubmitted) { live.textContent = "Submit the exam first to reveal explanations."; return; }
+  questions.forEach((_, i) => revealed.add(i));
+  save(); render();
+  live.textContent = "All explanations revealed.";
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  picked.clear(); revealed.clear(); glossaryOpen.clear(); wordHelp.clear();
+  stopExam();
+  wrongOnly = false;
+  document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+  save(); render();
+  live.textContent = "Quiz reset.";
+  window.scrollTo({ top: 0 });
+});
+const shuffleBtn = document.getElementById("shuffleBtn");
+shuffleBtn.addEventListener("click", () => {
+  shuffled = !shuffled;
+  order = questions.map((_, i) => i);
+  if (shuffled) {
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+  }
+  shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+  shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+  save(); render();
+  live.textContent = shuffled ? "Questions shuffled. No information was removed."
+                              : "Questions restored to original order.";
+});
+document.getElementById("nextBtn").addEventListener("click", () => {
+  const nextIdx = order.find(i => !picked.has(i));
+  if (nextIdx === undefined) { live.textContent = "All questions are answered."; return; }
+  if (wrongOnly) {
+    wrongOnly = false;
+    document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+    render();
+  }
+  const card = document.getElementById("question-" + nextIdx);
+  if (card) {
+    card.scrollIntoView();
+    const first = card.querySelector(".opt-btn:not(:disabled)");
+    if (first) first.focus({ preventScroll: true });
+  }
+});
+const wrongBtn = document.getElementById("wrongBtn");
+wrongBtn.addEventListener("click", () => {
+  wrongOnly = !wrongOnly;
+  wrongBtn.setAttribute("aria-pressed", String(wrongOnly));
+  render();
+});
+const themeBtn = document.getElementById("themeBtn");
+function syncThemeBtn() {
+  const light = document.documentElement.dataset.theme === "light";
+  themeBtn.setAttribute("aria-pressed", String(light));
+  themeBtn.textContent = light ? "Dark Theme" : "Light Theme";
+}
+themeBtn.addEventListener("click", () => {
+  const light = document.documentElement.dataset.theme === "light";
+  document.documentElement.dataset.theme = light ? "dark" : "light";
+  syncThemeBtn(); save();
+});
+let fontStep = 0;
+document.getElementById("fontBtn").addEventListener("click", (e) => {
+  fontStep = (fontStep + 1) % 3;
+  document.documentElement.style.setProperty("--font-scale", String(1 + fontStep * 0.125));
+  e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
+});
+document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const topicLines = ["ICP-OES","LIBS","MP-AES","AES","Interferences","Quantitative","Technique"].map(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    return topic + ": " + correct + "/" + qs.length;
+  }).join(" · ");
+  const wrong = questions.filter((q, i) => picked.has(i) && picked.get(i) !== q.answer)
+    .map(q => q.source).join(", ");
+  const text = "CHM 3101 – Lecture 6 Interactive Quiz\nScore: " + correctCount() +
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
+    "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture6-quiz/?v=20261221g";
+  try {
+    await navigator.clipboard.writeText(text);
+    e.currentTarget.textContent = "Copied ✓";
+  } catch (_) {
+    e.currentTarget.textContent = "Copy unavailable";
+  }
+  setTimeout(() => { e.currentTarget.textContent = "Copy Result"; }, 2000);
+});
+document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+function formatTime(sec) {
+  return String(Math.floor(sec / 60)).padStart(2, "0") + ":" + String(sec % 60).padStart(2, "0");
+}
+function stopExam() {
+  examMode = false; examSubmitted = false;
+  if (examTimer) clearInterval(examTimer);
+  examTimer = null; examSecondsLeft = 15 * 60;
+  timerBox.hidden = true; timerBox.classList.remove("low");
+  document.getElementById("submitExamBtn").hidden = true;
+  const b = document.getElementById("examBtn");
+  b.setAttribute("aria-pressed", "false"); b.textContent = "Exam Mode (15 min)";
+}
+function submitExam(auto) {
+  if (!examMode || examSubmitted) return;
+  examSubmitted = true;
+  if (examTimer) clearInterval(examTimer);
+  examTimer = null;
+  questions.forEach((_, i) => revealed.add(i));
+  document.getElementById("submitExamBtn").hidden = true;
+  live.textContent = (auto ? "Time is up. " : "") + "Exam submitted. Score: " +
+    correctCount() + " / " + questions.length + ".";
+  save(); render();
+  window.scrollTo({ top: 0 });
+}
+document.getElementById("examBtn").addEventListener("click", (e) => {
+  if (examMode) { stopExam(); render(); live.textContent = "Exam mode off."; return; }
+  picked.clear(); revealed.clear(); wrongOnly = false;
+  document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
+  examMode = true; examSubmitted = false; examSecondsLeft = 15 * 60;
+  e.currentTarget.setAttribute("aria-pressed", "true");
+  e.currentTarget.textContent = "Exit Exam Mode";
+  document.getElementById("submitExamBtn").hidden = false;
+  timerBox.hidden = false; timerBox.textContent = formatTime(examSecondsLeft);
+  examTimer = setInterval(() => {
+    examSecondsLeft--;
+    timerBox.textContent = formatTime(Math.max(0, examSecondsLeft));
+    timerBox.classList.toggle("low", examSecondsLeft <= 60);
+    if (examSecondsLeft <= 0) submitExam(true);
+  }, 1000);
+  save(); render();
+  live.textContent = "Exam mode started: 15 minutes, explanations hidden until submit.";
+  window.scrollTo({ top: 0 });
+});
+document.getElementById("submitExamBtn").addEventListener("click", () => submitExam(false));
+
+function initQuiz(){
+  try{
+    if(!Array.isArray(questions)||!questions.length||questions.some(q=>!q||typeof q.q!=="string"||!Array.isArray(q.options)||q.options.length<2||!Number.isInteger(q.answer))) throw new Error("Invalid quiz data");
+    load();
+    shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+    shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+    syncThemeBtn();
+    render();
+    if(!root.querySelector(".q-card")) throw new Error("No questions rendered");
+  }catch(err){
+    root.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';
+  }
+}
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",initQuiz); else initQuiz();
+</script>
+<script id="quiz-error-fallback">window.addEventListener("error",function(){var r=document.getElementById("quizRoot");if(r&&!r.querySelector(".q-card")){r.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';}});</script>
+</body>
+</html>

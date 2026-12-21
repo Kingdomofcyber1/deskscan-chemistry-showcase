@@ -30,3 +30,6 @@ Built by Ali Zahran, third-year Special Chemistry student at Capital University,
 - Answering, glossary and word-meaning clicks now update only that question card in place; score/progress/topic analysis update without rebuilding all questions, reloading, or jumping scroll. Focus is preserved with `preventScroll`.
 - Compact dynamic header/toolbar/navigation for mobile: two-column controls, horizontally scrollable topic/lecture chips, static toolbar.
 - GitHub libraries considered: Idiomorph and morphdom (DOM morphing), Alpine.js (reactive markup), and htmx (server-driven swaps). None was added: targeted vanilla DOM replacement is smaller, keeps the single-file/offline GitHub Pages design, avoids CDN/rewrite/event-listener risks, and directly fixes the refresh/jump cause.
+
+## Update 2026-12-21 — Lectures 1–6 unified
+- Cross-links/hub/prev-next now include Lecture 5 (20 questions, AES/OES, ICP-OES, MP-AES, LIBS); unified progress and weakest topics across Lectures 1–6.

@@ -1,6 +1,6 @@
-# CHM 3101 – Lectures 1–4 Quiz Hub
+# CHM 3101 – Lectures 1–6 Quiz Hub
 
-Course hub linking the four CHM 3101 interactive quizzes (Lectures 1–4), with unified browser-local progress and weakest-topic aggregation across lectures.
+Course hub linking the four CHM 3101 interactive quizzes (Lectures 1–6), with unified browser-local progress and weakest-topic aggregation across lectures.
 
 Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/
 
@@ -17,3 +17,4 @@ Built by Ali Zahran, third-year Special Chemistry student at Capital University,
 - Answering, glossary and word-meaning clicks now update only that question card in place; score/progress/topic analysis update without rebuilding all questions, reloading, or jumping scroll. Focus is preserved with `preventScroll`.
 - Compact dynamic header/toolbar/navigation for mobile: two-column controls, horizontally scrollable topic/lecture chips, static toolbar.
 - GitHub libraries considered: Idiomorph and morphdom (DOM morphing), Alpine.js (reactive markup), and htmx (server-driven swaps). None was added: targeted vanilla DOM replacement is smaller, keeps the single-file/offline GitHub Pages design, avoids CDN/rewrite/event-listener risks, and directly fixes the refresh/jump cause.
+- Lecture 5: AES/OES, FES, ICP-OES, MIP-AES & LIBS (20 questions).
