@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHM 3101 – Lectures 1–4 Quiz Hub</title>
+<meta name="description" content="CHM 3101 Spectrophotometric Methods of Analysis 2 interactive quizzes, Lectures 1 to 4, with unified progress and weakest-topic summary.">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--card2:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--border:#334155;--ok:#22c55e}
+*{box-sizing:border-box}body{margin:0;padding:24px max(16px,env(safe-area-inset-left)) max(64px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-right));font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+.container{max-width:900px;margin:0 auto}header{background:linear-gradient(135deg,#134e4a,#0f172a);border:1px solid var(--border);border-left:5px solid var(--accent);border-radius:12px;padding:20px 24px;margin-bottom:18px}
+h1{margin:0 0 6px;font-size:1.5rem}header p{margin:0;color:var(--muted)}.ar{unicode-bidi:isolate}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:16px 0}
+.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;color:var(--text);text-decoration:none;min-height:44px}
+.card:hover,.card:focus-visible{border-color:var(--accent);outline:3px solid var(--accent);outline-offset:2px}
+.card strong{color:var(--accent);font-size:1.1rem}.card span{display:block;color:var(--muted);margin-top:6px}.prog{margin-top:10px;font-weight:700}
+.bar{height:10px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#22c55e)}
+section{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin:16px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>CHM 3101 – Lectures 1–4 Quiz Hub</h1>
+<p>Spectrophotometric Methods of Analysis 2 · Questions in English, explanation and reason in English + Arabic.</p>
+<p class="ar" lang="ar" dir="rtl">كل محاضرات CHM 3101 من 1 إلى 4 في مكان واحد، وتقدمك بيتحفظ في نفس المتصفح.</p>
+</header>
+<div class="grid" id="cards"></div>
+<section aria-label="Weakest topics">
+<h2>Weakest topics · أضعف الموضوعات</h2>
+<div id="weak">Answer questions in any lecture and your weakest topics will appear here. · حل أسئلة في أي محاضرة وهتظهر هنا أضعف موضوعاتك.</div>
+</section>
+<section>
+<h2>How it works</h2>
+<p>Each lecture keeps its own link, exam mode (15 min), topic analysis, glossary word meanings, shuffle, wrong-answer review, print/PDF, light/dark and larger text. Progress is stored only in this browser (localStorage) and shared with this hub.</p>
+</section>
+<footer>Built by Ali Zahran, third-year Special Chemistry student at Capital University, beginner programmer, with AI assistance. Verify explanations against course notes.</footer>
+</div>
+<script>
+"use strict";
+const lectures=[
+ {n:1,title:"Lecture 1",desc:"Introduction to Atomic Spectroscopy · AAS/AES/AFS/IR",total:15},
+ {n:2,title:"Lecture 2",desc:"Beer's Law, Calibration, HCL/EDL, Background & Chopper",total:15},
+ {n:3,title:"Lecture 3",desc:"Atomization, FAAS, Flames & GFAAS",total:16},
+ {n:4,title:"Lecture 4",desc:"HGAAS, CVAAS, Monochromator & Detectors",total:8}
+];
+let shared={};
+try{shared=JSON.parse(localStorage.getItem("chm3101-progress-v1")||"{}")}catch(_){}
+const cards=document.getElementById("cards");
+lectures.forEach(L=>{
+ const s=shared["lecture"+L.n];
+ const a=document.createElement("a");a.className="card";a.href="../chm3101-lecture"+L.n+"-quiz/";
+ const pct=s?Math.round(s.answered/s.total*100):0;
+ a.innerHTML="<strong>"+L.title+" quiz →</strong><span>"+L.desc+"</span><span>"+L.total+" questions</span>"+
+  '<div class="prog">'+(s?("Score "+s.score+" / "+s.total+" · Answered "+s.answered+" / "+s.total):"Not started yet · لسه ما بدأتش")+'</div>'+
+  '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+pct+'" aria-label="'+L.title+' progress"><i style="width:'+pct+'%"></i></div>';
+ cards.appendChild(a);
+});
+const agg={};
+Object.entries(shared).forEach(([lec,s])=>{
+ Object.entries(s.topics||{}).forEach(([topic,t])=>{
+  if(!t.answered)return;
+  agg[topic]=agg[topic]||{correct:0,total:0,answered:0,lec:lec};
+  agg[topic].correct+=t.correct;agg[topic].total+=t.total;agg[topic].answered+=t.answered;
+ });
+});
+const weak=Object.entries(agg).map(([topic,t])=>({topic,pct:Math.round(t.correct/t.total*100),...t}))
+ .sort((a,b)=>a.pct-b.pct).slice(0,5);
+if(weak.length){
+ document.getElementById("weak").innerHTML=weak.map(w=>
+  "<p><strong>"+w.topic+"</strong> ("+w.lec.replace("lecture","Lecture ")+"): "+w.correct+" / "+w.total+" ("+w.pct+"%) · answered "+w.answered+"</p>").join("");
+}
+</script>
+</body>
+</html>

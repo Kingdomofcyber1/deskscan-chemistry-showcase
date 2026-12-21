@@ -35,7 +35,7 @@
     border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
   header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
   header p{margin:0;color:#cbd5e1}
-  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+  .toolbar{position:static;background:var(--card);border:1px solid var(--border);
     border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
   .score{font-weight:800;color:var(--accent);font-size:1.05rem}
   .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
@@ -130,7 +130,9 @@
   .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
   @media print{.help-controls,.help-hint{display:none!important}.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
 
-  /* Lecture 4 enhancements (Gemini-reviewed pattern) */
+
+  /* Lectures 1-4 unified enhancements */
+  .toolbar{position:static;top:auto;z-index:auto}
   body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
   .help-btn{min-height:44px}
   .word-help{padding-block:.55em;margin-block:-.55em}
@@ -138,8 +140,9 @@
   .ar{unicode-bidi:isolate}
   bdi{unicode-bidi:isolate}
   .cross-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
-  .cross-links a{flex:1 1 140px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:44px}
+  .cross-links a{flex:1 1 120px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:44px}
   .cross-links a:hover,.cross-links a:focus-visible{border-color:var(--accent)}
+  .cross-links a[aria-current="page"]{background:var(--accent);color:#082f49;border-color:var(--accent)}
   .reference{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:6px 18px;margin:0 0 16px}
   .reference summary{cursor:pointer;font-weight:800;color:var(--accent);padding:12px 0;min-height:44px}
   .reference table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.93rem}
@@ -193,11 +196,14 @@
     <span class="topic-Vapor"><i></i>Vapor · توليد البخار</span>
     <span class="topic-Technique"><i></i>Technique · اختيار التقنية</span>
   </div>
-  <nav class="cross-links" aria-label="Other CHM 3101 lecture quizzes">
+  <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
+    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
     <a href="../chm3101-lecture1-quiz/">Lecture 1 quiz</a>
     <a href="../chm3101-lecture2-quiz/">Lecture 2 quiz</a>
     <a href="../chm3101-lecture3-quiz/">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/" aria-current="page">Lecture 4 quiz</a>
   </nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture3-quiz/">← Previous: Lecture 3</a><span></span></nav>
   <details class="reference">
     <summary>HGAAS vs CVAAS — quick reference · مرجع سريع</summary>
     <table>
@@ -769,6 +775,19 @@ function updateScore() {
   progressFill.style.width = pctAnswered + "%";
   progressLabel.textContent = pctAnswered + "% answered" +
     (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+
+  try {
+    const shared = JSON.parse(localStorage.getItem("chm3101-progress-v1") || "{}");
+    const topicStats = {};
+    questions.forEach((q, i) => {
+      topicStats[q.topic] = topicStats[q.topic] || {correct:0,total:0,answered:0};
+      topicStats[q.topic].total++;
+      if (picked.has(i)) topicStats[q.topic].answered++;
+      if (picked.get(i) === q.answer) topicStats[q.topic].correct++;
+    });
+    shared["lecture4"] = {score: correct, answered: picked.size, total: questions.length, topics: topicStats, updated: Date.now()};
+    localStorage.setItem("chm3101-progress-v1", JSON.stringify(shared));
+  } catch (_) {}
   renderAnalysis();
   if (picked.size === questions.length && (!examMode || examSubmitted)) {
     const pct = Math.round(correct / questions.length * 100);

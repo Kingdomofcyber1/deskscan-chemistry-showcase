@@ -29,5 +29,9 @@ beginner programmer, with AI assistance. Verify explanations against course note
 - Exam mode: 15-minute timer, explanations hidden until submit or time up.
 - Result-by-topic analysis with weakest-topic revision hint.
 - Coloured progress bar with live answered percentage.
-- Optional scientific Arabic translation of each question (toggle per question),
-  tap-a-word meanings in the question, and a per-question glossary of key terms.
+- Tap-a-word meanings in the question and a per-question glossary of key terms (questions stay English only)
+
+## Update 2026-12-21 — Lectures 1–4 unified
+- Questions/options English only verbatim; explanation + reason for the correct choice and why-not notes for wrong options in English and Arabic.
+- Cross-links to Lectures 1–4, collapsed quick-reference drawer, richer copy-result summary.
+- Static (non-sticky) toolbar that scrolls away; RTL/LTR isolation, keyboard arrows + 1–4, safe-area/44px targets, reduced-motion/contrast, guarded localStorage.

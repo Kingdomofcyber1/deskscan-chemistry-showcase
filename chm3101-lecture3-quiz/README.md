@@ -13,7 +13,12 @@ Live: https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lect
 - Progress saved in the browser (localStorage), light/dark theme, larger text
 - Light animation (fade/pop/shake) respecting reduced-motion; accessible, mobile responsive
 - Print / save as PDF with explanations, copy-result button
-- Optional scientific Arabic translation of each question (toggle per question), tap-a-word meanings in the question, and a per-question glossary of key terms
+- Tap-a-word meanings in the question and a per-question glossary of key terms (questions stay English only)
 - Zero dependencies: plain HTML/CSS/JavaScript, no external library or CDN, works offline after first load and scales easily to 300+ students on GitHub Pages.
 
 Built by Ali Zahran, third-year Special Chemistry student at Capital University, beginner programmer, with AI assistance. Verify explanations against course notes.
+
+## Update 2026-12-21 — Lectures 1–4 unified
+- Questions/options English only verbatim; explanation + reason for the correct choice and why-not notes for wrong options in English and Arabic.
+- Cross-links to Lectures 1–4, collapsed quick-reference drawer, richer copy-result summary.
+- Static (non-sticky) toolbar that scrolls away; RTL/LTR isolation, keyboard arrows + 1–4, safe-area/44px targets, reduced-motion/contrast, guarded localStorage.

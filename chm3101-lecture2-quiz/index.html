@@ -35,7 +35,7 @@
     border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
   header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
   header p{margin:0;color:#cbd5e1}
-  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+  .toolbar{position:static;background:var(--card);border:1px solid var(--border);
     border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
   .score{font-weight:800;color:var(--accent);font-size:1.05rem}
   .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
@@ -130,6 +130,31 @@
   .glossary-box dd{margin:0}
   .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
   @media print{.help-controls,.help-hint{display:none!important}.q-translation,.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
+
+  /* Lectures 1-4 unified enhancements */
+  .toolbar{position:static;top:auto;z-index:auto}
+  body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
+  .help-btn{min-height:44px}
+  .word-help{padding-block:.55em;margin-block:-.55em}
+  .q-title,.opt-btn,.feedback .en{direction:ltr;unicode-bidi:isolate}
+  .ar{unicode-bidi:isolate}
+  bdi{unicode-bidi:isolate}
+  .cross-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .cross-links a{flex:1 1 120px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:44px}
+  .cross-links a:hover,.cross-links a:focus-visible{border-color:var(--accent)}
+  .cross-links a[aria-current="page"]{background:var(--accent);color:#082f49;border-color:var(--accent)}
+  .reference{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:6px 18px;margin:0 0 16px}
+  .reference summary{cursor:pointer;font-weight:800;color:var(--accent);padding:12px 0;min-height:44px}
+  .reference table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.93rem}
+  .reference th,.reference td{border:1px solid var(--border);padding:9px 10px;text-align:left;vertical-align:top}
+  .reference th{background:var(--card2)}
+  .why-not{margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
+  .why-not ul{margin:6px 0 0;padding-left:20px}
+  .why-not li{margin:4px 0}
+  @media (max-width:560px){.reference{padding:4px 12px}.reference th,.reference td{padding:7px}.topic-row{grid-template-columns:112px 1fr auto}}
+  @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}html[data-theme="light"]{--muted:#1e293b;--border:#475569}.opt-btn,.btn,.help-btn{border-width:2px}}
+  @media (forced-colors:active){.opt-btn.correct,.opt-btn.wrong,.badge.topic{forced-color-adjust:none}}
+  @media print{.cross-links{display:none!important}.reference{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -169,6 +194,24 @@
     <span class="topic-EDL"><i></i>EDL · مصباح التفريغ بلا أقطاب</span>
     <span class="topic-Background"><i></i>Background · الخلفية</span>
   </div>
+  <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
+    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/" aria-current="page">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/">Lecture 4 quiz</a>
+  </nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture1-quiz/">← Previous: Lecture 1</a><a href="../chm3101-lecture3-quiz/">Next: Lecture 3 →</a></nav>
+  <details class="reference">
+    <summary>HCL vs EDL + calibration — quick reference · مرجع سريع</summary>
+    <table><tbody>
+        <tr><th scope="row">Source</th><td>HCL: hollow-cathode lamp, element-specific narrow line</td><td>EDL: electrodeless discharge lamp, often brighter for volatile elements</td></tr>
+        <tr><th scope="row">Calibration</th><td>Beer’s law linear only in valid range; check residuals, not R² alone</td><td>Standard addition helps with matrix effects</td></tr>
+        <tr><th scope="row">Background</th><td>Background correction removes broadband absorption/scatter</td><td>Chopper modulates source to distinguish lamp signal from flame emission</td></tr>
+        <tr><th scope="row">Watch out</th><td>High concentration → curvature/self-absorption</td><td>Match matrix/conditions; verify blank and standards</td></tr>
+    </tbody></table>
+    <p class="ar" lang="ar" dir="rtl">الخلاصة: HCL وEDL مصادر خطية، والمعايرة الجيدة تحتاج فحص البواقي والمصفوفة وتصحيح الخلفية. راجع ملاحظات المحاضرة قبل الاعتماد على أي ملخص.</p>
+  </details>
   <section class="analysis" id="analysisBox" aria-label="Result by topic"></section>
   <div class="banner" id="doneBanner" role="status"></div>
   <p class="sr-only" id="live" aria-live="polite"></p>
@@ -407,24 +450,190 @@ const questions = [
 ];
 
 
-const qTranslations = [
-  "يُشغَّل مصباح كاثود مجوف عند تيار عالٍ بشكل مفرط. ما المشكلة التي قد تحدث؟ (درجة واحدة)",
-  "لماذا يُستخدم بلانك المعايرة (calibration blank) في AAS؟ (درجة واحدة)",
-  "يحتوي محلول قياسي للمعايرة وعينة على تركيز المادة المراد تحليلها نفسه، لكن العينة تعطي استجابة مختلفة بسبب مصفوفتها. ما طريقة المعايرة المفيدة بشكل خاص لحل هذه المشكلة؟ (درجة واحدة)",
-  "ما القيد المحتمل لمصباح التفريغ عديم الأقطاب (EDL) مقارنة بمصباح الكاثود المجوف (HCL) في مطيافية الامتصاص الذري (AAS)؟ (درجة واحدة)",
-  "منحنى معايرة للزنك معادلته: A=0.040C+0.010. إذا كان الامتصاص المقاس 0.210، فما تركيز الزنك؟ (درجة واحدة)",
-  "لمحلول قياسي من النحاس، الامتصاص 0.300 عند تركيز 12 mg/L. بافتراض معايرة خطية تمر بنقطة الأصل، ما الامتصاص المتوقع عند 8 mg/L؟ (درجة واحدة)",
-  "خُففت عينة ماء بنقل 10 mL إلى دورق حجمي سعته 100 mL والإكمال حتى العلامة. أعطى FAAS تركيزًا قدره 2.5 mg/L للعينة المخففة. ما التركيز في العينة الأصلية؟ (درجة واحدة)",
-  "منحنى المعايرة خطي على مدى محدود من التركيز. ما أفضل ممارسة تحليلية لعينة يقع امتصاصها أعلى بكثير من ذلك المدى؟ (درجة واحدة)",
-  "ما الغرض الرئيسي من نظام تصحيح الخلفية بمصباح الديوتيريوم في AAS التقليدي؟ (درجة واحدة)",
-  "تنبعث من مصابيح الكاثود المجوف:",
-  "يُستخدم تصحيح الخلفية في AAS للتعويض عن:",
-  "منحنى معايرة للنحاس Cu بمطيافية الامتصاص الذري باللهب يعطي:\nA = 0.002 + 0.010 C\n(حيث C = mg/L).\nإذا أعطت عينة A = 0.122، فتركيز Cu هو:",
-  "خُففت عينة تحتوي على Pb بمقدار 5 أضعاف قبل قياس AAS.\nالتركيز المقاس = 0.80 mg/L.\nالتركيز الأصلي = ؟",
-  "زاد تيار المصباح من 5 mA إلى 10 mA.\nزادت الإشارة بنسبة 40%.\nالإشارة الأصلية = 0.250 Abs.\nالإشارة الجديدة ≈ ؟",
-  "رسم الإضافة القياسية يعطي:\nAbs = 0.020 + 0.004C_std،\nوالاستقراء يعطي تقاطعًا مع المحور السيني عند ‎–3.0 mg/L.\nتركيز العينة = ؟"
+const whyNot = [
+  [
+    "Lamp current affects the lamp's emission, not removal of analyte from the sample in the atomizer.",
+    "The flame is heated independently; raising lamp current does not make its temperature fall to zero.",
+    "Higher current worsens line broadening and self-absorption rather than eliminating spectral interference.",
+    ""
+  ],
+  [
+    "",
+    "A blank contains no added analyte, so it cannot determine the analyte's boiling point.",
+    "A blank does not atomize the sample; free atoms are produced by the flame or furnace.",
+    "Standards are still needed to establish sensitivity and the calibration slope; a blank only gives the baseline."
+  ],
+  [
+    "Raw absorbance alone gives no concentration and does not correct the different matrix response.",
+    "A lamp for an unrelated element emits the wrong lines, which the analyte does not appreciably absorb.",
+    "",
+    "Widening the slit degrades spectral resolution and does not remove the matrix effect or legitimately equalize responses."
+  ],
+  [
+    "EDLs do emit the characteristic narrow lines of the element sealed inside them.",
+    "EDLs often give higher intensity than HCLs, especially for volatile elements, not always lower.",
+    "",
+    "An EDL is a light source usable with either flame AAS or GFAAS; it is not restricted to flame atomization."
+  ],
+  [
+    "",
+    "C = 4.0 mg/L would give A = 0.040(4.0)+0.010 = 0.170, not 0.210.",
+    "5.25 mg/L comes from 0.210/0.040, ignoring the 0.010 intercept.",
+    "C = 6.0 mg/L would give A = 0.040(6.0)+0.010 = 0.250, not 0.210."
+  ],
+  [
+    "0.100 would be one-third of 0.300, but 8/12 is two-thirds, not one-third.",
+    "",
+    "0.250 is not proportional: at this sensitivity it corresponds to 10 mg/L, not 8 mg/L.",
+    "0.400 is higher than at 12 mg/L despite the lower concentration; it corresponds to 16 mg/L."
+  ],
+  [
+    "0.25 mg/L divides by the dilution factor instead of multiplying by it.",
+    "2.5 mg/L ignores the 10-fold dilution altogether.",
+    "",
+    "250 mg/L uses a factor of 100; the dilution factor is 100/10 = 10."
+  ],
+  [
+    "Linearity is not guaranteed above the validated range, so unchecked extrapolation can be badly wrong.",
+    "The highest standard is only the top of the calibration range, not the sample's concentration.",
+    "A high absorbance is expected for a concentrated sample and is not evidence of detector failure.",
+    ""
+  ],
+  [
+    "The analyte's narrow lines come from the HCL or EDL; the deuterium lamp is a continuum source.",
+    "Conversion to neutral free atoms is done by the flame or furnace, not the deuterium lamp.",
+    "AAS measures absorption of source radiation, not analyte fluorescence.",
+    ""
+  ],
+  [
+    "An HCL is a line source, not a continuum source like a deuterium lamp.",
+    "",
+    "Its emission is discrete element lines, not the continuous spectrum of a blackbody.",
+    "Although some lines lie in the UV, they are narrow lines, not broadband UV light."
+  ],
+  [
+    "Background correction subtracts broad background; it does not undo broadening of the analyte line.",
+    "",
+    "It does not correct the Doppler shift of spectral lines.",
+    "It does not remove electronic detector noise; it corrects background absorption and scattering."
+  ],
+  [
+    "C = 11.0 mg/L would give A = 0.002+0.010(11.0) = 0.112, not 0.122.",
+    "",
+    "C = 10.0 mg/L would give A = 0.002+0.010(10.0) = 0.102, not 0.122.",
+    "C = 9.8 mg/L would give A = 0.002+0.010(9.8) = 0.100, not 0.122."
+  ],
+  [
+    "3.0 mg/L is not 0.80 × 5; it implies a dilution factor of only 3.75.",
+    "",
+    "5.0 mg/L is not 0.80 × 5; it implies a dilution factor of 6.25.",
+    "6.0 mg/L is not 0.80 × 5; it implies a dilution factor of 7.5."
+  ],
+  [
+    "0.250 is unchanged, ignoring the stated 40% increase.",
+    "0.300 is only a 20% increase over 0.250, not 40%.",
+    "",
+    "0.400 is a 60% increase over 0.250, not 40%."
+  ],
+  [
+    "The sample concentration is the magnitude of the x-intercept, |-3.0| = 3.0 mg/L, not 0.5 mg/L.",
+    "2.0 mg/L does not equal the magnitude of the given x-intercept, |-3.0| = 3.0 mg/L.",
+    "",
+    "4.0 mg/L does not equal the magnitude of the given x-intercept, |-3.0| = 3.0 mg/L."
+  ]
 ];
-questions.forEach((q,i)=>{ q.qAr = qTranslations[i]; });
+const whyNotAr = [
+  [
+    "يؤثر تيار المصباح في انبعاث المصباح، ولا يزيل المادة المراد تحليلها من العينة في المذرّي.",
+    "يُسخَّن اللهب بصورة مستقلة؛ ورفع تيار المصباح لا يجعل درجة حرارته تنخفض إلى الصفر.",
+    "يزيد التيار الأعلى من اتساع الخط والامتصاص الذاتي بدلًا من إزالة التداخل الطيفي.",
+    ""
+  ],
+  [
+    "",
+    "لا يحتوي البلانك على مادة مضافة مراد تحليلها، فلا يمكنه تحديد درجة غليانها.",
+    "لا يقوم البلانك بتذرية العينة؛ فالذرات الحرة ينتجها اللهب أو الفرن.",
+    "ما تزال المحاليل القياسية لازمة لتحديد الحساسية وميل المعايرة؛ والبلانك يعطي خط الأساس فقط."
+  ],
+  [
+    "الامتصاص الخام وحده لا يعطي تركيزًا ولا يصحح اختلاف الاستجابة بسبب المصفوفة.",
+    "مصباح عنصر غير ذي صلة ينبعث منه خطوط خاطئة لا تمتصها المادة المراد تحليلها بدرجة ملحوظة.",
+    "",
+    "توسيع الشق يضعف الدقة الطيفية ولا يزيل تأثير المصفوفة ولا يساوي الاستجابات بصورة صحيحة."
+  ],
+  [
+    "تنبعث من مصابيح EDL فعلًا الخطوط الضيقة المميزة للعنصر المحبوس داخلها.",
+    "غالبًا ما تعطي مصابيح EDL شدة أعلى من مصابيح HCL، خاصة للعناصر المتطايرة، لا أقل دائمًا.",
+    "",
+    "مصباح EDL مصدر ضوء يمكن استخدامه مع AAS باللهب أو GFAAS؛ وليس مقتصرًا على التذرية باللهب."
+  ],
+  [
+    "",
+    "التركيز C = 4.0 mg/L يعطي A = 0.040(4.0)+0.010 = 0.170، لا 0.210.",
+    "القيمة 5.25 mg/L تأتي من 0.210/0.040 مع إهمال التقاطع 0.010.",
+    "التركيز C = 6.0 mg/L يعطي A = 0.040(6.0)+0.010 = 0.250، لا 0.210."
+  ],
+  [
+    "القيمة 0.100 تساوي ثلث 0.300، لكن 8/12 تساوي الثلثين لا الثلث.",
+    "",
+    "القيمة 0.250 ليست متناسبة؛ فبهذه الحساسية تقابل 10 mg/L لا 8 mg/L.",
+    "القيمة 0.400 أعلى من القيمة عند 12 mg/L رغم انخفاض التركيز؛ وتقابل 16 mg/L."
+  ],
+  [
+    "القيمة 0.25 mg/L تقسم على معامل التخفيف بدلًا من الضرب فيه.",
+    "القيمة 2.5 mg/L تهمل التخفيف بمقدار 10 مرات تمامًا.",
+    "",
+    "القيمة 250 mg/L تستخدم معامل 100؛ بينما معامل التخفيف هو 100/10 = 10."
+  ],
+  [
+    "الخطية غير مضمونة فوق المدى المعتمد، فالاستقراء دون تحقق قد يكون خاطئًا جدًا.",
+    "أعلى محلول قياسي هو فقط نهاية مدى المعايرة، وليس تركيز العينة.",
+    "الامتصاص العالي متوقع لعينة مركزة، وليس دليلًا على فشل الكاشف.",
+    ""
+  ],
+  [
+    "خطوط المادة الضيقة تأتي من HCL أو EDL؛ أما مصباح الديوتيريوم فهو مصدر متصل.",
+    "التحويل إلى ذرات حرة متعادلة يقوم به اللهب أو الفرن، لا مصباح الديوتيريوم.",
+    "يقيس AAS امتصاص إشعاع المصدر، لا فلورة المادة المراد تحليلها.",
+    ""
+  ],
+  [
+    "مصباح HCL مصدر خطي، لا مصدر متصل مثل مصباح الديوتيريوم.",
+    "",
+    "انبعاثه خطوط منفصلة للعنصر، لا الطيف المتصل لجسم أسود.",
+    "رغم أن بعض الخطوط تقع في الأشعة فوق البنفسجية، فهي خطوط ضيقة لا ضوء فوق بنفسجي عريض النطاق."
+  ],
+  [
+    "يطرح تصحيح الخلفية الخلفية العريضة؛ ولا يلغي اتساع خط المادة المراد تحليلها.",
+    "",
+    "لا يصحح إزاحة دوبلر للخطوط الطيفية.",
+    "لا يزيل ضوضاء الكاشف الإلكترونية؛ بل يصحح امتصاص الخلفية والتشتت."
+  ],
+  [
+    "التركيز C = 11.0 mg/L يعطي A = 0.002+0.010(11.0) = 0.112، لا 0.122.",
+    "",
+    "التركيز C = 10.0 mg/L يعطي A = 0.002+0.010(10.0) = 0.102، لا 0.122.",
+    "التركيز C = 9.8 mg/L يعطي A = 0.002+0.010(9.8) = 0.100، لا 0.122."
+  ],
+  [
+    "القيمة 3.0 mg/L لا تساوي 0.80 × 5؛ وتفترض معامل تخفيف 3.75 فقط.",
+    "",
+    "القيمة 5.0 mg/L لا تساوي 0.80 × 5؛ وتفترض معامل تخفيف 6.25.",
+    "القيمة 6.0 mg/L لا تساوي 0.80 × 5؛ وتفترض معامل تخفيف 7.5."
+  ],
+  [
+    "القيمة 0.250 لم تتغير، مع إهمال الزيادة المذكورة وهي 40%.",
+    "القيمة 0.300 زيادة 20% فقط عن 0.250، لا 40%.",
+    "",
+    "القيمة 0.400 زيادة 60% عن 0.250، لا 40%."
+  ],
+  [
+    "تركيز العينة هو القيمة المطلقة لتقاطع المحور السيني |-3.0| = 3.0 mg/L، لا 0.5 mg/L.",
+    "القيمة 2.0 mg/L لا تساوي القيمة المطلقة لتقاطع المحور السيني المعطى |-3.0| = 3.0 mg/L.",
+    "",
+    "القيمة 4.0 mg/L لا تساوي القيمة المطلقة لتقاطع المحور السيني المعطى |-3.0| = 3.0 mg/L."
+  ]
+];
 const GLOSSARY = {
   "atomic absorption spectroscopy": "مطيافية الامتصاص الذري (AAS)",
   "atomic fluorescence spectrometry": "مطيافية الفلورة الذرية (AFS)",
@@ -511,7 +720,6 @@ const GLOSSARY = {
   "range": "المدى"
 };
 const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
-const translated = new Set();
 const glossaryOpen = new Set();
 const wordHelp = new Map();
 function glossaryMatches(item){
@@ -549,18 +757,8 @@ function buildQuestionTitle(position, item, qIdx){
 function buildHelp(item,qIdx){
   const wrap=el("div","q-help");
   const controls=el("div","help-controls");
-  const tBtn=el("button","help-btn", translated.has(qIdx)?"إخفاء ترجمة السؤال":"ترجمة السؤال علميًا 🌐");
-  tBtn.type="button"; tBtn.setAttribute("aria-expanded",String(translated.has(qIdx)));
-  tBtn.addEventListener("click",()=>{ translated.has(qIdx)?translated.delete(qIdx):translated.add(qIdx); save(); render(); });
-  const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
-  gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
-  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
-  controls.append(tBtn,gBtn);
+  controls.append(gBtn);
   wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
-  const tr=el("div","q-translation ar"+(translated.has(qIdx)?" show":""));
-  tr.lang="ar"; tr.dir="rtl";
-  const tp=el("p"); tp.append(el("span","label","ترجمة السؤال: "),document.createTextNode(item.qAr||""));
-  tr.appendChild(tp); wrap.appendChild(tr);
   const term=wordHelp.get(qIdx);
   const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
   if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
@@ -610,7 +808,7 @@ function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
-      translated: [...translated], glossaryOpen: [...glossaryOpen],
+      glossaryOpen: [...glossaryOpen],
       theme: document.documentElement.dataset.theme || "dark"
     }));
   } catch (_) { /* storage may be unavailable; quiz still works */ }
@@ -624,10 +822,9 @@ function load() {
       if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
     });
     (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
-    (s.translated || []).forEach(k => { if (questions[k]) translated.add(k); });
     (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
     if (Array.isArray(s.order) && s.order.length === questions.length &&
-        new Set(s.order).size === questions.length) order = s.order;
+        new Set(s.order).size === questions.length && s.order.every(k => Number.isInteger(k) && questions[k])) order = s.order;
     shuffled = Boolean(s.shuffled);
     if (s.theme === "light") document.documentElement.dataset.theme = "light";
   } catch (_) { /* ignore corrupted saved state */ }
@@ -643,6 +840,19 @@ function updateScore() {
   progressFill.style.width = pctAnswered + "%";
   progressLabel.textContent = pctAnswered + "% answered" +
     (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+
+  try {
+    const shared = JSON.parse(localStorage.getItem("chm3101-progress-v1") || "{}");
+    const topicStats = {};
+    questions.forEach((q, i) => {
+      topicStats[q.topic] = topicStats[q.topic] || {correct:0,total:0,answered:0};
+      topicStats[q.topic].total++;
+      if (picked.has(i)) topicStats[q.topic].answered++;
+      if (picked.get(i) === q.answer) topicStats[q.topic].correct++;
+    });
+    shared["lecture2"] = {score: correct, answered: picked.size, total: questions.length, topics: topicStats, updated: Date.now()};
+    localStorage.setItem("chm3101-progress-v1", JSON.stringify(shared));
+  } catch (_) {}
   renderAnalysis();
   if (picked.size === questions.length && (!examMode || examSubmitted)) {
     const pct = Math.round(correct / questions.length * 100);
@@ -718,6 +928,16 @@ function render() {
         else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
       }
       btn.textContent = prefix + optText;
+      btn.lang = "en"; btn.dir = "ltr";
+      btn.setAttribute("aria-pressed", String(userChoice === oIdx));
+      btn.setAttribute("aria-keyshortcuts", String(oIdx + 1));
+      btn.addEventListener("keydown", (e) => {
+        const btns = [...opts.querySelectorAll(".opt-btn:not(:disabled)")];
+        const at = btns.indexOf(btn);
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); (btns[at + 1] || btns[0]).focus(); }
+        else if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); (btns[at - 1] || btns[btns.length - 1]).focus(); }
+        else if (["1","2","3","4"].includes(e.key)) { const t = btns[Number(e.key) - 1]; if (t) { e.preventDefault(); t.click(); } }
+      });
       if (revealAnswer && oIdx === item.answer)
         btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
       if (revealAnswer && oIdx === userChoice && oIdx !== item.answer)
@@ -740,19 +960,38 @@ function render() {
     const fb = el("div", "feedback" + (revealed.has(qIdx) && (!examMode || examSubmitted) ? " show" : ""));
     const lines = [
       ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
-      ["Explanation:", item.note]
+      ["Explanation / reason for the correct choice:", item.note]
     ];
     lines.forEach(([label, text]) => {
-      const p = el("p");
+      const p = el("p", "en"); p.lang = "en"; p.dir = "ltr";
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       fb.appendChild(p);
     });
     const arBox = el("div", "ar"); arBox.lang = "ar"; arBox.dir = "rtl";
-    [["الشرح:", item.noteAr]].forEach(([label, text]) => {
+    [["الشرح وسبب الاختيار الصحيح:", item.noteAr]].forEach(([label, text]) => {
       const p = el("p");
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       arBox.appendChild(p);
     });
+
+    const wn = el("div", "why-not en"); wn.lang = "en"; wn.dir = "ltr";
+    wn.appendChild(el("p", "", ""));
+    wn.firstChild.append(el("span", "label", "Why not the others? "));
+    const ul = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNot[qIdx] && whyNot[qIdx][oIdx])
+        ul.appendChild(el("li", "", labels[oIdx] + ". " + whyNot[qIdx][oIdx]));
+    });
+    wn.appendChild(ul); fb.appendChild(wn);
+    const wnAr = el("div", "why-not ar"); wnAr.lang = "ar"; wnAr.dir = "rtl";
+    wnAr.appendChild(el("p", "", ""));
+    wnAr.firstChild.append(el("span", "label", "ليه الاختيارات التانية غلط؟ "));
+    const ulAr = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNotAr[qIdx] && whyNotAr[qIdx][oIdx])
+        ulAr.appendChild(el("li", "", labels[oIdx] + ". " + whyNotAr[qIdx][oIdx]));
+    });
+    wnAr.appendChild(ulAr); arBox.appendChild(wnAr);
     fb.appendChild(arBox);
     fs.appendChild(fb);
     card.appendChild(fs);
@@ -773,7 +1012,7 @@ document.getElementById("revealAllBtn").addEventListener("click", () => {
   live.textContent = "All explanations revealed.";
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  picked.clear(); revealed.clear(); translated.clear(); glossaryOpen.clear(); wordHelp.clear();
+  picked.clear(); revealed.clear(); glossaryOpen.clear(); wordHelp.clear();
   stopExam();
   wrongOnly = false;
   document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
@@ -836,8 +1075,17 @@ document.getElementById("fontBtn").addEventListener("click", (e) => {
   e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
 });
 document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const topicLines = ["HCL", "Calibration", "EDL", "Background"].map(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    return topic + ": " + correct + "/" + qs.length;
+  }).join(" · ");
+  const wrong = questions.filter((q, i) => picked.has(i) && picked.get(i) !== q.answer)
+    .map(q => q.source).join(", ");
   const text = "CHM 3101 – Lecture 2 Interactive Quiz\nScore: " + correctCount() +
-    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length;
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
+    "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";

@@ -35,7 +35,7 @@
     border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
   header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
   header p{margin:0;color:#cbd5e1}
-  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+  .toolbar{position:static;background:var(--card);border:1px solid var(--border);
     border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
   .score{font-weight:800;color:var(--accent);font-size:1.05rem}
   .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
@@ -130,6 +130,31 @@
   .glossary-box dd{margin:0}
   .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
   @media print{.help-controls,.help-hint{display:none!important}.q-translation,.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
+
+  /* Lectures 1-4 unified enhancements */
+  .toolbar{position:static;top:auto;z-index:auto}
+  body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
+  .help-btn{min-height:44px}
+  .word-help{padding-block:.55em;margin-block:-.55em}
+  .q-title,.opt-btn,.feedback .en{direction:ltr;unicode-bidi:isolate}
+  .ar{unicode-bidi:isolate}
+  bdi{unicode-bidi:isolate}
+  .cross-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .cross-links a{flex:1 1 120px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:44px}
+  .cross-links a:hover,.cross-links a:focus-visible{border-color:var(--accent)}
+  .cross-links a[aria-current="page"]{background:var(--accent);color:#082f49;border-color:var(--accent)}
+  .reference{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:6px 18px;margin:0 0 16px}
+  .reference summary{cursor:pointer;font-weight:800;color:var(--accent);padding:12px 0;min-height:44px}
+  .reference table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.93rem}
+  .reference th,.reference td{border:1px solid var(--border);padding:9px 10px;text-align:left;vertical-align:top}
+  .reference th{background:var(--card2)}
+  .why-not{margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
+  .why-not ul{margin:6px 0 0;padding-left:20px}
+  .why-not li{margin:4px 0}
+  @media (max-width:560px){.reference{padding:4px 12px}.reference th,.reference td{padding:7px}.topic-row{grid-template-columns:112px 1fr auto}}
+  @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}html[data-theme="light"]{--muted:#1e293b;--border:#475569}.opt-btn,.btn,.help-btn{border-width:2px}}
+  @media (forced-colors:active){.opt-btn.correct,.opt-btn.wrong,.badge.topic{forced-color-adjust:none}}
+  @media print{.cross-links{display:none!important}.reference{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -169,6 +194,24 @@
     <span class="topic-AFS"><i></i>AFS · الفلورة الذرية</span>
     <span class="topic-IR"><i></i>IR · الأشعة تحت الحمراء</span>
   </div>
+  <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
+    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/" aria-current="page">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/">Lecture 4 quiz</a>
+  </nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><span></span><a href="../chm3101-lecture2-quiz/">Next: Lecture 2 →</a></nav>
+  <details class="reference">
+    <summary>AAS vs AES vs AFS vs IR — quick reference · مرجع سريع</summary>
+    <table><tbody>
+        <tr><th scope="row">Signal</th><td>AAS: ground-state atoms absorb characteristic radiation</td><td>AES: excited atoms emit radiation</td></tr>
+        <tr><th scope="row">Signal</th><td>AFS: atoms absorb excitation, then emit fluorescence</td><td>IR: molecules absorb IR → vibrations/rotations</td></tr>
+        <tr><th scope="row">Key trap</th><td>AAS ≠ emission; AFS signal is emitted after optical excitation</td><td>Stokes: emission longer λ; anti-Stokes: shorter λ</td></tr>
+        <tr><th scope="row">Watch out</th><td>Self-absorption/quenching can break AFS linearity</td><td>IR is molecular, not atomic line absorption</td></tr>
+    </tbody></table>
+    <p class="ar" lang="ar" dir="rtl">الخلاصة: AAS امتصاص، AES انبعاث حراري، AFS فلورة بعد إثارة ضوئية، وIR اهتزازات جزيئية. راجع ملاحظات المحاضرة قبل الاعتماد على أي ملخص.</p>
+  </details>
   <section class="analysis" id="analysisBox" aria-label="Result by topic"></section>
   <div class="banner" id="doneBanner" role="status"></div>
   <p class="sr-only" id="live" aria-live="polite"></p>
@@ -432,24 +475,190 @@ const questions = [
 ];
 
 
-const qTranslations = [
-  "ما المبدأ الأساسي لمطيافية الامتصاص الذري؟",
-  "يبقى تركيز المادة المراد تحليلها ومعدل إدخال العينة ثابتين أثناء تحليل ICP-OES، لكن انحرافًا صغيرًا في درجة حرارة البلازما يسبب تغيرًا قابلًا للقياس في شدة الخط. ما التفسير الأكثر مباشرة؟",
-  "مطيافية الانبعاث باللهب فعالة بشكل خاص لتقدير الصوديوم والبوتاسيوم. ما الخاصية الذرية التي تفسر إلى حد كبير إشارات الانبعاث القوية التي تُحصل لهذين العنصرين تحت ظروف لهب يمكن الوصول إليها؟",
-  "في مطيافية الفلورة الذرية، تتناسب شدة الفلورة مع تركيز المادة المراد تحليلها عندما:",
-  "أُجري قياسان للفلورة على النظام الجزيئي نفسه: القياس I: إثارة عند 400 nm وانبعاث عند 500 nm. القياس II: إثارة عند 500 nm وانبعاث عند 400 nm. ما التفسير الصحيح؟",
-  "يُستخدم كل من AFS وAAS لتقدير فلز نزر (trace metal). ما العبارة التي تميز الإشارتين التحليليتين تمييزًا صحيحًا؟",
-  "تنتج عينة إشارة فلورة أقل بعد إدخال تركيز عالٍ من غاز غريب إلى خلية التذرية. التفسير الأرجح هو:",
-  "في AAS، يجب أن تكون الذرات في:",
-  "في AES، تنبعث الإشعاعات من الذرات عندما:",
-  "يتضمن AFS قياس:",
-  "حساسية AFS أعلى من حساسية AAS لأن:",
-  "في AFS، تحدث فلورة الرنين عندما:",
-  "تتناسب شدة الفلورة مع:",
-  "يشير الإخماد (quenching) في AFS إلى:",
-  "تعتمد مطيافية IR على:"
+const whyNot = [
+  [
+    "That describes atomic emission (AES), not absorption by ground-state atoms.",
+    "",
+    "That is molecular infrared spectroscopy, based on vibrations, not atomic absorption.",
+    "That is mass spectrometry; AAS separates nothing by mass-to-charge ratio."
+  ],
+  [
+    "Plasma temperature does not itself recalibrate the detector's wavelength scale.",
+    "The transition energy gap is fixed by the atomic energy levels, not substantially changed by a small temperature drift.",
+    "The original solution concentration is unchanged; the drift affects excitation in the plasma.",
+    ""
+  ],
+  [
+    "The signal is atomic line emission from excited Na/K atoms, not mainly molecular fluorescence.",
+    "Na and K have relatively low ionization energies and easily excited outer electrons; exceptionally high ionization energy would not explain strong flame emission.",
+    "Emission lines require an electronic transition from an excited state to a lower state.",
+    ""
+  ],
+  [
+    "Only a fraction of atoms need be excited; converting all of them is neither required nor the condition for proportionality.",
+    "",
+    "Complete absorption causes saturation/self-absorption and destroys the simple linear relation.",
+    "A saturated detector no longer responds proportionally to fluorescence intensity."
+  ],
+  [
+    "Measurement II emits at a shorter wavelength than excitation, so it is anti-Stokes, not Stokes.",
+    "",
+    "This reverses the two cases: longer-wavelength emission is Stokes, shorter-wavelength emission is anti-Stokes.",
+    "Resonance fluorescence requires emission and excitation at the same wavelength, which neither measurement has."
+  ],
+  [
+    "This reverses the techniques: AAS measures absorption and AFS measures emitted fluorescence.",
+    "Only AAS is based on decreased transmitted radiation; AFS measures emitted fluorescence, usually at 90°.",
+    "",
+    "AFS uses optical excitation, and AAS measures absorption by ground-state atoms, so neither relies exclusively on thermal excitation."
+  ],
+  [
+    "A higher quantum yield would increase, not decrease, fluorescence.",
+    "",
+    "More ground-state atoms alone would not explain the loss; collisions deactivate excited atoms before they emit.",
+    "Enhanced excitation efficiency would tend to raise the fluorescence signal, not lower it."
+  ],
+  [
+    "Ionization removes neutral ground-state atoms and reduces the atomic absorption signal.",
+    "The sample must first be atomized; molecules do not give the characteristic atomic absorption line.",
+    "",
+    "Absorption starts mainly from the much more populated ground state; excited-state population is central to emission."
+  ],
+  [
+    "Cooling reduces excitation; emission occurs when excited atoms decay to a lower state.",
+    "",
+    "Absorbing UV light is an excitation step, whereas AES measures the radiation subsequently emitted on decay.",
+    "Ionization removes an electron; the measured AES line comes from radiative decay of an excited atom or ion, not ionization itself."
+  ],
+  [
+    "Emission after thermal excitation describes AES, not AFS.",
+    "Measuring absorption only describes AAS, not fluorescence emission.",
+    "",
+    "Scattering merely redirects incident light; AFS measures fluorescence emitted after atoms absorb excitation radiation."
+  ],
+  [
+    "",
+    "Higher flame temperature is not the defining reason; AFS sensitivity comes mainly from low-background fluorescence detection.",
+    "AFS commonly uses intense line sources or lasers, and source type alone is not the stated reason for the sensitivity advantage.",
+    "Lower atomization temperature does not by itself create higher sensitivity and may reduce atomization."
+  ],
+  [
+    "",
+    "Longer-wavelength emission is Stokes-shifted fluorescence, not resonance fluorescence.",
+    "Shorter-wavelength emission is anti-Stokes fluorescence, not resonance fluorescence.",
+    "Fluorescence by definition involves emission; no emission means no fluorescence signal."
+  ],
+  [
+    "",
+    "Under controlled conditions the relation is directly proportional, not proportional to concentration squared.",
+    "Flame height can affect atomization conditions, but fluorescence intensity is not proportional to flame height itself.",
+    "Lamp power affects excitation, but fluorescence also depends on analyte/excited-atom concentration, so 'lamp power only' is wrong."
+  ],
+  [
+    "Quenching decreases fluorescence; it does not enhance it.",
+    "",
+    "Quenching is loss of excitation energy, not improved atomization.",
+    "Quenching lowers the fluorescence signal; increased noise is not its definition."
+  ],
+  [
+    "Electronic transitions belong mainly to UV-Vis spectroscopy, not IR.",
+    "Nuclear transitions involve much higher energies than infrared vibrational transitions.",
+    "",
+    "Ionization requires removal of an electron and much more energy than an IR vibrational transition."
+  ]
 ];
-questions.forEach((q,i)=>{ q.qAr = qTranslations[i]; });
+const whyNotAr = [
+  [
+    "هذا يصف الانبعاث الذري (AES)، لا الامتصاص بواسطة ذرات في الحالة الأرضية.",
+    "",
+    "هذا هو مطيافية الأشعة تحت الحمراء الجزيئية القائمة على الاهتزازات، لا الامتصاص الذري.",
+    "هذا هو مطياف الكتلة؛ فـ AAS لا يفصل شيئًا حسب نسبة الكتلة إلى الشحنة."
+  ],
+  [
+    "درجة حرارة البلازما لا تعيد بنفسها معايرة مقياس الطول الموجي للكاشف.",
+    "فرق طاقة الانتقال تحدده مستويات طاقة الذرة، ولا يتغير بدرجة كبيرة مع انحراف صغير في درجة الحرارة.",
+    "تركيز المحلول الأصلي لم يتغير؛ الانحراف يؤثر في الإثارة داخل البلازما.",
+    ""
+  ],
+  [
+    "الإشارة هي انبعاث خطي ذري من ذرات Na/K المثارة، وليست أساسًا فلورة جزيئية.",
+    "لـ Na وK طاقتا تأين منخفضتان نسبيًا وإلكترونات خارجية سهلة الإثارة؛ وطاقة التأين العالية جدًا لا تفسر قوة الانبعاث في اللهب.",
+    "خطوط الانبعاث تتطلب انتقالًا إلكترونيًا من حالة مثارة إلى حالة أقل.",
+    ""
+  ],
+  [
+    "يكفي إثارة جزء من الذرات فقط؛ تحويلها كلها ليس مطلوبًا ولا هو شرط التناسب.",
+    "",
+    "الامتصاص الكامل يسبب التشبع أو الامتصاص الذاتي ويفسد العلاقة الخطية البسيطة.",
+    "الكاشف المشبع لا يستجيب تناسبيًا لشدة الفلورة."
+  ],
+  [
+    "في القياس II الانبعاث عند طول موجي أقصر من الإثارة، فهو ضد ستوكس وليس ستوكس.",
+    "",
+    "هذا يعكس الحالتين: الانبعاث عند طول موجي أطول هو ستوكس، وعند طول موجي أقصر هو ضد ستوكس.",
+    "فلورة الرنين تتطلب تساوي طولي موجة الانبعاث والإثارة، وهذا غير متحقق في أي من القياسين."
+  ],
+  [
+    "هذا يعكس التقنيتين: AAS يقيس الامتصاص وAFS يقيس الفلورة المنبعثة.",
+    "AAS وحده يقوم على نقص الإشعاع النافذ؛ أما AFS فيقيس الفلورة المنبعثة، عادة عند زاوية 90°.",
+    "",
+    "يستخدم AFS الإثارة الضوئية، ويقيس AAS امتصاص ذرات الحالة الأرضية، فلا تعتمد أي منهما حصريًا على الإثارة الحرارية."
+  ],
+  [
+    "زيادة العائد الكمي للفلورة تزيد الفلورة ولا تنقصها.",
+    "",
+    "زيادة ذرات الحالة الأرضية وحدها لا تفسر النقص؛ فالتصادمات تفقد الذرات المثارة طاقتها قبل أن تنبعث منها الفلورة.",
+    "تحسين كفاءة الإثارة يميل إلى رفع إشارة الفلورة لا خفضها."
+  ],
+  [
+    "التأين يقلل عدد الذرات المتعادلة في الحالة الأرضية ويخفض إشارة الامتصاص الذري.",
+    "يجب أولًا تذرية العينة؛ فالجزيئات لا تعطي خط الامتصاص الذري المميز.",
+    "",
+    "يبدأ الامتصاص أساسًا من الحالة الأرضية الأكثر عددًا بكثير؛ أما عدد الذرات المثارة فهو محور الانبعاث."
+  ],
+  [
+    "التبريد يقلل الإثارة؛ ويحدث الانبعاث عندما تعود الذرات المثارة إلى حالة أقل.",
+    "",
+    "امتصاص ضوء UV خطوة إثارة، بينما يقيس AES الإشعاع المنبعث بعد ذلك عند العودة إلى حالة أقل.",
+    "التأين يزيل إلكترونًا؛ وخط AES المقاس يأتي من العودة الإشعاعية لذرة أو أيون مثار، لا من التأين نفسه."
+  ],
+  [
+    "الانبعاث بعد الإثارة الحرارية يصف AES، لا AFS.",
+    "قياس الامتصاص فقط يصف AAS، لا انبعاث الفلورة.",
+    "",
+    "التشتت يغيّر اتجاه الضوء الساقط فقط؛ أما AFS فيقيس الفلورة المنبعثة بعد امتصاص الذرات لإشعاع الإثارة."
+  ],
+  [
+    "",
+    "ارتفاع حرارة اللهب ليس السبب المحدد؛ حساسية AFS تأتي أساسًا من كشف الفلورة بخلفية منخفضة.",
+    "يستخدم AFS عادة مصادر خطية شديدة أو ليزر، ونوع المصدر وحده ليس السبب المذكور لميزة الحساسية.",
+    "انخفاض حرارة التذرية لا يخلق بذاته حساسية أعلى، وقد يقلل التذرية."
+  ],
+  [
+    "",
+    "الانبعاث عند طول موجي أطول هو فلورة مزاحة ستوكس، لا فلورة رنين.",
+    "الانبعاث عند طول موجي أقصر هو فلورة ضد ستوكس، لا فلورة رنين.",
+    "الفلورة بتعريفها تتضمن انبعاثًا؛ وعدم الانبعاث يعني عدم وجود إشارة فلورة."
+  ],
+  [
+    "",
+    "تحت ظروف مضبوطة العلاقة تناسبية مباشرة، لا تتناسب مع مربع التركيز.",
+    "قد يؤثر ارتفاع اللهب في ظروف التذرية، لكن شدة الفلورة لا تتناسب مع ارتفاع اللهب نفسه.",
+    "قدرة المصباح تؤثر في الإثارة، لكن الفلورة تعتمد أيضًا على تركيز المادة والذرات المثارة، فعبارة «قدرة المصباح فقط» خاطئة."
+  ],
+  [
+    "الإخماد ينقص الفلورة ولا يعززها.",
+    "",
+    "الإخماد هو فقد طاقة الإثارة، لا تحسين التذرية.",
+    "الإخماد يخفض إشارة الفلورة؛ وزيادة الضوضاء ليست تعريفه."
+  ],
+  [
+    "الانتقالات الإلكترونية تخص أساسًا مطيافية UV-Vis، لا IR.",
+    "الانتقالات النووية تتضمن طاقات أعلى بكثير من الانتقالات الاهتزازية تحت الحمراء.",
+    "",
+    "التأين يتطلب إزالة إلكترون وطاقة أكبر بكثير من الانتقال الاهتزازي في IR."
+  ]
+];
 const GLOSSARY = {
   "atomic absorption spectroscopy": "مطيافية الامتصاص الذري (AAS)",
   "atomic fluorescence spectrometry": "مطيافية الفلورة الذرية (AFS)",
@@ -536,7 +745,6 @@ const GLOSSARY = {
   "range": "المدى"
 };
 const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
-const translated = new Set();
 const glossaryOpen = new Set();
 const wordHelp = new Map();
 function glossaryMatches(item){
@@ -574,18 +782,8 @@ function buildQuestionTitle(position, item, qIdx){
 function buildHelp(item,qIdx){
   const wrap=el("div","q-help");
   const controls=el("div","help-controls");
-  const tBtn=el("button","help-btn", translated.has(qIdx)?"إخفاء ترجمة السؤال":"ترجمة السؤال علميًا 🌐");
-  tBtn.type="button"; tBtn.setAttribute("aria-expanded",String(translated.has(qIdx)));
-  tBtn.addEventListener("click",()=>{ translated.has(qIdx)?translated.delete(qIdx):translated.add(qIdx); save(); render(); });
-  const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
-  gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
-  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
-  controls.append(tBtn,gBtn);
+  controls.append(gBtn);
   wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
-  const tr=el("div","q-translation ar"+(translated.has(qIdx)?" show":""));
-  tr.lang="ar"; tr.dir="rtl";
-  const tp=el("p"); tp.append(el("span","label","ترجمة السؤال: "),document.createTextNode(item.qAr||""));
-  tr.appendChild(tp); wrap.appendChild(tr);
   const term=wordHelp.get(qIdx);
   const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
   if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
@@ -635,7 +833,7 @@ function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
-      translated: [...translated], glossaryOpen: [...glossaryOpen],
+      glossaryOpen: [...glossaryOpen],
       theme: document.documentElement.dataset.theme || "dark"
     }));
   } catch (_) { /* storage may be unavailable; quiz still works */ }
@@ -649,10 +847,9 @@ function load() {
       if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
     });
     (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
-    (s.translated || []).forEach(k => { if (questions[k]) translated.add(k); });
     (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
     if (Array.isArray(s.order) && s.order.length === questions.length &&
-        new Set(s.order).size === questions.length) order = s.order;
+        new Set(s.order).size === questions.length && s.order.every(k => Number.isInteger(k) && questions[k])) order = s.order;
     shuffled = Boolean(s.shuffled);
     if (s.theme === "light") document.documentElement.dataset.theme = "light";
   } catch (_) { /* ignore corrupted saved state */ }
@@ -668,6 +865,19 @@ function updateScore() {
   progressFill.style.width = pctAnswered + "%";
   progressLabel.textContent = pctAnswered + "% answered" +
     (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+
+  try {
+    const shared = JSON.parse(localStorage.getItem("chm3101-progress-v1") || "{}");
+    const topicStats = {};
+    questions.forEach((q, i) => {
+      topicStats[q.topic] = topicStats[q.topic] || {correct:0,total:0,answered:0};
+      topicStats[q.topic].total++;
+      if (picked.has(i)) topicStats[q.topic].answered++;
+      if (picked.get(i) === q.answer) topicStats[q.topic].correct++;
+    });
+    shared["lecture1"] = {score: correct, answered: picked.size, total: questions.length, topics: topicStats, updated: Date.now()};
+    localStorage.setItem("chm3101-progress-v1", JSON.stringify(shared));
+  } catch (_) {}
   renderAnalysis();
   if (picked.size === questions.length && (!examMode || examSubmitted)) {
     const pct = Math.round(correct / questions.length * 100);
@@ -743,6 +953,16 @@ function render() {
         else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
       }
       btn.textContent = prefix + optText;
+      btn.lang = "en"; btn.dir = "ltr";
+      btn.setAttribute("aria-pressed", String(userChoice === oIdx));
+      btn.setAttribute("aria-keyshortcuts", String(oIdx + 1));
+      btn.addEventListener("keydown", (e) => {
+        const btns = [...opts.querySelectorAll(".opt-btn:not(:disabled)")];
+        const at = btns.indexOf(btn);
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); (btns[at + 1] || btns[0]).focus(); }
+        else if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); (btns[at - 1] || btns[btns.length - 1]).focus(); }
+        else if (["1","2","3","4"].includes(e.key)) { const t = btns[Number(e.key) - 1]; if (t) { e.preventDefault(); t.click(); } }
+      });
       if (revealAnswer && oIdx === item.answer)
         btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
       if (revealAnswer && oIdx === userChoice && oIdx !== item.answer)
@@ -769,7 +989,7 @@ function render() {
       ["Lecture Notes (" + item.page + "):", item.explanation]
     ];
     lines.forEach(([label, text]) => {
-      const p = el("p");
+      const p = el("p", "en"); p.lang = "en"; p.dir = "ltr";
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       fb.appendChild(p);
     });
@@ -780,6 +1000,25 @@ function render() {
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       arBox.appendChild(p);
     });
+
+    const wn = el("div", "why-not en"); wn.lang = "en"; wn.dir = "ltr";
+    wn.appendChild(el("p", "", ""));
+    wn.firstChild.append(el("span", "label", "Why not the others? "));
+    const ul = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNot[qIdx] && whyNot[qIdx][oIdx])
+        ul.appendChild(el("li", "", labels[oIdx] + ". " + whyNot[qIdx][oIdx]));
+    });
+    wn.appendChild(ul); fb.appendChild(wn);
+    const wnAr = el("div", "why-not ar"); wnAr.lang = "ar"; wnAr.dir = "rtl";
+    wnAr.appendChild(el("p", "", ""));
+    wnAr.firstChild.append(el("span", "label", "ليه الاختيارات التانية غلط؟ "));
+    const ulAr = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNotAr[qIdx] && whyNotAr[qIdx][oIdx])
+        ulAr.appendChild(el("li", "", labels[oIdx] + ". " + whyNotAr[qIdx][oIdx]));
+    });
+    wnAr.appendChild(ulAr); arBox.appendChild(wnAr);
     fb.appendChild(arBox);
     fs.appendChild(fb);
     card.appendChild(fs);
@@ -800,7 +1039,7 @@ document.getElementById("revealAllBtn").addEventListener("click", () => {
   live.textContent = "All explanations revealed.";
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  picked.clear(); revealed.clear(); translated.clear(); glossaryOpen.clear(); wordHelp.clear();
+  picked.clear(); revealed.clear(); glossaryOpen.clear(); wordHelp.clear();
   stopExam();
   wrongOnly = false;
   document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
@@ -863,8 +1102,17 @@ document.getElementById("fontBtn").addEventListener("click", (e) => {
   e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
 });
 document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const topicLines = ["AAS", "AES", "AFS", "IR"].map(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    return topic + ": " + correct + "/" + qs.length;
+  }).join(" · ");
+  const wrong = questions.filter((q, i) => picked.has(i) && picked.get(i) !== q.answer)
+    .map(q => q.source).join(", ");
   const text = "CHM 3101 – Lecture 1 Interactive Quiz\nScore: " + correctCount() +
-    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length;
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
+    "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";

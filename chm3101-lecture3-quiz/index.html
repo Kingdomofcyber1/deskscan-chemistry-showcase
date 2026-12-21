@@ -35,7 +35,7 @@
     border-left:5px solid var(--accent);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
   header h1{margin:0 0 6px;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.25}
   header p{margin:0;color:#cbd5e1}
-  .toolbar{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--border);
+  .toolbar{position:static;background:var(--card);border:1px solid var(--border);
     border-radius:var(--radius);padding:14px 16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
   .score{font-weight:800;color:var(--accent);font-size:1.05rem}
   .progress{height:12px;background:var(--card2);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin:10px 0 12px}
@@ -130,6 +130,31 @@
   .glossary-box dd{margin:0}
   .help-hint{font-size:.85rem;color:var(--muted);margin-top:6px}
   @media print{.help-controls,.help-hint{display:none!important}.q-translation,.glossary-box{display:block!important;background:#fff}.word-help{border-bottom:0}}
+
+  /* Lectures 1-4 unified enhancements */
+  .toolbar{position:static;top:auto;z-index:auto}
+  body{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(64px,env(safe-area-inset-bottom))}
+  .help-btn{min-height:44px}
+  .word-help{padding-block:.55em;margin-block:-.55em}
+  .q-title,.opt-btn,.feedback .en{direction:ltr;unicode-bidi:isolate}
+  .ar{unicode-bidi:isolate}
+  bdi{unicode-bidi:isolate}
+  .cross-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .cross-links a{flex:1 1 120px;text-align:center;background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:11px 12px;font-weight:750;text-decoration:none;min-height:44px}
+  .cross-links a:hover,.cross-links a:focus-visible{border-color:var(--accent)}
+  .cross-links a[aria-current="page"]{background:var(--accent);color:#082f49;border-color:var(--accent)}
+  .reference{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:6px 18px;margin:0 0 16px}
+  .reference summary{cursor:pointer;font-weight:800;color:var(--accent);padding:12px 0;min-height:44px}
+  .reference table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.93rem}
+  .reference th,.reference td{border:1px solid var(--border);padding:9px 10px;text-align:left;vertical-align:top}
+  .reference th{background:var(--card2)}
+  .why-not{margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
+  .why-not ul{margin:6px 0 0;padding-left:20px}
+  .why-not li{margin:4px 0}
+  @media (max-width:560px){.reference{padding:4px 12px}.reference th,.reference td{padding:7px}.topic-row{grid-template-columns:112px 1fr auto}}
+  @media (prefers-contrast:more){:root{--muted:#e2e8f0;--border:#94a3b8}html[data-theme="light"]{--muted:#1e293b;--border:#475569}.opt-btn,.btn,.help-btn{border-width:2px}}
+  @media (forced-colors:active){.opt-btn.correct,.opt-btn.wrong,.badge.topic{forced-color-adjust:none}}
+  @media print{.cross-links{display:none!important}.reference{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -170,6 +195,24 @@
     <span class="topic-Nebulization"><i></i>Nebulization · الترذاذ</span>
     <span class="topic-Numerical"><i></i>Numerical · حسابات</span>
   </div>
+  <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
+    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/" aria-current="page">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/">Lecture 4 quiz</a>
+  </nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture2-quiz/">← Previous: Lecture 2</a><a href="../chm3101-lecture4-quiz/">Next: Lecture 4 →</a></nav>
+  <details class="reference">
+    <summary>FAAS vs GFAAS — quick reference · مرجع سريع</summary>
+    <table><tbody>
+        <tr><th scope="row">Atomizer</th><td>FAAS: flame, continuous aspiration, faster</td><td>GFAAS: graphite furnace, discrete sample, higher sensitivity</td></tr>
+        <tr><th scope="row">Sample</th><td>FAAS needs more sample; nebulizer/spray chamber losses</td><td>GFAAS uses microlitres; drying/ashing/atomization program</td></tr>
+        <tr><th scope="row">Flame</th><td>Fuel/oxidant and height affect atom population/interferences</td><td>Furnace temperature program controls matrix removal/atomization</td></tr>
+        <tr><th scope="row">Watch out</th><td>Nebulization efficiency and flame stoichiometry matter</td><td>Background, carryover and tube condition matter</td></tr>
+    </tbody></table>
+    <p class="ar" lang="ar" dir="rtl">الخلاصة: FAAS أسرع باللهب، وGFAAS أكثر حساسية بفرن الجرافيت وحجم عينة صغير. راجع ملاحظات المحاضرة قبل الاعتماد على أي ملخص.</p>
+  </details>
   <section class="analysis" id="analysisBox" aria-label="Result by topic"></section>
   <div class="banner" id="doneBanner" role="status"></div>
   <p class="sr-only" id="live" aria-live="polite"></p>
@@ -421,25 +464,202 @@ const questions = [
     "noteAr": "0.6 × (45 / 30) = 0.6 × 1.5 = 0.90 µg."
   }
 ];
-const qTranslations = [
-  "يجب على مختبر بيئي تقدير عدة فلزات في عينات ماء كثيرة عند تركيزات أعلى بكثير من حدود كشف الطريقة. ما الأسلوب العملي عمومًا كاختيار بداية، بافتراض أن الطريقة مُتحقق من صلاحيتها للمواد المراد تحليلها ومصفوفة العينة؟ (درجة واحدة)",
-  "ما العيب المهم لـ AAS بفرن الجرافيت مقارنة بـ AAS باللهب؟ (درجة واحدة)",
-  "لماذا من المهم التحكم في نسبة الوقود إلى المؤكسد في مطيافية الامتصاص الذري باللهب (FAAS)؟ (درجة واحدة)",
-  "أي التسلسلات التالية يمثل بشكل صحيح الخطوات الرئيسية في مطيافية الامتصاص الذري بفرن الجرافيت (GFAAS)؟ (درجة واحدة)",
-  "بعد تحليل عينة بـ GFAAS، ما الخطوة الأنسب لتقليل التلوث من المادة المتبقية المراد تحليلها في القياس التالي؟ (درجة واحدة)",
-  "لاحظ محلل ضعفًا في قابلية التكرار عند إدخال عينة لزجة إلى AAS باللهب. ما العامل المحتمل المسبب؟ (درجة واحدة)",
-  "ما الدور الرئيسي للمرذاذ في AAS باللهب؟ (درجة واحدة)",
-  "تحتوي عينة ماء على صوديوم بتركيز 80 mg/L. ما تقنية الامتصاص الذري الأنسب عمومًا لتقديره؟ (درجة واحدة)",
-  "المذرّي الأكثر استخدامًا في AAS هو:",
-  "تزداد الحساسية في AAS عن طريق:",
-  "ما اللهب الأكثر استخدامًا في AAS؟",
-  "يمكن تقليل التداخل الكيميائي في AAS عن طريق:",
-  "في AAS بفرن الجرافيت، الخطوة المسؤولة عن إزالة مكوّنات المصفوفة هي:",
-  "يحوّل الترذاذ العينة إلى:",
-  "طريقة بفرن الجرافيت تعطي ميلًا = 0.250 Abs/µg L⁻¹.\nحد الكشف = 3σ/الميل، σ = 0.001.",
-  "تزداد كفاءة التذرية من 30% إلى 45%.\nإذا كانت الكتلة الأصلية المكتشفة = 0.6 µg، فالكتلة الجديدة المكتشفة هي:"
+const whyNot = [
+  [
+    "GFAAS is for ultra-trace levels and is slower with lower throughput, so it is impractical when concentrations are already well above detection limits.",
+    "Cold-vapor AAS is specific to mercury, which forms a volatile elemental vapor; it is not a general method for all metals.",
+    "Hydride generation works only for hydride-forming elements such as As, Se and Sb, not for every metal.",
+    ""
+  ],
+  [
+    "",
+    "The opposite is true: GFAAS is especially suited to trace-element analysis at very low concentrations.",
+    "GFAAS uses only microlitre sample volumes, whereas flame AAS typically aspirates millilitres.",
+    "GFAAS routinely determines metals in aqueous samples after the drying stage removes the solvent."
+  ],
+  [
+    "AAS measures absorption by ground-state atoms; exciting all atoms is neither required nor desirable and excessive excitation/ionization can reduce the ground-state population.",
+    "The element-specific radiation comes from the hollow-cathode lamp, not from flame emission.",
+    "The aerosol must enter the flame to be atomized; the fuel-to-oxidant ratio controls flame conditions, not sample entry.",
+    ""
+  ],
+  [
+    "Atomizing first would vaporize the analyte before solvent and matrix removal, so the measurement sequence is invalid.",
+    "",
+    "Atomization must come after ashing; otherwise matrix remains present during atomization and causes interference.",
+    "Drying must precede ashing to remove solvent gently, and cleaning is last, not before atomization."
+  ],
+  [
+    "Low-temperature drying removes solvent only; it will not volatilize residual analyte or matrix from the tube.",
+    "",
+    "Lowering the atomization temperature can make atomization less complete and leave more residue, worsening carryover.",
+    "Longer pyrolysis in the next run does not clean residue left after the previous atomization and may lose volatile analyte."
+  ],
+  [
+    "An element's atomic number is fixed and does not change between replicates.",
+    "The monochromator selects the wavelength; absorbance is measured by the detector and converted using calibration, unrelated to viscosity.",
+    "Nuclear spin is a property of the isotope and does not vary with sample viscosity.",
+    ""
+  ],
+  [
+    "Absorbance is measured by the detector and electronics, not by the nebulizer.",
+    "A nebulizer does not separate isotopes; isotope separation/measurement belongs to mass spectrometry.",
+    "",
+    "Element-specific radiation is generated by the hollow-cathode lamp, not the nebulizer."
+  ],
+  [
+    "Greater sensitivity is unnecessary at 80 mg/L; GFAAS would be slower and would likely require large dilution to stay in range.",
+    "",
+    "Sodium, an alkali metal, is easily atomized in a flame.",
+    "Sodium is readily determined by AAS, especially flame AAS."
+  ],
+  [
+    "An ICP torch is mainly the atomization/ionization source for ICP-OES and ICP-MS, not the common AAS atomizer.",
+    "",
+    "A microwave cavity is not the standard atomizer in routine AAS.",
+    "The hollow-cathode lamp is the radiation source in AAS, not the sample atomizer."
+  ],
+  [
+    "Lowering acetylene flow alone does not generally enhance sensitivity and can make the flame too cool or improperly stoichiometric for efficient atomization.",
+    "A hotter flame is not a general sensitivity enhancer; it can increase ionization and gas expansion, reducing ground-state atom density, though it helps some refractory elements.",
+    "",
+    "Reducing sample volume generally introduces less analyte mass, so it does not by itself increase sensitivity."
+  ],
+  [
+    "A nitro-oxygen flame is not a standard routine AAS flame.",
+    "",
+    "Acetylene–nitrous oxide is a hotter, specialized flame for refractory elements, not the most commonly used general AAS flame.",
+    "Hydrogen–air is cooler and only specialized; it is not the most common general-purpose AAS flame."
+  ],
+  [
+    "",
+    "Changing the detector does not change chemical compound formation in the flame, so it cannot remove chemical interference.",
+    "Cooling the flame makes refractory compounds and oxides harder to dissociate, worsening chemical interference.",
+    "Lamp current affects source intensity and line profile, not the sample chemistry causing the interference."
+  ],
+  [
+    "",
+    "Atomization produces the free analyte atoms for measurement; matrix should already have been removed before this step.",
+    "Drying mainly removes solvent at low temperature, not the bulk of matrix components.",
+    "Excitation is not a graphite-furnace program step; AAS measures absorption by ground-state atoms."
+  ],
+  [
+    "Plasma is a hot ionized gas formed in an ICP, not the product of nebulization.",
+    "Molecular vapor forms later after desolvation and vaporization in the flame, not in the nebulizer.",
+    "",
+    "Solid salt particles can form later during desolvation, but nebulization itself produces liquid aerosol droplets."
+  ],
+  [
+    "0.008 µg/L equals 2σ/slope, but the stated detection limit uses 3σ/slope.",
+    "",
+    "0.020 µg/L equals 5σ/slope, not 3σ/slope.",
+    "0.015 µg/L does not equal 3 × 0.001 / 0.250 = 0.012 µg/L."
+  ],
+  [
+    "0.75 µg is only a 25% increase, whereas 30% to 45% efficiency is a 50% relative increase.",
+    "",
+    "1.0 µg would require about a 67% increase, not the 45/30 = 1.5 factor given.",
+    "1.2 µg doubles the mass, which would correspond to 60% efficiency, not 45%."
+  ]
 ];
-questions.forEach((q,i)=>{ q.qAr = qTranslations[i]; });
+const whyNotAr = [
+  [
+    "يُستخدم GFAAS للمستويات فائقة النزرة وهو أبطأ وأقل إنتاجية، لذا لا يكون عمليًا عندما تكون التركيزات أعلى بكثير من حدود الكشف أصلًا.",
+    "تقنية البخار البارد AAS خاصة بالزئبق الذي يكوّن بخارًا عنصريًا متطايرًا، وليست طريقة عامة لكل المعادن.",
+    "توليد الهيدريد يعمل فقط للعناصر المكوّنة للهيدريد مثل As وSe وSb، وليس لكل معدن.",
+    ""
+  ],
+  [
+    "",
+    "العكس صحيح: GFAAS مناسب خصوصًا لتحليل العناصر النزرة عند تركيزات منخفضة جدًا.",
+    "يستخدم GFAAS حجوم عينة بالميكرولتر فقط، بينما يسحب AAS باللهب عادةً مليلترات.",
+    "يُحدد GFAAS المعادن روتينيًا في العينات المائية بعد أن تزيل مرحلة التجفيف المذيب."
+  ],
+  [
+    "يقيس AAS الامتصاص بواسطة ذرات الحالة الأرضية؛ وإثارة كل الذرات غير مطلوبة وغير مرغوبة، والإثارة/التأين الزائد قد يقلل عدد ذرات الحالة الأرضية.",
+    "الإشعاع الخاص بالعنصر يأتي من مصباح الكاثود المجوف، لا من انبعاث اللهب.",
+    "يجب أن يدخل الرذاذ إلى اللهب ليُذرّى؛ ونسبة الوقود إلى المؤكسد تتحكم في ظروف اللهب لا في دخول العينة.",
+    ""
+  ],
+  [
+    "التذرية أولًا ستُطيّر المادة المراد تحليلها قبل إزالة المذيب والمصفوفة، لذا تسلسل القياس غير صحيح.",
+    "",
+    "يجب أن تأتي التذرية بعد الترميد؛ وإلا بقيت المصفوفة أثناء التذرية وسببت تداخلًا.",
+    "يجب أن يسبق التجفيفُ الترميدَ لإزالة المذيب بلطف، والتنظيف هو الأخير وليس قبل التذرية."
+  ],
+  [
+    "التجفيف عند حرارة منخفضة يزيل المذيب فقط، ولن يُطيّر بقايا المادة المراد تحليلها أو المصفوفة من الأنبوب.",
+    "",
+    "خفض حرارة التذرية قد يجعل التذرية أقل اكتمالًا ويترك بقايا أكثر، فيزداد الترحيل للقياس التالي.",
+    "إطالة التحلل الحراري في القياس التالي لا تنظف البقايا المتروكة بعد التذرية السابقة، وقد تُفقد المادة المتطايرة."
+  ],
+  [
+    "العدد الذري للعنصر ثابت ولا يتغير بين التكرارات.",
+    "الموحّد اللوني يختار الطول الموجي؛ أما الامتصاص فيقيسه الكاشف ويُحوَّل بالمعايرة، ولا علاقة لذلك باللزوجة.",
+    "اللف النووي خاصية للنظير ولا يتغير مع لزوجة العينة.",
+    ""
+  ],
+  [
+    "الامتصاص يقيسه الكاشف والإلكترونيات، لا المرذاذ.",
+    "المرذاذ لا يفصل النظائر؛ فصل/قياس النظائر من عمل مطياف الكتلة.",
+    "",
+    "الإشعاع الخاص بالعنصر يولّده مصباح الكاثود المجوف، لا المرذاذ."
+  ],
+  [
+    "الحساسية الأعلى غير لازمة عند 80 mg/L؛ وسيكون GFAAS أبطأ وغالبًا سيحتاج تخفيفًا كبيرًا للبقاء ضمن المدى.",
+    "",
+    "الصوديوم، وهو معدن قلوي، يُذرّى بسهولة في اللهب.",
+    "الصوديوم يُحدد بسهولة بـ AAS، وخاصة AAS باللهب."
+  ],
+  [
+    "مشعل ICP هو أساسًا مصدر التذرية/التأين في ICP-OES وICP-MS، وليس مذرّي AAS الشائع.",
+    "",
+    "تجويف الميكروويف ليس المذرّي القياسي في AAS الروتيني.",
+    "مصباح الكاثود المجوف هو مصدر الإشعاع في AAS، وليس مذرّي العينة."
+  ],
+  [
+    "خفض تدفق الأسيتيلين وحده لا يزيد الحساسية عمومًا، وقد يجعل اللهب أبرد من اللازم أو غير مناسب التكافؤ للتذرية الكفؤة.",
+    "اللهب الأسخن ليس محسّنًا عامًا للحساسية؛ فقد يزيد التأين وتمدد الغاز فيقلل كثافة ذرات الحالة الأرضية، وإن ساعد بعض العناصر صعبة الانصهار.",
+    "",
+    "تقليل حجم العينة يُدخل عمومًا كتلة أقل من المادة المراد تحليلها، فلا يزيد الحساسية بذاته."
+  ],
+  [
+    "لهب النيترو-أكسجين ليس لهبًا قياسيًا روتينيًا في AAS.",
+    "",
+    "الأسيتيلين–أكسيد النيتروز لهب أسخن ومتخصص للعناصر صعبة الانصهار، وليس اللهب العام الأكثر شيوعًا في AAS.",
+    "الهيدروجين–الهواء أبرد ومتخصص فقط، وليس اللهب العام الأكثر شيوعًا."
+  ],
+  [
+    "",
+    "تغيير الكاشف لا يغيّر تكوّن المركبات الكيميائية في اللهب، فلا يزيل التداخل الكيميائي.",
+    "تبريد اللهب يجعل المركبات والأكاسيد صعبة الانصهار أصعب تفككًا، فيزداد التداخل الكيميائي سوءًا.",
+    "تيار المصباح يؤثر في شدة المصدر وشكل الخط، لا في كيمياء العينة المسببة للتداخل."
+  ],
+  [
+    "",
+    "التذرية تنتج ذرات المادة الحرة للقياس؛ ويجب أن تكون المصفوفة قد أُزيلت قبل هذه المرحلة.",
+    "التجفيف يزيل أساسًا المذيب عند حرارة منخفضة، لا معظم مكونات المصفوفة.",
+    "الإثارة ليست مرحلة في برنامج فرن الجرافيت؛ فـ AAS يقيس امتصاص ذرات الحالة الأرضية."
+  ],
+  [
+    "البلازما غاز ساخن متأين يتكون في ICP، وليست ناتج الترذاذ.",
+    "البخار الجزيئي يتكون لاحقًا بعد إزالة المذيب والتبخير في اللهب، لا في المرذاذ.",
+    "",
+    "قد تتكون جسيمات ملح صلبة لاحقًا أثناء إزالة المذيب، لكن الترذاذ نفسه ينتج قطرات رذاذ سائلة."
+  ],
+  [
+    "0.008 µg/L يساوي 2σ/slope، لكن حد الكشف المذكور يستخدم 3σ/slope.",
+    "",
+    "0.020 µg/L يساوي 5σ/slope، لا 3σ/slope.",
+    "0.015 µg/L لا يساوي 3 × 0.001 / 0.250 = 0.012 µg/L."
+  ],
+  [
+    "0.75 µg زيادة 25% فقط، بينما الانتقال من كفاءة 30% إلى 45% زيادة نسبية 50%.",
+    "",
+    "1.0 µg يتطلب زيادة نحو 67%، لا عامل 45/30 = 1.5 المعطى.",
+    "1.2 µg يضاعف الكتلة، وهو ما يقابل كفاءة 60% لا 45%."
+  ]
+];
 const GLOSSARY = {
   "graphite furnace AAS": "مطيافية الامتصاص الذري بفرن الجرافيت (GFAAS)",
   "graphite furnace atomic absorption spectrometry": "مطيافية الامتصاص الذري بفرن الجرافيت (GFAAS)",
@@ -593,7 +813,6 @@ const GLOSSARY = {
   "range": "المدى"
 };
 const glossaryTerms = Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length);
-const translated = new Set();
 const glossaryOpen = new Set();
 const wordHelp = new Map();
 function glossaryMatches(item){
@@ -631,18 +850,8 @@ function buildQuestionTitle(position, item, qIdx){
 function buildHelp(item,qIdx){
   const wrap=el("div","q-help");
   const controls=el("div","help-controls");
-  const tBtn=el("button","help-btn", translated.has(qIdx)?"إخفاء ترجمة السؤال":"ترجمة السؤال علميًا 🌐");
-  tBtn.type="button"; tBtn.setAttribute("aria-expanded",String(translated.has(qIdx)));
-  tBtn.addEventListener("click",()=>{ translated.has(qIdx)?translated.delete(qIdx):translated.add(qIdx); save(); render(); });
-  const gBtn=el("button","help-btn", glossaryOpen.has(qIdx)?"إخفاء معاني الكلمات":"معاني الكلمات 📖");
-  gBtn.type="button"; gBtn.setAttribute("aria-expanded",String(glossaryOpen.has(qIdx)));
-  gBtn.addEventListener("click",()=>{ glossaryOpen.has(qIdx)?glossaryOpen.delete(qIdx):glossaryOpen.add(qIdx); save(); render(); });
-  controls.append(tBtn,gBtn);
+  controls.append(gBtn);
   wrap.append(controls, el("div","help-hint","دوس على أي كلمة تحتها نقط في السؤال عشان تعرف معناها."));
-  const tr=el("div","q-translation ar"+(translated.has(qIdx)?" show":""));
-  tr.lang="ar"; tr.dir="rtl";
-  const tp=el("p"); tp.append(el("span","label","ترجمة السؤال: "),document.createTextNode(item.qAr||""));
-  tr.appendChild(tp); wrap.appendChild(tr);
   const term=wordHelp.get(qIdx);
   const wb=el("div","word-box ar"+(term?" show":"")); wb.lang="ar"; wb.dir="rtl";
   if(term){ const p=el("p"); p.append(el("span","label",term+" = "),document.createTextNode(GLOSSARY[term])); wb.appendChild(p); }
@@ -692,7 +901,7 @@ function save() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       picked: [...picked.entries()], revealed: [...revealed], order, shuffled,
-      translated: [...translated], glossaryOpen: [...glossaryOpen],
+      glossaryOpen: [...glossaryOpen],
       theme: document.documentElement.dataset.theme || "dark"
     }));
   } catch (_) { /* storage may be unavailable; quiz still works */ }
@@ -706,10 +915,9 @@ function load() {
       if (questions[k] && questions[k].options[v] !== undefined) picked.set(k, v);
     });
     (s.revealed || []).forEach(k => { if (questions[k]) revealed.add(k); });
-    (s.translated || []).forEach(k => { if (questions[k]) translated.add(k); });
     (s.glossaryOpen || []).forEach(k => { if (questions[k]) glossaryOpen.add(k); });
     if (Array.isArray(s.order) && s.order.length === questions.length &&
-        new Set(s.order).size === questions.length) order = s.order;
+        new Set(s.order).size === questions.length && s.order.every(k => Number.isInteger(k) && questions[k])) order = s.order;
     shuffled = Boolean(s.shuffled);
     if (s.theme === "light") document.documentElement.dataset.theme = "light";
   } catch (_) { /* ignore corrupted saved state */ }
@@ -725,6 +933,19 @@ function updateScore() {
   progressFill.style.width = pctAnswered + "%";
   progressLabel.textContent = pctAnswered + "% answered" +
     (examMode && !examSubmitted ? " · Exam mode: answers and explanations are hidden until you submit." : "");
+
+  try {
+    const shared = JSON.parse(localStorage.getItem("chm3101-progress-v1") || "{}");
+    const topicStats = {};
+    questions.forEach((q, i) => {
+      topicStats[q.topic] = topicStats[q.topic] || {correct:0,total:0,answered:0};
+      topicStats[q.topic].total++;
+      if (picked.has(i)) topicStats[q.topic].answered++;
+      if (picked.get(i) === q.answer) topicStats[q.topic].correct++;
+    });
+    shared["lecture3"] = {score: correct, answered: picked.size, total: questions.length, topics: topicStats, updated: Date.now()};
+    localStorage.setItem("chm3101-progress-v1", JSON.stringify(shared));
+  } catch (_) {}
   renderAnalysis();
   if (picked.size === questions.length && (!examMode || examSubmitted)) {
     const pct = Math.round(correct / questions.length * 100);
@@ -800,6 +1021,16 @@ function render() {
         else if (oIdx === userChoice) { btn.classList.add("wrong"); prefix = "✕ " + prefix; }
       }
       btn.textContent = prefix + optText;
+      btn.lang = "en"; btn.dir = "ltr";
+      btn.setAttribute("aria-pressed", String(userChoice === oIdx));
+      btn.setAttribute("aria-keyshortcuts", String(oIdx + 1));
+      btn.addEventListener("keydown", (e) => {
+        const btns = [...opts.querySelectorAll(".opt-btn:not(:disabled)")];
+        const at = btns.indexOf(btn);
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); (btns[at + 1] || btns[0]).focus(); }
+        else if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); (btns[at - 1] || btns[btns.length - 1]).focus(); }
+        else if (["1","2","3","4"].includes(e.key)) { const t = btns[Number(e.key) - 1]; if (t) { e.preventDefault(); t.click(); } }
+      });
       if (revealAnswer && oIdx === item.answer)
         btn.setAttribute("aria-label", "Correct answer: " + labels[oIdx] + ". " + optText);
       if (revealAnswer && oIdx === userChoice && oIdx !== item.answer)
@@ -822,19 +1053,38 @@ function render() {
     const fb = el("div", "feedback" + (revealed.has(qIdx) && (!examMode || examSubmitted) ? " show" : ""));
     const lines = [
       ["Correct Answer:", labels[item.answer] + ". " + item.options[item.answer]],
-      ["Explanation:", item.note]
+      ["Explanation / reason for the correct choice:", item.note]
     ];
     lines.forEach(([label, text]) => {
-      const p = el("p");
+      const p = el("p", "en"); p.lang = "en"; p.dir = "ltr";
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       fb.appendChild(p);
     });
     const arBox = el("div", "ar"); arBox.lang = "ar"; arBox.dir = "rtl";
-    [["الشرح:", item.noteAr]].forEach(([label, text]) => {
+    [["الشرح وسبب الاختيار الصحيح:", item.noteAr]].forEach(([label, text]) => {
       const p = el("p");
       p.append(el("span", "label", label + " "), document.createTextNode(text));
       arBox.appendChild(p);
     });
+
+    const wn = el("div", "why-not en"); wn.lang = "en"; wn.dir = "ltr";
+    wn.appendChild(el("p", "", ""));
+    wn.firstChild.append(el("span", "label", "Why not the others? "));
+    const ul = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNot[qIdx] && whyNot[qIdx][oIdx])
+        ul.appendChild(el("li", "", labels[oIdx] + ". " + whyNot[qIdx][oIdx]));
+    });
+    wn.appendChild(ul); fb.appendChild(wn);
+    const wnAr = el("div", "why-not ar"); wnAr.lang = "ar"; wnAr.dir = "rtl";
+    wnAr.appendChild(el("p", "", ""));
+    wnAr.firstChild.append(el("span", "label", "ليه الاختيارات التانية غلط؟ "));
+    const ulAr = el("ul");
+    item.options.forEach((optText, oIdx) => {
+      if (oIdx !== item.answer && whyNotAr[qIdx] && whyNotAr[qIdx][oIdx])
+        ulAr.appendChild(el("li", "", labels[oIdx] + ". " + whyNotAr[qIdx][oIdx]));
+    });
+    wnAr.appendChild(ulAr); arBox.appendChild(wnAr);
     fb.appendChild(arBox);
     fs.appendChild(fb);
     card.appendChild(fs);
@@ -855,7 +1105,7 @@ document.getElementById("revealAllBtn").addEventListener("click", () => {
   live.textContent = "All explanations revealed.";
 });
 document.getElementById("resetBtn").addEventListener("click", () => {
-  picked.clear(); revealed.clear(); translated.clear(); glossaryOpen.clear(); wordHelp.clear();
+  picked.clear(); revealed.clear(); glossaryOpen.clear(); wordHelp.clear();
   stopExam();
   wrongOnly = false;
   document.getElementById("wrongBtn").setAttribute("aria-pressed", "false");
@@ -918,8 +1168,17 @@ document.getElementById("fontBtn").addEventListener("click", (e) => {
   e.currentTarget.textContent = fontStep === 2 ? "Normal Text" : "Larger Text";
 });
 document.getElementById("copyBtn").addEventListener("click", async (e) => {
+  const topicLines = ["FAAS", "GFAAS", "Flames", "Nebulization", "Numerical"].map(topic => {
+    const qs = questions.map((q, i) => [q, i]).filter(([q]) => q.topic === topic);
+    const correct = qs.filter(([q, i]) => picked.get(i) === q.answer).length;
+    return topic + ": " + correct + "/" + qs.length;
+  }).join(" · ");
+  const wrong = questions.filter((q, i) => picked.has(i) && picked.get(i) !== q.answer)
+    .map(q => q.source).join(", ");
   const text = "CHM 3101 – Lecture 3 Interactive Quiz\nScore: " + correctCount() +
-    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length;
+    " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
+    "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";

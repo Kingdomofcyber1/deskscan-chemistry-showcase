@@ -20,3 +20,8 @@ Built by Ali Zahran, third-year Special Chemistry student at Capital University,
 - HGAAS vs CVAAS collapsed quick-reference drawer, “why not the others?” distractor notes after answering, cross-links to Lectures 1–3, richer copy-result summary (score by topic + sources to revise)
 - RTL/LTR isolation for English/Arabic, keyboard arrows + 1–4 answer shortcuts, ≥44px touch targets with safe-area padding, reduced-motion and higher-contrast support, guarded localStorage (corrupt/unavailable storage never breaks the quiz)
 - No service worker on purpose: avoids a stale cached answer key after corrections; no analytics, backend, or leaderboard.
+
+## Update 2026-12-21 — Lectures 1–4 unified
+- Questions/options English only verbatim; explanation + reason for the correct choice and why-not notes for wrong options in English and Arabic.
+- Cross-links to Lectures 1–4, collapsed quick-reference drawer, richer copy-result summary.
+- Static (non-sticky) toolbar that scrolls away; RTL/LTR isolation, keyboard arrows + 1–4, safe-area/44px targets, reduced-motion/contrast, guarded localStorage.
