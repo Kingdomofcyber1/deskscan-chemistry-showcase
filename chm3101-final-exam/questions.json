@@ -1,0 +1,4026 @@
+{
+ "questions": [
+  {
+   "id": "q001",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q1",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Spectral interference in AAS is caused by:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Formation of stable compounds in flame"
+    },
+    {
+     "id": "o1",
+     "text": "Flame scattering of light"
+    },
+    {
+     "id": "o2",
+     "text": "Overlapping absorption lines of other species"
+    },
+    {
+     "id": "o3",
+     "text": "Ion formation in the flame"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Overlapping absorption lines from another species cause spectral interference.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Overlapping absorption lines of other species».",
+   "glossary": {
+    "spectral interference": "تداخل طيفي"
+   }
+  },
+  {
+   "id": "q002",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q2",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "A major spectral interference in AAS occurs due to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Magnetic fields"
+    },
+    {
+     "id": "o1",
+     "text": "Absorption or scattering by other species in the flame"
+    },
+    {
+     "id": "o2",
+     "text": "Vibration-rotation bands"
+    },
+    {
+     "id": "o3",
+     "text": "Plasma resonance"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Background absorption/scattering by other species in the flame interferes with the analyte signal.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Absorption or scattering by other species in the flame».",
+   "glossary": {
+    "spectral interference": "تداخل طيفي",
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q003",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q3",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Electrodeless discharge lamps are not:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "designed to be physically interchangeable with HCL"
+    },
+    {
+     "id": "o1",
+     "text": "more intense source than an HCL"
+    },
+    {
+     "id": "o2",
+     "text": "preferred for certain volatile elements, like more volatile elements"
+    },
+    {
+     "id": "o3",
+     "text": "less sensitive than HCL"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "EDLs are generally more intense and more sensitive than HCLs.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «less sensitive than HCL».",
+   "glossary": {
+    "electrodeless discharge": "تفريغ بلا أقطاب"
+   }
+  },
+  {
+   "id": "q004",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q4",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "A disadvantage of an Electrodeless Discharge Lamp (EDL) is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Low intensity"
+    },
+    {
+     "id": "o1",
+     "text": "Narrow emission lines"
+    },
+    {
+     "id": "o2",
+     "text": "Requires RF/Microwave power supply and warm-up time"
+    },
+    {
+     "id": "o3",
+     "text": "Produces many spectral interferences"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "EDLs require a separate RF/microwave power supply and additional stabilization/warm-up time.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Requires RF/Microwave power supply and warm-up time».",
+   "glossary": {
+    "spectral interference": "تداخل طيفي",
+    "electrodeless discharge": "تفريغ بلا أقطاب"
+   }
+  },
+  {
+   "id": "q005",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q5",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "To limit the contamination, matrix effects and poor reproducibility associated with atomization in GFAAS, you have to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Change the furnace tube each time"
+    },
+    {
+     "id": "o1",
+     "text": "Reduce the internal porosity of the tube"
+    },
+    {
+     "id": "o2",
+     "text": "Cool the furnace during heating"
+    },
+    {
+     "id": "o3",
+     "text": "Never increase the furnace temperature."
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Pyrolytic-carbon coating reduces tube porosity and matrix diffusion.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Reduce the internal porosity of the tube».",
+   "glossary": {
+    "matrix effect": "تأثير المصفوفة",
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q006",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q6",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Which is NOT a step in Graphite Furnace AAS heating cycle?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Drying"
+    },
+    {
+     "id": "o1",
+     "text": "Ashing"
+    },
+    {
+     "id": "o2",
+     "text": "Atomization"
+    },
+    {
+     "id": "o3",
+     "text": "Crystallization"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "The GFAAS cycle consists of Drying, Ashing (Pyrolysis), Atomization, and Cleaning.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Crystallization».",
+   "glossary": {
+    "graphite furnace": "فرن جرافيتي",
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q007",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q7",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Chemical interference in AAS is mainly caused by:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Formation of stable refractory compounds"
+    },
+    {
+     "id": "o1",
+     "text": "Scattering of radiation"
+    },
+    {
+     "id": "o2",
+     "text": "Doppler broadening"
+    },
+    {
+     "id": "o3",
+     "text": "Source flicker noise"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Stable refractory compounds resist atomization and lower the free-atom population.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Formation of stable refractory compounds».",
+   "glossary": {}
+  },
+  {
+   "id": "q008",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q8",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "A graphite furnace in AAS provides:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Lower sensitivity than flame AAS"
+    },
+    {
+     "id": "o1",
+     "text": "Higher atom residence time and better sensitivity"
+    },
+    {
+     "id": "o2",
+     "text": "Poor temperature control"
+    },
+    {
+     "id": "o3",
+     "text": "Only qualitative analysis"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "GFAAS holds atoms in the optical path longer, yielding higher sensitivity.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Higher atom residence time and better sensitivity».",
+   "glossary": {
+    "graphite furnace": "فرن جرافيتي"
+   }
+  },
+  {
+   "id": "q009",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q9",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Sputtering is a process of conversion of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Coated element into gaseous atoms"
+    },
+    {
+     "id": "o1",
+     "text": "Re-deposition of the gaseous atoms on cathode"
+    },
+    {
+     "id": "o2",
+     "text": "Coated element into gaseous ions"
+    },
+    {
+     "id": "o3",
+     "text": "Gaseous atoms into gaseous excited state"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Positive inert-gas ions bombard the cathode and eject coated metal atoms into the gas phase.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Coated element into gaseous atoms».",
+   "glossary": {
+    "sputtering": "قذف/تناثر كاثودي"
+   }
+  },
+  {
+   "id": "q010",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q10",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "How can the intensity of radiation be increased in Hollow cathode lamp?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Addition of non-conductive protective shield of mica"
+    },
+    {
+     "id": "o1",
+     "text": "Addition of nitrogen to neon or argon in the lamp"
+    },
+    {
+     "id": "o2",
+     "text": "Increasing the pressure of the filling gas"
+    },
+    {
+     "id": "o3",
+     "text": "Changing the metal of the anode"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Adding a non-conductive mica shield concentrates the discharge inside the cathode cup.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Addition of non-conductive protective shield of mica».",
+   "glossary": {
+    "hollow cathode lamp": "مصباح الكاثود المجوف"
+   }
+  },
+  {
+   "id": "q011",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q11",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "The reducing agent commonly used in hydride generation is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Sodium borohydride (NaBH₄)"
+    },
+    {
+     "id": "o1",
+     "text": "Hydrogen peroxide"
+    },
+    {
+     "id": "o2",
+     "text": "Ammonium hydroxide"
+    },
+    {
+     "id": "o3",
+     "text": "Zinc dust"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "NaBH₄ in acidic medium reduces analyte ions to volatile covalent hydrides.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Sodium borohydride (NaBH₄)».",
+   "glossary": {
+    "hydride generation": "توليد الهيدريد"
+   }
+  },
+  {
+   "id": "q012",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q12",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "The basic principle of hydride generation is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Atomization by electric arc"
+    },
+    {
+     "id": "o1",
+     "text": "Conversion of analyte to volatile hydrides"
+    },
+    {
+     "id": "o2",
+     "text": "Chemical ionization"
+    },
+    {
+     "id": "o3",
+     "text": "Direct nebulization"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Analyte elements (As, Se, Sb, Bi, Sn, Te) are converted chemically into volatile hydrides.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Conversion of analyte to volatile hydrides».",
+   "glossary": {
+    "hydride generation": "توليد الهيدريد",
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q013",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q13",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Cold vapor AAS works by converting mercury to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "HgO solid"
+    },
+    {
+     "id": "o1",
+     "text": "Hg²⁺ ions"
+    },
+    {
+     "id": "o2",
+     "text": "Elemental Hg° vapor"
+    },
+    {
+     "id": "o3",
+     "text": "Methyl mercury"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Mercury ions are reduced to monoatomic elemental Hg° vapor at room temperature.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Elemental Hg° vapor».",
+   "glossary": {
+    "cold vapor": "بخار بارد"
+   }
+  },
+  {
+   "id": "q014",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q14",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Why does mercury not require heating for vapor generation?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "It is paramagnetic"
+    },
+    {
+     "id": "o1",
+     "text": "It has a high boiling point"
+    },
+    {
+     "id": "o2",
+     "text": "It has a low vapor pressure even at ambient conditions"
+    },
+    {
+     "id": "o3",
+     "text": "It forms strong ionic bonds"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Elemental Hg has an appreciable vapor pressure at room temperature (standard option c in exam key).",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It has a low vapor pressure even at ambient conditions».",
+   "glossary": {}
+  },
+  {
+   "id": "q015",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q15",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Which gas is commonly used to carry mercury vapor into the absorption cell?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Oxygen"
+    },
+    {
+     "id": "o1",
+     "text": "Nitrogen or Argon"
+    },
+    {
+     "id": "o2",
+     "text": "Helium only"
+    },
+    {
+     "id": "o3",
+     "text": "Carbon monoxide"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "An inert stream (N₂, Ar, or air) sweeps Hg° vapor to the unheated quartz cell.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Nitrogen or Argon».",
+   "glossary": {}
+  },
+  {
+   "id": "q016",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q16",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "In ICP-AES, argon is used because it:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Is cheap and reactive"
+    },
+    {
+     "id": "o1",
+     "text": "Has a high ionization potential"
+    },
+    {
+     "id": "o2",
+     "text": "Burns at low temperature"
+    },
+    {
+     "id": "o3",
+     "text": "Enhances chemical interferences"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Argon is inert and has a high ionization potential, sustaining a high-temperature plasma.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Has a high ionization potential».",
+   "glossary": {}
+  },
+  {
+   "id": "q017",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q17",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Which is NOT an excitation source for AES?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Arc"
+    },
+    {
+     "id": "o1",
+     "text": "Plasma"
+    },
+    {
+     "id": "o2",
+     "text": "Flame"
+    },
+    {
+     "id": "o3",
+     "text": "Hollow cathode lamp"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "HCL is an external light source used in AAS/AFS, not an AES excitation source.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Hollow cathode lamp».",
+   "glossary": {
+    "hollow cathode lamp": "مصباح الكاثود المجوف",
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q018",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q18",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "For samples with high dissolved solids (e.g., seawater), which ICP viewing mode is preferred?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Axial"
+    },
+    {
+     "id": "o1",
+     "text": "Radial"
+    },
+    {
+     "id": "o2",
+     "text": "Dual-view"
+    },
+    {
+     "id": "o3",
+     "text": "Back-view"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Radial viewing offers higher matrix tolerance and robustness for high-salt samples.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Radial».",
+   "glossary": {
+    "axial": "محوري",
+    "radial": "شعاعي"
+   }
+  },
+  {
+   "id": "q019",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q19",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "LIPS/LIBS creates plasma by:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Applying microwaves to a gas stream"
+    },
+    {
+     "id": "o1",
+     "text": "RF induction around a torch"
+    },
+    {
+     "id": "o2",
+     "text": "Focusing a high-power laser on the sample"
+    },
+    {
+     "id": "o3",
+     "text": "Electrical discharge"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "A focused high-energy laser pulse ablates and ionizes the sample surface.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Focusing a high-power laser on the sample».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q020",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q20",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "ICP is considered more stable than MIPS because:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "It uses a laser to ionize atoms"
+    },
+    {
+     "id": "o1",
+     "text": "The plasma operates at higher pressure"
+    },
+    {
+     "id": "o2",
+     "text": "RF field produces a very robust, uniform plasma"
+    },
+    {
+     "id": "o3",
+     "text": "It uses nitrogen as plasma gas"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "RF-coupled argon plasma is more robust and uniform for complex matrices.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «RF field produces a very robust, uniform plasma».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q021",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q21",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "MIPS plasma is generated using which energy source?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Laser pulse"
+    },
+    {
+     "id": "o1",
+     "text": "Radio-frequency field"
+    },
+    {
+     "id": "o2",
+     "text": "Microwave radiation"
+    },
+    {
+     "id": "o3",
+     "text": "Electric arc"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Microwave-induced plasma uses microwave energy (typically 2.45 GHz).",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Microwave radiation».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q022",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q22",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "The temperature of argon ICP plasma is approximately:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "500 K"
+    },
+    {
+     "id": "o1",
+     "text": "1,500 K"
+    },
+    {
+     "id": "o2",
+     "text": "6,000–10,000 K"
+    },
+    {
+     "id": "o3",
+     "text": "20,000 K"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "ICP reaches 6,000–10,000 K.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «6,000–10,000 K».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q023",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q23",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "The purpose of tangential Ar in ICP torch is to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Carrier gas"
+    },
+    {
+     "id": "o1",
+     "text": "Ionizing gas"
+    },
+    {
+     "id": "o2",
+     "text": "Heating source"
+    },
+    {
+     "id": "o3",
+     "text": "To isolate the outer tube and the formed ions"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Outer tangential Ar cools and thermally isolates the quartz torch from the plasma.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «To isolate the outer tube and the formed ions».",
+   "glossary": {}
+  },
+  {
+   "id": "q024",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q24",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Which lamp is used in AFS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Hollow cathode lamp"
+    },
+    {
+     "id": "o1",
+     "text": "Tungsten lamp"
+    },
+    {
+     "id": "o2",
+     "text": "Xenon lamp"
+    },
+    {
+     "id": "o3",
+     "text": "LED"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "HCL/EDL line sources are used for selective excitation in AFS (also xenon/laser).",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Hollow cathode lamp».",
+   "glossary": {
+    "hollow cathode lamp": "مصباح الكاثود المجوف"
+   }
+  },
+  {
+   "id": "q025",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q25",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Fluorescence intensity depends on:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Excitation wavelength"
+    },
+    {
+     "id": "o1",
+     "text": "Detector type"
+    },
+    {
+     "id": "o2",
+     "text": "Lamp current"
+    },
+    {
+     "id": "o3",
+     "text": "None"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Excitation wavelength must match the analyte absorption transition.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «Excitation wavelength».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q026",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q26",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Resonance fluorescence occurs:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "when the excited states emit a spectral line with the same wavelength."
+    },
+    {
+     "id": "o1",
+     "text": "when conventional (non-laser) light sources are employed."
+    },
+    {
+     "id": "o2",
+     "text": "the scattered radiation has the same wavelength as that of fluorescence emission"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Emitted wavelength equals absorbed wavelength.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «when the excited states emit a spectral line with the same wavelength.».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q027",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q27",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "The best radiation source for AFS is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "HCL"
+    },
+    {
+     "id": "o1",
+     "text": "EDL"
+    },
+    {
+     "id": "o2",
+     "text": "tunable Laser"
+    },
+    {
+     "id": "o3",
+     "text": "Xenon lamp"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Tunable laser offers highest intensity, narrow bandwidth, and selectivity.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «tunable Laser».",
+   "glossary": {}
+  },
+  {
+   "id": "q028",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q28",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Quenching in AFS refers to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Increase in fluorescence signal"
+    },
+    {
+     "id": "o1",
+     "text": "Decrease in fluorescence due to collisions"
+    },
+    {
+     "id": "o2",
+     "text": "Production of flame noise"
+    },
+    {
+     "id": "o3",
+     "text": "Increase in background radiation"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Collisional quenching deactivates excited atoms non-radiatively.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «Decrease in fluorescence due to collisions».",
+   "glossary": {
+    "fluorescence": "فلورة",
+    "quenching": "إخماد"
+   }
+  },
+  {
+   "id": "q029",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q29",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "AFS is less widely used than AAS because:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Instruments are too cheap"
+    },
+    {
+     "id": "o1",
+     "text": "Only a few elements fluoresce efficiently"
+    },
+    {
+     "id": "o2",
+     "text": "It requires high flame temperature"
+    },
+    {
+     "id": "o3",
+     "text": "It cannot quantify metals"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "AFS has limited elemental coverage compared with AAS/ICP.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Only a few elements fluoresce efficiently».",
+   "glossary": {}
+  },
+  {
+   "id": "q030",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q30",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "The role of the pulsed laser in AFS is to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Stabilize the flame temperature"
+    },
+    {
+     "id": "o1",
+     "text": "Convert fluorescence into an AC signal"
+    },
+    {
+     "id": "o2",
+     "text": "Ionize the sample"
+    },
+    {
+     "id": "o3",
+     "text": "Regulate flow rates"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Pulsing modulates excitation to distinguish fluorescence from steady flame emission.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Convert fluorescence into an AC signal».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q031",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q31",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which bonds are IR active?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Bonds with dipole moment change"
+    },
+    {
+     "id": "o1",
+     "text": "All bonds"
+    },
+    {
+     "id": "o2",
+     "text": "Metallic bonds"
+    },
+    {
+     "id": "o3",
+     "text": "Ionic bonds"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "IR absorption requires a change in molecular dipole moment during vibration.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Bonds with dipole moment change».",
+   "glossary": {
+    "dipole moment": "عزم ثنائي القطب"
+   }
+  },
+  {
+   "id": "q032",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q32",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "The main difference between IR and FTIR is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "IR uses monochromatic light, FTIR uses polychromatic light"
+    },
+    {
+     "id": "o1",
+     "text": "IR uses detectors, FTIR does not"
+    },
+    {
+     "id": "o2",
+     "text": "IR uses lasers, FTIR uses lamps"
+    },
+    {
+     "id": "o3",
+     "text": "IR is qualitative, FTIR is quantitative"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "FTIR sends polychromatic IR through an interferometer to measure all wavelengths together.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «IR uses monochromatic light, FTIR uses polychromatic light».",
+   "glossary": {}
+  },
+  {
+   "id": "q033",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q33",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which molecule has only 1 IR-active vibrational mode due to symmetry?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "CO₂"
+    },
+    {
+     "id": "o1",
+     "text": "N₂O"
+    },
+    {
+     "id": "o2",
+     "text": "H₂O"
+    },
+    {
+     "id": "o3",
+     "text": "HF"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "HF is a diatomic heteronuclear molecule with 1 vibrational mode (3N−5 = 1).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «HF».",
+   "glossary": {}
+  },
+  {
+   "id": "q034",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q34",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "How many vibrational modes does CO₂ (linear, N = 3) have?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "4"
+    },
+    {
+     "id": "o1",
+     "text": "3"
+    },
+    {
+     "id": "o2",
+     "text": "1"
+    },
+    {
+     "id": "o3",
+     "text": "2"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "3N − 5 = 3(3) − 5 = 4.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «4».",
+   "glossary": {
+    "vibrational modes": "أنماط الاهتزاز"
+   }
+  },
+  {
+   "id": "q035",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q35",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "A molecule with 6 atoms (nonlinear) has how many vibrational DOF?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "6"
+    },
+    {
+     "id": "o1",
+     "text": "9"
+    },
+    {
+     "id": "o2",
+     "text": "12"
+    },
+    {
+     "id": "o3",
+     "text": "22"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "3N − 6 = 3(6) − 6 = 12.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «12».",
+   "glossary": {}
+  },
+  {
+   "id": "q036",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q36",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "FTIR records:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "One wavelength at a time"
+    },
+    {
+     "id": "o1",
+     "text": "All wavelengths simultaneously"
+    },
+    {
+     "id": "o2",
+     "text": "Only fingerprint region"
+    },
+    {
+     "id": "o3",
+     "text": "Only functional group region"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Multiplexing (Fellgett's advantage) records all wavelengths simultaneously.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «All wavelengths simultaneously».",
+   "glossary": {
+    "fingerprint region": "منطقة البصمة"
+   }
+  },
+  {
+   "id": "q037",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q37",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which bond will have the highest IR stretching frequency?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "C–C"
+    },
+    {
+     "id": "o1",
+     "text": "C=C"
+    },
+    {
+     "id": "o2",
+     "text": "C≡C"
+    },
+    {
+     "id": "o3",
+     "text": "C–H"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Hydrogen's very low mass makes C–H (~3000 cm⁻¹) higher than C≡C (~2100–2300 cm⁻¹).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «C–H».",
+   "glossary": {}
+  },
+  {
+   "id": "q038",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q38",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which is the correct increasing order that reflects the trend in stretching frequency?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "N–H > C–H > O–H"
+    },
+    {
+     "id": "o1",
+     "text": "O–H > N–H > C–H"
+    },
+    {
+     "id": "o2",
+     "text": "C–H > N–H > O–H"
+    },
+    {
+     "id": "o3",
+     "text": "N–H > O–H > C–H"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "O–H (~3300–3600) > N–H (~3300) > C–H (~2900–3100 cm⁻¹).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «O–H > N–H > C–H».",
+   "glossary": {}
+  },
+  {
+   "id": "q039",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q39",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "The Golay cell IR detector works by measuring:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Changes in temperature of a pyroelectric crystal"
+    },
+    {
+     "id": "o1",
+     "text": "Pressure changes in a gas cell"
+    },
+    {
+     "id": "o2",
+     "text": "Electron excitation in a semiconductor"
+    },
+    {
+     "id": "o3",
+     "text": "Light emission from a phosphor"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Heating expands gas inside the pneumatic Golay cell, changing pressure.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Pressure changes in a gas cell».",
+   "glossary": {}
+  },
+  {
+   "id": "q040",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Q40",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "What is the number of vibrational degrees of freedom in C₆H₅CH₃?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "39"
+    },
+    {
+     "id": "o1",
+     "text": "15"
+    },
+    {
+     "id": "o2",
+     "text": "18"
+    },
+    {
+     "id": "o3",
+     "text": "40"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Toluene has N = 7 C + 8 H = 15 atoms → 3(15) − 6 = 39.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «39».",
+   "glossary": {}
+  },
+  {
+   "id": "q041",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Bonus 41",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A sample shows an absorbance of 0.40. If the calibration curve is a straight line passing through origin and the slope is 0.20, the concentration is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.10"
+    },
+    {
+     "id": "o1",
+     "text": "0.20"
+    },
+    {
+     "id": "o2",
+     "text": "2.00"
+    },
+    {
+     "id": "o3",
+     "text": "0.80"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "C = A / slope = 0.40 / 0.20 = 2.00.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «2.00».",
+   "glossary": {
+    "absorbance": "الامتصاصية"
+   }
+  },
+  {
+   "id": "q042",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Bonus 42",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A sample shows absorbance = 0.602. If the method follows Beer's law and the path length is doubled, the expected absorbance:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.602"
+    },
+    {
+     "id": "o1",
+     "text": "1.204"
+    },
+    {
+     "id": "o2",
+     "text": "0.301"
+    },
+    {
+     "id": "o3",
+     "text": "0.150"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "A ∝ b → doubling b doubles A: 0.602 × 2 = 1.204.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «1.204».",
+   "glossary": {
+    "absorbance": "الامتصاصية"
+   }
+  },
+  {
+   "id": "q043",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Bonus 43",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A sample produces an emission intensity of 320 units. A 10 ppm standard gives 200 units. What is the sample concentration?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "12 ppm"
+    },
+    {
+     "id": "o1",
+     "text": "16 ppm"
+    },
+    {
+     "id": "o2",
+     "text": "20 ppm"
+    },
+    {
+     "id": "o3",
+     "text": "32 ppm"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "C = 10 × (320 / 200) = 16 ppm.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «16 ppm».",
+   "glossary": {}
+  },
+  {
+   "id": "q044",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Bonus 44",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A sample gives AAS absorbance 0.300. Blank = 0.050. Corrected absorbance?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.050"
+    },
+    {
+     "id": "o1",
+     "text": "0.250"
+    },
+    {
+     "id": "o2",
+     "text": "0.300"
+    },
+    {
+     "id": "o3",
+     "text": "0.350"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "0.300 − 0.050 = 0.250.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «0.250».",
+   "glossary": {
+    "absorbance": "الامتصاصية"
+   }
+  },
+  {
+   "id": "q045",
+   "category": "Final 2026 (A)",
+   "source": "Final 2026 – Bonus 45",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A sample yields fluorescence intensity of 75 counts. A 2.0 ppm standard gives 50 counts. Find concentration.",
+   "options": [
+    {
+     "id": "o0",
+     "text": "2 ppm"
+    },
+    {
+     "id": "o1",
+     "text": "3 ppm"
+    },
+    {
+     "id": "o2",
+     "text": "4 ppm"
+    },
+    {
+     "id": "o3",
+     "text": "5 ppm"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "C = 2.0 × (75 / 50) = 3 ppm.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «3 ppm».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q046",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q1",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "In Atomic absorption, light (photons) is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "absorbed in the excitation of an electron from a lower to higher energy atomic orbital."
+    },
+    {
+     "id": "o1",
+     "text": "Emitted from atoms going from the ground state"
+    },
+    {
+     "id": "o2",
+     "text": "Absorbed from molecules in the excited state."
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Ground-state atoms absorb photons to jump to a higher orbital.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «absorbed in the excitation of an electron from a lower to higher energy atomic orbital.».",
+   "glossary": {}
+  },
+  {
+   "id": "q047",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q2",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Electrodeless discharge lamps are not:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "designed to be physically interchangeable with HCL"
+    },
+    {
+     "id": "o1",
+     "text": "more intense source than an HCL"
+    },
+    {
+     "id": "o2",
+     "text": "preferred for certain volatile elements like more volatile elements"
+    },
+    {
+     "id": "o3",
+     "text": "less sensitive than HCL"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "EDLs are generally more sensitive than HCLs.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «less sensitive than HCL».",
+   "glossary": {
+    "electrodeless discharge": "تفريغ بلا أقطاب"
+   }
+  },
+  {
+   "id": "q048",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q3",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "The hydride generation atomization technique is used for:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "volatile elements"
+    },
+    {
+     "id": "o1",
+     "text": "oxides"
+    },
+    {
+     "id": "o2",
+     "text": "dioxides"
+    },
+    {
+     "id": "o3",
+     "text": "carbonates"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Used for volatile hydride-forming elements (As, Se, Sb, Bi, Sn, Te).",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «volatile elements».",
+   "glossary": {
+    "hydride generation": "توليد الهيدريد",
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q049",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q5",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "The disadvantage of total consumption burner is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Explosion hazard"
+    },
+    {
+     "id": "o1",
+     "text": "Turbulent flame"
+    },
+    {
+     "id": "o2",
+     "text": "High conc. of the analyte in the flame"
+    },
+    {
+     "id": "o3",
+     "text": "Decomposition on the analyte in the flame"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Total consumption burners yield short, noisy, turbulent flames.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Turbulent flame».",
+   "glossary": {}
+  },
+  {
+   "id": "q050",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q8",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Which of the following is the function of the chopper in Atomic Absorption Spectroscopy?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "To split the beam into two"
+    },
+    {
+     "id": "o1",
+     "text": "To break the steady light into a pulsating light"
+    },
+    {
+     "id": "o2",
+     "text": "To filter unwanted components"
+    },
+    {
+     "id": "o3",
+     "text": "To reduce the sample into atomic state"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Converts steady lamp light into pulsating/AC signal to reject flame emission.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «To break the steady light into a pulsating light».",
+   "glossary": {}
+  },
+  {
+   "id": "q051",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q9",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Which explains 'sputtering' in Hollow Cathode Lamp?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Positive ions collide with the cathode surface and metal atoms from the cathode are ejected"
+    },
+    {
+     "id": "o1",
+     "text": "Negative ions collide with the cathode surface and metal atoms from the anode are ejected"
+    },
+    {
+     "id": "o2",
+     "text": "Positive ions collide with negative ions and metal atoms from the anode are ejected"
+    },
+    {
+     "id": "o3",
+     "text": "Positive ions collide with negative ions and photons are ejected"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Inert gas cations bombard the cathode and eject metal atoms.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Positive ions collide with the cathode surface and metal atoms from the cathode are ejected».",
+   "glossary": {
+    "hollow cathode lamp": "مصباح الكاثود المجوف",
+    "sputtering": "قذف/تناثر كاثودي"
+   }
+  },
+  {
+   "id": "q052",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q10",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "We use a deuterium lamp in AAS to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "reduce the effects of background absorption"
+    },
+    {
+     "id": "o1",
+     "text": "increase light intensity"
+    },
+    {
+     "id": "o2",
+     "text": "to brighten the spectrum"
+    },
+    {
+     "id": "o3",
+     "text": "because it is nice"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Continuum D₂ lamp estimates and corrects broad background absorption.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «reduce the effects of background absorption».",
+   "glossary": {}
+  },
+  {
+   "id": "q053",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q11",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "In atomic emission spectroscopy the emission due to the electronic transition of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Singlet ground state to singlet excited state"
+    },
+    {
+     "id": "o1",
+     "text": "singlet excited state to singlet ground state."
+    },
+    {
+     "id": "o2",
+     "text": "Singlet ground state to triplet excited state"
+    },
+    {
+     "id": "o3",
+     "text": "Triplet excited state to singlet ground state"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Emission occurs when excited electrons decay back to the ground state.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «singlet excited state to singlet ground state.».",
+   "glossary": {}
+  },
+  {
+   "id": "q054",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q12",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "The main advantage of atomic emission spectroscopy over atomic absorption spectroscopy is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Analysis of metal elements at very low concentrations"
+    },
+    {
+     "id": "o1",
+     "text": "Analysis of multiple elements simultaneously"
+    },
+    {
+     "id": "o2",
+     "text": "Analysis of both metals and metalloids"
+    },
+    {
+     "id": "o3",
+     "text": "Usage of high-energy of excitation"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "AES enables simultaneous multi-element analysis.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Analysis of multiple elements simultaneously».",
+   "glossary": {}
+  },
+  {
+   "id": "q055",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q13",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Which is not an advantage of a Laminar flow burner used in Flame photometry?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Noiseless"
+    },
+    {
+     "id": "o1",
+     "text": "Stable flame for analysis"
+    },
+    {
+     "id": "o2",
+     "text": "Efficient atomization of sample"
+    },
+    {
+     "id": "o3",
+     "text": "Sample containing two or more solvents can be burned efficiently"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Premix laminar burners handle mixed solvents poorly compared with total consumption.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Sample containing two or more solvents can be burned efficiently».",
+   "glossary": {
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q056",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q14",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Which is not an advantage of a photovoltaic cell in Flame emission photometers?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Portable"
+    },
+    {
+     "id": "o1",
+     "text": "No external supply"
+    },
+    {
+     "id": "o2",
+     "text": "Robust in construction"
+    },
+    {
+     "id": "o3",
+     "text": "Does not show fatigue"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Photovoltaic cells suffer from fatigue under prolonged illumination.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Does not show fatigue».",
+   "glossary": {}
+  },
+  {
+   "id": "q057",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q15",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "Atomic spectrum is also known as:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "continuous spectra"
+    },
+    {
+     "id": "o1",
+     "text": "line spectra"
+    },
+    {
+     "id": "o2",
+     "text": "Spectra of absorption"
+    },
+    {
+     "id": "o3",
+     "text": "The emission spectrum"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Quantized atomic levels yield sharp line spectra.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «line spectra».",
+   "glossary": {}
+  },
+  {
+   "id": "q058",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q16",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "The atomic spectrum of Li²⁺ should be similar to that of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "He⁺"
+    },
+    {
+     "id": "o1",
+     "text": "Na"
+    },
+    {
+     "id": "o2",
+     "text": "He"
+    },
+    {
+     "id": "o3",
+     "text": "H"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Li²⁺ is a 1-electron hydrogen-like ion, so its spectrum resembles H.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «H».",
+   "glossary": {}
+  },
+  {
+   "id": "q059",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q17",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "One of the problems associated with the Flame photometer burner is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "it burns without noise."
+    },
+    {
+     "id": "o1",
+     "text": "It has a wider tube and limits the maximal rate of air intake."
+    },
+    {
+     "id": "o2",
+     "text": "The lower part of the burner tube has more openings"
+    },
+    {
+     "id": "o3",
+     "text": "produces a relatively low flame therefore only alkali metals can be studied"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Cooler flame restricts excitation mainly to easily excited alkali/alkaline-earth metals.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «produces a relatively low flame therefore only alkali metals can be studied».",
+   "glossary": {}
+  },
+  {
+   "id": "q060",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q18",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Plasma consists of Ar in the form of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "charged particles (cations and electrons)."
+    },
+    {
+     "id": "o1",
+     "text": "RF coils"
+    },
+    {
+     "id": "o2",
+     "text": "Wavelength emitting radiation"
+    },
+    {
+     "id": "o3",
+     "text": "Air"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Plasma is ionized gas composed of cations and free electrons.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «charged particles (cations and electrons).».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q061",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q20",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "This horizontal and vertical configuration of ICP are called:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Axial and radial"
+    },
+    {
+     "id": "o1",
+     "text": "Radial and horizontal"
+    },
+    {
+     "id": "o2",
+     "text": "Vertical and horizontal"
+    },
+    {
+     "id": "o3",
+     "text": "Radial and axial"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Horizontal = axial viewing; vertical = radial viewing.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Axial and radial».",
+   "glossary": {
+    "axial": "محوري",
+    "radial": "شعاعي"
+   }
+  },
+  {
+   "id": "q062",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q21",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "For multielement analysis, you need to use:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "a multichannel instrument for simultaneously monitoring many analytes."
+    },
+    {
+     "id": "o1",
+     "text": "Sequential analysis with a scanning monochromator"
+    },
+    {
+     "id": "o2",
+     "text": "Detector arrays"
+    },
+    {
+     "id": "o3",
+     "text": "All of the above"
+    },
+    {
+     "id": "o4",
+     "text": "None but the ICP torch"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "All listed optical approaches support multielement analysis.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «All of the above».",
+   "glossary": {
+    "monochromator": "موحّد اللون"
+   }
+  },
+  {
+   "id": "q063",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q22",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Most of the portable atomic emission systems manufactured utilize MIPs since the generator is small and relatively low power is helpful:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "True"
+    },
+    {
+     "id": "o1",
+     "text": "False"
+    },
+    {
+     "id": "o2",
+     "text": "depends upon the cost"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "MIP systems are compact and low-power, ideal for portable instruments.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «True».",
+   "glossary": {}
+  },
+  {
+   "id": "q064",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q23",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Laser-induced plasma spectroscopy (LIP) is a type of AES that:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "uses a highly energetic laser pulse as the excitation source to a target surface."
+    },
+    {
+     "id": "o1",
+     "text": "is instantly excites, ionizes, and vaporizes the material into a very hot vapor plume."
+    },
+    {
+     "id": "o2",
+     "text": "Uses a high-energy CO₂ laser source."
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Uses a focused laser pulse on the target surface.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «uses a highly energetic laser pulse as the excitation source to a target surface.».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q065",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q24",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "LIPS is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "limited by the number of elements it can detect"
+    },
+    {
+     "id": "o1",
+     "text": "used to detect multielement"
+    },
+    {
+     "id": "o2",
+     "text": "less expensive than MIP"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "LIBS/LIPS detects multiple elements simultaneously.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «used to detect multielement».",
+   "glossary": {}
+  },
+  {
+   "id": "q066",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q26",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "double resonance fluorescence is a stage in which the excitation only and not de-excitation transitions are responsible for actual fluorescence:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "True"
+    },
+    {
+     "id": "o1",
+     "text": "False"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Fluorescence emission occurs during de-excitation, not excitation alone.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «False».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q067",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q28",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "The number of vibrational modes for CH₃COOH is:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "23"
+    },
+    {
+     "id": "o1",
+     "text": "24"
+    },
+    {
+     "id": "o2",
+     "text": "15"
+    },
+    {
+     "id": "o3",
+     "text": "9"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "N = 8 atoms (non-linear) → 3N−6 = 18; note: paper key prints 24 (3N) as option B.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «24».",
+   "glossary": {
+    "vibrational modes": "أنماط الاهتزاز"
+   }
+  },
+  {
+   "id": "q068",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q29",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which of the following molecules can't be analyzed by IR?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "FeCl₃"
+    },
+    {
+     "id": "o1",
+     "text": "He"
+    },
+    {
+     "id": "o2",
+     "text": "Cl₂"
+    },
+    {
+     "id": "o3",
+     "text": "H₂O"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Monatomic gas He has no vibrational modes (Cl₂ is also IR-inactive).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «He».",
+   "glossary": {}
+  },
+  {
+   "id": "q069",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q30",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "The signal-to-noise ratio is high in:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "UV-visible spectrophotometer"
+    },
+    {
+     "id": "o1",
+     "text": "Dispersive IR"
+    },
+    {
+     "id": "o2",
+     "text": "FTIR"
+    },
+    {
+     "id": "o3",
+     "text": "None of the above"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Jacquinot's and Fellgett's advantages give FTIR a high S/N ratio.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «FTIR».",
+   "glossary": {}
+  },
+  {
+   "id": "q070",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q31",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "How many vibrational modes are possible for CCl₄?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0"
+    },
+    {
+     "id": "o1",
+     "text": "6"
+    },
+    {
+     "id": "o2",
+     "text": "10"
+    },
+    {
+     "id": "o3",
+     "text": "9"
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "N = 5 (non-linear) → 3(5) − 6 = 9.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «9».",
+   "glossary": {
+    "vibrational modes": "أنماط الاهتزاز"
+   }
+  },
+  {
+   "id": "q071",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q32",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Interferogram is produced as a function of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Change of Intensity of between two beams"
+    },
+    {
+     "id": "o1",
+     "text": "Change of path length between two beams"
+    },
+    {
+     "id": "o2",
+     "text": "Change of energy between two beams"
+    },
+    {
+     "id": "o3",
+     "text": "All of the above"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Intensity plotted vs. optical path difference (moving mirror distance).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Change of path length between two beams».",
+   "glossary": {
+    "interferogram": "إنترفيروجرام"
+   }
+  },
+  {
+   "id": "q072",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q33",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Which is the principle of Golay cell used as a detector in IR spectroscopy?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Expansion of gas upon heating"
+    },
+    {
+     "id": "o1",
+     "text": "Increase in resistance due to an increase in temperature"
+    },
+    {
+     "id": "o2",
+     "text": "Temperature difference gives rise to a potential difference"
+    },
+    {
+     "id": "o3",
+     "text": "Decrease in resistance due to an increase in temperature"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Pneumatic expansion of gas upon IR heating.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Expansion of gas upon heating».",
+   "glossary": {}
+  },
+  {
+   "id": "q073",
+   "category": "Final 2025 (D)",
+   "source": "Final 2025 – Q34",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "What is the correct increasing order of stretching frequencies for C≡C, C=C and C–C?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "C–C > C=C > C≡C"
+    },
+    {
+     "id": "o1",
+     "text": "C≡C > C=C > C–C"
+    },
+    {
+     "id": "o2",
+     "text": "C–C > C=C < C≡C"
+    },
+    {
+     "id": "o3",
+     "text": "C≡C < C–C > C=C"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Higher bond order → higher stretching frequency: C≡C > C=C > C–C.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «C≡C > C=C > C–C».",
+   "glossary": {}
+  },
+  {
+   "id": "q074",
+   "category": "Mid Term",
+   "source": "Mid Term – Q4",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "What is the fundamental principle of atomic absorption spectroscopy?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Excited atoms emit radiation at characteristic wavelengths."
+    },
+    {
+     "id": "o1",
+     "text": "Ground-state atoms absorb radiation at characteristic wavelengths."
+    },
+    {
+     "id": "o2",
+     "text": "Molecules absorb infrared radiation to produce vibrations."
+    },
+    {
+     "id": "o3",
+     "text": "Ions are separated according to their mass-to-charge ratios."
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Ground-state atoms absorb element-specific radiation.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Ground-state atoms absorb radiation at characteristic wavelengths.».",
+   "glossary": {}
+  },
+  {
+   "id": "q075",
+   "category": "Mid Term",
+   "source": "Mid Term – Q5",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "What is the principal function of the monochromator in an AAS instrument?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "To convert ions into neutral atoms."
+    },
+    {
+     "id": "o1",
+     "text": "To isolate the desired analytical wavelength and reject unwanted radiation."
+    },
+    {
+     "id": "o2",
+     "text": "To generate the lamp radiation."
+    },
+    {
+     "id": "o3",
+     "text": "To increase the analyte concentration."
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Isolates the resonance line and blocks unwanted flame/filler-gas emission.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «To isolate the desired analytical wavelength and reject unwanted radiation.».",
+   "glossary": {
+    "monochromator": "موحّد اللون"
+   }
+  },
+  {
+   "id": "q076",
+   "category": "Mid Term",
+   "source": "Mid Term – Q6",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "A hollow cathode lamp is operated at an excessively high current. What problem may occur?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "The analyte is completely removed from the sample."
+    },
+    {
+     "id": "o1",
+     "text": "The flame temperature necessarily falls to zero."
+    },
+    {
+     "id": "o2",
+     "text": "All spectral interference is eliminated."
+    },
+    {
+     "id": "o3",
+     "text": "Spectral-line broadening and self-absorption may impair analytical performance."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "High current causes self-absorption and broadening.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Spectral-line broadening and self-absorption may impair analytical performance.».",
+   "glossary": {
+    "spectral interference": "تداخل طيفي",
+    "hollow cathode lamp": "مصباح الكاثود المجوف",
+    "self-absorption": "امتصاص ذاتي"
+   }
+  },
+  {
+   "id": "q077",
+   "category": "Mid Term",
+   "source": "Mid Term – Q7",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Most practical starting choice for many water samples well above detection limits?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "GFAAS for every measurement."
+    },
+    {
+     "id": "o1",
+     "text": "Cold-vapor AAS for all metals."
+    },
+    {
+     "id": "o2",
+     "text": "Hydride-generation AAS for every metal."
+    },
+    {
+     "id": "o3",
+     "text": "Flame AAS for suitable elements."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "FAAS gives high throughput for routine concentrations.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Flame AAS for suitable elements.».",
+   "glossary": {
+    "detection limit": "حد الكشف"
+   }
+  },
+  {
+   "id": "q078",
+   "category": "Mid Term",
+   "source": "Mid Term – Q8",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Why do hydride-generation or cold-vapor AAS improve sensitivity?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Eliminate conversion."
+    },
+    {
+     "id": "o1",
+     "text": "Measure all elements simultaneously."
+    },
+    {
+     "id": "o2",
+     "text": "Separate the analyte into a vapor phase and introduce it efficiently."
+    },
+    {
+     "id": "o3",
+     "text": "Prevent absorption."
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Gas-phase separation reduces matrix effects and boosts efficiency.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Separate the analyte into a vapor phase and introduce it efficiently.».",
+   "glossary": {}
+  },
+  {
+   "id": "q079",
+   "category": "Mid Term",
+   "source": "Mid Term – Q9",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Why is a calibration blank used in AAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "To establish the response associated with the reagent/matrix without added analyte."
+    },
+    {
+     "id": "o1",
+     "text": "To determine boiling point."
+    },
+    {
+     "id": "o2",
+     "text": "To generate free atoms."
+    },
+    {
+     "id": "o3",
+     "text": "To replace standards."
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Zeroes baseline/reagent background.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «To establish the response associated with the reagent/matrix without added analyte.».",
+   "glossary": {}
+  },
+  {
+   "id": "q080",
+   "category": "Mid Term",
+   "source": "Mid Term – Q10",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Best calibration method to reduce matrix effects?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Remove calibration curve."
+    },
+    {
+     "id": "o1",
+     "text": "Use unrelated lamp."
+    },
+    {
+     "id": "o2",
+     "text": "Use standard-additions method."
+    },
+    {
+     "id": "o3",
+     "text": "Increase slit width."
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Standard addition compensates for complex matrices.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Use standard-additions method.».",
+   "glossary": {
+    "matrix effect": "تأثير المصفوفة"
+   }
+  },
+  {
+   "id": "q081",
+   "category": "Mid Term",
+   "source": "Mid Term – Q11",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Important disadvantage of GFAAS compared with FAAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Generally slower and lower sample throughput."
+    },
+    {
+     "id": "o1",
+     "text": "Cannot do trace analysis."
+    },
+    {
+     "id": "o2",
+     "text": "Always needs larger volume."
+    },
+    {
+     "id": "o3",
+     "text": "Cannot measure aqueous samples."
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Multi-step heating cycle is slower.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Generally slower and lower sample throughput.».",
+   "glossary": {}
+  },
+  {
+   "id": "q082",
+   "category": "Mid Term",
+   "source": "Mid Term – Q12",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Potential disadvantage of hydride-generation AAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Cannot apply to metalloids."
+    },
+    {
+     "id": "o1",
+     "text": "Restricted to hydride-forming elements and depends on reaction conditions."
+    },
+    {
+     "id": "o2",
+     "text": "No reagents needed."
+    },
+    {
+     "id": "o3",
+     "text": "Solids only."
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Only works for hydride formers under strict acidity/reagent control.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Restricted to hydride-forming elements and depends on reaction conditions.».",
+   "glossary": {}
+  },
+  {
+   "id": "q083",
+   "category": "Mid Term",
+   "source": "Mid Term – Q13",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Potential limitation of EDL compared with HCL?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "No characteristic lines."
+    },
+    {
+     "id": "o1",
+     "text": "Always lower intensity."
+    },
+    {
+     "id": "o2",
+     "text": "Requires separate RF/microwave source."
+    },
+    {
+     "id": "o3",
+     "text": "Only for flame."
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Needs separate RF/microwave power supply.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Requires separate RF/microwave source.».",
+   "glossary": {}
+  },
+  {
+   "id": "q084",
+   "category": "Mid Term",
+   "source": "Mid Term – Q14",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "A = 0.040C + 0.010; A = 0.210. Zinc concentration?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "5.0 mg/L"
+    },
+    {
+     "id": "o1",
+     "text": "4.0 mg/L"
+    },
+    {
+     "id": "o2",
+     "text": "5.25 mg/L"
+    },
+    {
+     "id": "o3",
+     "text": "6.0 mg/L"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "(0.210 − 0.010)/0.040 = 5.0 mg/L.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «5.0 mg/L».",
+   "glossary": {}
+  },
+  {
+   "id": "q085",
+   "category": "Mid Term",
+   "source": "Mid Term – Q15",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "Cu: A = 0.300 at 12 mg/L. Expected A at 8 mg/L?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.100"
+    },
+    {
+     "id": "o1",
+     "text": "0.200"
+    },
+    {
+     "id": "o2",
+     "text": "0.250"
+    },
+    {
+     "id": "o3",
+     "text": "0.400"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "0.300 × 8/12 = 0.200.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «0.200».",
+   "glossary": {}
+  },
+  {
+   "id": "q086",
+   "category": "Mid Term",
+   "source": "Mid Term – Q16",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "10 mL diluted to 100 mL gives 2.5 mg/L. Original C?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.25 mg/L"
+    },
+    {
+     "id": "o1",
+     "text": "2.5 mg/L"
+    },
+    {
+     "id": "o2",
+     "text": "25 mg/L"
+    },
+    {
+     "id": "o3",
+     "text": "250 mg/L"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "2.5 × 10 = 25 mg/L.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «25 mg/L».",
+   "glossary": {}
+  },
+  {
+   "id": "q087",
+   "category": "Mid Term",
+   "source": "Mid Term – Q17",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Why control fuel-to-oxidant ratio in FAAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Excite all atoms."
+    },
+    {
+     "id": "o1",
+     "text": "Make flame emit analyte line."
+    },
+    {
+     "id": "o2",
+     "text": "Block aerosol."
+    },
+    {
+     "id": "o3",
+     "text": "Maintain suitable flame T and minimize oxide/chemical interferences."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Optimizes atomization and suppresses oxides.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Maintain suitable flame T and minimize oxide/chemical interferences.».",
+   "glossary": {}
+  },
+  {
+   "id": "q088",
+   "category": "Mid Term",
+   "source": "Mid Term – Q18",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Best practice when absorbance is well above linear range?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Extrapolate."
+    },
+    {
+     "id": "o1",
+     "text": "Report highest standard."
+    },
+    {
+     "id": "o2",
+     "text": "Assume detector failed."
+    },
+    {
+     "id": "o3",
+     "text": "Dilute and remeasure within validated range."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Dilute into the linear range.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Dilute and remeasure within validated range.».",
+   "glossary": {
+    "absorbance": "الامتصاصية"
+   }
+  },
+  {
+   "id": "q089",
+   "category": "Mid Term",
+   "source": "Mid Term – Q19",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Main purpose of deuterium-lamp background correction?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Generate analyte spectrum."
+    },
+    {
+     "id": "o1",
+     "text": "Convert ions to atoms."
+    },
+    {
+     "id": "o2",
+     "text": "Measure fluorescence."
+    },
+    {
+     "id": "o3",
+     "text": "Estimate and correct broad background absorption and scattering."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Corrects smooth/broad background.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Estimate and correct broad background absorption and scattering.».",
+   "glossary": {
+    "background correction": "تصحيح الخلفية",
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q090",
+   "category": "Mid Term",
+   "source": "Mid Term – Q20",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Correct GFAAS step sequence?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Atomization → Drying → Ashing → Cleaning"
+    },
+    {
+     "id": "o1",
+     "text": "Drying → Ashing → Atomization → Cleaning"
+    },
+    {
+     "id": "o2",
+     "text": "Drying → Atomization → Ashing → Cleaning"
+    },
+    {
+     "id": "o3",
+     "text": "Ashing → Drying → Cleaning → Atomization"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Drying → Ashing → Atomization → Cleaning.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Drying → Ashing → Atomization → Cleaning».",
+   "glossary": {
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q091",
+   "category": "Mid Term",
+   "source": "Mid Term – Q21",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "Sequence for Cu, As, and Hg by AAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "FAAS Hg → GFAAS As → CVAAS Cu"
+    },
+    {
+     "id": "o1",
+     "text": "CVAAS Hg → HG-AAS As → FAAS Cu"
+    },
+    {
+     "id": "o2",
+     "text": "FAAS As → CVAAS Cu → GFAAS Hg"
+    },
+    {
+     "id": "o3",
+     "text": "GFAAS for all"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Hg→CVAAS, As→HGAAS, Cu→FAAS.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «CVAAS Hg → HG-AAS As → FAAS Cu».",
+   "glossary": {}
+  },
+  {
+   "id": "q092",
+   "category": "Mid Term",
+   "source": "Mid Term – Q22",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Step to minimize carryover contamination in GFAAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Repeat drying."
+    },
+    {
+     "id": "o1",
+     "text": "High-temperature cleaning step."
+    },
+    {
+     "id": "o2",
+     "text": "Reduce atomization T."
+    },
+    {
+     "id": "o3",
+     "text": "Increase pyrolysis time."
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Cleaning burns off residues.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «High-temperature cleaning step.».",
+   "glossary": {
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q093",
+   "category": "Mid Term",
+   "source": "Mid Term – Q23",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Cause of poor reproducibility with viscous sample in FAAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Atomic number changes."
+    },
+    {
+     "id": "o1",
+     "text": "Monochromator error."
+    },
+    {
+     "id": "o2",
+     "text": "Nuclear spin."
+    },
+    {
+     "id": "o3",
+     "text": "Differences in aspiration and aerosol formation."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Viscosity affects uptake and nebulization.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Differences in aspiration and aerosol formation.».",
+   "glossary": {
+    "monochromator": "موحّد اللون"
+   }
+  },
+  {
+   "id": "q094",
+   "category": "Mid Term",
+   "source": "Mid Term – Q24",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Main role of nebulizer in FAAS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Measure absorbance."
+    },
+    {
+     "id": "o1",
+     "text": "Separate isotopes."
+    },
+    {
+     "id": "o2",
+     "text": "Convert liquid sample into an aerosol."
+    },
+    {
+     "id": "o3",
+     "text": "Generate radiation."
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Produces fine aerosol droplets.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Convert liquid sample into an aerosol.».",
+   "glossary": {
+    "nebulizer": "مرذاذ",
+    "absorbance": "الامتصاصية"
+   }
+  },
+  {
+   "id": "q095",
+   "category": "Mid Term",
+   "source": "Mid Term – Q25",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "80 mg/L Na in water: best AAS technique?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "GFAAS"
+    },
+    {
+     "id": "o1",
+     "text": "FAAS"
+    },
+    {
+     "id": "o2",
+     "text": "GFAAS (flame impossible)"
+    },
+    {
+     "id": "o3",
+     "text": "Neither"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Routine concentration suitable for FAAS.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «FAAS».",
+   "glossary": {}
+  },
+  {
+   "id": "q096",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q4",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Atomic + ionic lines in ICP-OES indicate:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Two compounds"
+    },
+    {
+     "id": "o1",
+     "text": "Below atomization T"
+    },
+    {
+     "id": "o2",
+     "text": "False lines"
+    },
+    {
+     "id": "o3",
+     "text": "Both neutral and ionized species exist."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Hot argon plasma creates both neutrals and ions.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Both neutral and ionized species exist.».",
+   "glossary": {
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q097",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q5",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Better sensitivity in ICP-OES for dilute sample?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Radial"
+    },
+    {
+     "id": "o1",
+     "text": "Identical"
+    },
+    {
+     "id": "o2",
+     "text": "Axial (longer optical path)"
+    },
+    {
+     "id": "o3",
+     "text": "Radial (more photons)"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Axial view gives longer optical path.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Axial (longer optical path)».",
+   "glossary": {
+    "axial": "محوري",
+    "radial": "شعاعي"
+   }
+  },
+  {
+   "id": "q098",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q6",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Plasma T drift changes line intensity because:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Detector calibration changes."
+    },
+    {
+     "id": "o1",
+     "text": "Intrinsic energy gap changes."
+    },
+    {
+     "id": "o2",
+     "text": "Concentration changes."
+    },
+    {
+     "id": "o3",
+     "text": "Population of excited atoms changes."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Excited-state population depends on temperature.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Population of excited atoms changes.».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q099",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q7",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Direct spectral line overlap unresolved by background correction:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Standard addition"
+    },
+    {
+     "id": "o1",
+     "text": "Select another interference-free line"
+    },
+    {
+     "id": "o2",
+     "text": "Increase aspiration"
+    },
+    {
+     "id": "o3",
+     "text": "Increase RF power"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Switch to an alternative emission line.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Select another interference-free line».",
+   "glossary": {
+    "background correction": "تصحيح الخلفية",
+    "standard addition": "الإضافة القياسية"
+   }
+  },
+  {
+   "id": "q100",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q8",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "Why is FES effective for Na and K?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Molecular fluorescence"
+    },
+    {
+     "id": "o1",
+     "text": "High ionization energy"
+    },
+    {
+     "id": "o2",
+     "text": "No electronic transitions"
+    },
+    {
+     "id": "o3",
+     "text": "Excited states readily populated at flame T."
+    }
+   ],
+   "correctId": "o3",
+   "explanationEn": "Low excitation energy.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Excited states readily populated at flame T.».",
+   "glossary": {
+    "fluorescence": "فلورة"
+   }
+  },
+  {
+   "id": "q101",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q9",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Why is LIBS attractive for conveyor-belt alloy sorting?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Complete dissolution"
+    },
+    {
+     "id": "o1",
+     "text": "Rapid surface multielement ID"
+    },
+    {
+     "id": "o2",
+     "text": "m/z measurement"
+    },
+    {
+     "id": "o3",
+     "text": "Identical accuracy without calibration"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Direct, rapid solid analysis.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Rapid surface multielement ID».",
+   "glossary": {}
+  },
+  {
+   "id": "q102",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q10",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "S = 0.080C + 0.015; diluted 5× gives S = 0.215. Original C?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "10.0 mg/L"
+    },
+    {
+     "id": "o1",
+     "text": "5.0 mg/L"
+    },
+    {
+     "id": "o2",
+     "text": "12.5 mg/L"
+    },
+    {
+     "id": "o3",
+     "text": "2.5 mg/L"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "C_dil = 2.5 mg/L → C_orig = 2.5 × 5 = 12.5 mg/L.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «12.5 mg/L».",
+   "glossary": {}
+  },
+  {
+   "id": "q103",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q11",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Total = 5250 counts, background = 850. Corrected signal?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "850"
+    },
+    {
+     "id": "o1",
+     "text": "5250"
+    },
+    {
+     "id": "o2",
+     "text": "4400"
+    },
+    {
+     "id": "o3",
+     "text": "6100"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "5250 − 850 = 4400 counts.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «4400».",
+   "glossary": {}
+  },
+  {
+   "id": "q104",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q12",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Why use time-gated detection in LIBS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Increase λ"
+    },
+    {
+     "id": "o1",
+     "text": "Skip plasma"
+    },
+    {
+     "id": "o2",
+     "text": "Reduce intense early continuum emission"
+    },
+    {
+     "id": "o3",
+     "text": "Prevent ablation"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Captures atomic lines after early continuum fades.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Reduce intense early continuum emission».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q105",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q13",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "High dissolved salts digest: MIP-OES vs ICP-OES?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "MIP-OES"
+    },
+    {
+     "id": "o1",
+     "text": "ICP-OES (more robust plasma)"
+    },
+    {
+     "id": "o2",
+     "text": "MIP-OES (no interference)"
+    },
+    {
+     "id": "o3",
+     "text": "Neither"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "ICP-OES tolerates complex matrices better.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «ICP-OES (more robust plasma)».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q106",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q14",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "Large increase in nebulizer gas flow likely causes:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Signal always rises"
+    },
+    {
+     "id": "o1",
+     "text": "Observation region displaced/destabilized"
+    },
+    {
+     "id": "o2",
+     "text": "T always increases"
+    },
+    {
+     "id": "o3",
+     "text": "All atoms ionize"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Alters residence time and plasma stability.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Observation region displaced/destabilized».",
+   "glossary": {
+    "nebulizer": "مرذاذ"
+   }
+  },
+  {
+   "id": "q107",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q15",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "LIBS plasma is generated by:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "RF field"
+    },
+    {
+     "id": "o1",
+     "text": "Laser pulse ablation"
+    },
+    {
+     "id": "o2",
+     "text": "HCL"
+    },
+    {
+     "id": "o3",
+     "text": "Microwave"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Focused laser pulse ablates surface.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Laser pulse ablation».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q108",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q16",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Salt blockage in MP-AES torch: best decision?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Infinite power"
+    },
+    {
+     "id": "o1",
+     "text": "Dilute / matrix removal / switch to ICP-OES"
+    },
+    {
+     "id": "o2",
+     "text": "Infinite N₂ flow"
+    },
+    {
+     "id": "o3",
+     "text": "Change λ"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Dilution or switching to high-solids ICP-OES.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Dilute / matrix removal / switch to ICP-OES».",
+   "glossary": {}
+  },
+  {
+   "id": "q109",
+   "category": "2nd Exam",
+   "source": "2nd Exam – Q17",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Remote mine without cheap Ar: alternative to ICP-OES?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "LIBS"
+    },
+    {
+     "id": "o1",
+     "text": "MP-AES (nitrogen generator)"
+    },
+    {
+     "id": "o2",
+     "text": "ICP-OES"
+    },
+    {
+     "id": "o3",
+     "text": "FES"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "MP-AES uses nitrogen generated from air.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «MP-AES (nitrogen generator)».",
+   "glossary": {}
+  },
+  {
+   "id": "q110",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q4",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Fluorescence intensity proportional to concentration when:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "All atoms excited"
+    },
+    {
+     "id": "o1",
+     "text": "Constant source & no significant self-absorption/quenching"
+    },
+    {
+     "id": "o2",
+     "text": "Total absorption"
+    },
+    {
+     "id": "o3",
+     "text": "Saturated detector"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Linearity requires no self-absorption or quenching.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Constant source & no significant self-absorption/quenching».",
+   "glossary": {
+    "fluorescence": "فلورة",
+    "quenching": "إخماد",
+    "self-absorption": "امتصاص ذاتي"
+   }
+  },
+  {
+   "id": "q111",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q5",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Most suitable excitation source for conventional AFS?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Tungsten-halogen"
+    },
+    {
+     "id": "o1",
+     "text": "Deuterium"
+    },
+    {
+     "id": "o2",
+     "text": "Element-specific HCL"
+    },
+    {
+     "id": "o3",
+     "text": "Broadband IR"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Element-specific line source.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «Element-specific HCL».",
+   "glossary": {}
+  },
+  {
+   "id": "q112",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q6",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Fluorescence drops at very high concentration due to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Self-absorption"
+    },
+    {
+     "id": "o1",
+     "text": "Better atomization"
+    },
+    {
+     "id": "o2",
+     "text": "Higher sensitivity"
+    },
+    {
+     "id": "o3",
+     "text": "No interference"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "Ground-state atoms reabsorb fluorescence.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Self-absorption».",
+   "glossary": {
+    "fluorescence": "فلورة",
+    "self-absorption": "امتصاص ذاتي",
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q113",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q7",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "400→500 nm (I) vs 500→400 nm (II):",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Both Stokes"
+    },
+    {
+     "id": "o1",
+     "text": "I = Stokes, II = anti-Stokes"
+    },
+    {
+     "id": "o2",
+     "text": "I = anti-Stokes, II = Stokes"
+    },
+    {
+     "id": "o3",
+     "text": "Both resonance"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Longer λ = Stokes; shorter λ = anti-Stokes.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «I = Stokes, II = anti-Stokes».",
+   "glossary": {}
+  },
+  {
+   "id": "q114",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q8",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Distinguish AAS and AFS signals:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "AAS emits, AFS absorbs"
+    },
+    {
+     "id": "o1",
+     "text": "Both decrease transmission"
+    },
+    {
+     "id": "o2",
+     "text": "AAS absorbs, AFS emits after optical excitation"
+    },
+    {
+     "id": "o3",
+     "text": "Both thermal"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "AAS = absorption; AFS = emitted fluorescence.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «AAS absorbs, AFS emits after optical excitation».",
+   "glossary": {}
+  },
+  {
+   "id": "q115",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q9",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "Poor As recovery in HG-AFS with transition metals:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Raise PMT voltage"
+    },
+    {
+     "id": "o1",
+     "text": "Investigate matrix interference & mask/separate"
+    },
+    {
+     "id": "o2",
+     "text": "Widen slit"
+    },
+    {
+     "id": "o3",
+     "text": "Tungsten lamp"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Masking/separation removes transition metal interference.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Investigate matrix interference & mask/separate».",
+   "glossary": {}
+  },
+  {
+   "id": "q116",
+   "category": "3rd Exam (AFS)",
+   "source": "3rd Exam – Q10",
+   "topic": "AFS fluorescence",
+   "topicAr": "الفلورة الذرية AFS",
+   "question": "Lower fluorescence after adding foreign gas:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Higher yield"
+    },
+    {
+     "id": "o1",
+     "text": "Collisional quenching"
+    },
+    {
+     "id": "o2",
+     "text": "More ground-state atoms"
+    },
+    {
+     "id": "o3",
+     "text": "Better excitation"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Non-radiative collisional deactivation.",
+   "explanationAr": "AFS يقيس انبعاثًا بعد إثارة ضوئية انتقائية؛ الامتصاص الذاتي والإخماد التصادمي يكسران الخطية عند التركيز العالي أو الغازات الغريبة. لذلك الإجابة الصحيحة: «Collisional quenching».",
+   "glossary": {
+    "fluorescence": "فلورة",
+    "quenching": "إخماد"
+   }
+  },
+  {
+   "id": "q117",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q3",
+   "topic": "AAS sources & lamps",
+   "topicAr": "مصادر AAS والمصابيح",
+   "question": "Hollow cathode lamps emit:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Continuum"
+    },
+    {
+     "id": "o1",
+     "text": "Line spectrum of analyte"
+    },
+    {
+     "id": "o2",
+     "text": "Blackbody"
+    },
+    {
+     "id": "o3",
+     "text": "UV broadband"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Line source.",
+   "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Line spectrum of analyte».",
+   "glossary": {
+    "hollow cathode lamp": "مصباح الكاثود المجوف"
+   }
+  },
+  {
+   "id": "q118",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q12",
+   "topic": "ICP / plasma AES",
+   "topicAr": "بلازما ICP والانبعاث",
+   "question": "Excitation source in ICP-AES:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Flame"
+    },
+    {
+     "id": "o1",
+     "text": "Xenon"
+    },
+    {
+     "id": "o2",
+     "text": "Argon plasma"
+    },
+    {
+     "id": "o3",
+     "text": "Microwave"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Argon RF plasma.",
+   "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Argon plasma».",
+   "glossary": {
+    "plasma": "بلازما"
+   }
+  },
+  {
+   "id": "q119",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q14",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "Main advantage of AES over AAS:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Lower T"
+    },
+    {
+     "id": "o1",
+     "text": "Multi-element detection"
+    },
+    {
+     "id": "o2",
+     "text": "Less interference"
+    },
+    {
+     "id": "o3",
+     "text": "Cheaper gas"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Simultaneous multi-element capability.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Multi-element detection».",
+   "glossary": {}
+  },
+  {
+   "id": "q120",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q23",
+   "topic": "Interferences",
+   "topicAr": "التداخلات",
+   "question": "AFS has higher sensitivity than AAS because:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Measured against a dark background"
+    },
+    {
+     "id": "o1",
+     "text": "Higher flame T"
+    },
+    {
+     "id": "o2",
+     "text": "Continuum source"
+    },
+    {
+     "id": "o3",
+     "text": "Lower atomization T"
+    }
+   ],
+   "correctId": "o0",
+   "explanationEn": "90° geometry lowers background.",
+   "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Measured against a dark background».",
+   "glossary": {
+    "atomization": "تذرية"
+   }
+  },
+  {
+   "id": "q121",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q32",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Fingerprint region in IR:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "4000–2500 cm⁻¹"
+    },
+    {
+     "id": "o1",
+     "text": "1400–400 cm⁻¹"
+    },
+    {
+     "id": "o2",
+     "text": "10,000–8000 cm⁻¹"
+    },
+    {
+     "id": "o3",
+     "text": "100–10 cm⁻¹"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Lower mid-IR (~1500–400 cm⁻¹).",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «1400–400 cm⁻¹».",
+   "glossary": {
+    "fingerprint region": "منطقة البصمة"
+   }
+  },
+  {
+   "id": "q122",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q35",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Interferogram is a plot of:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Abs vs freq"
+    },
+    {
+     "id": "o1",
+     "text": "Intensity vs freq"
+    },
+    {
+     "id": "o2",
+     "text": "Intensity vs optical path difference"
+    },
+    {
+     "id": "o3",
+     "text": "Energy vs time"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "Intensity vs. mirror/path difference.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Intensity vs optical path difference».",
+   "glossary": {
+    "interferogram": "إنترفيروجرام"
+   }
+  },
+  {
+   "id": "q123",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q38",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Hydrogen bonding causes O–H stretch to:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Increase"
+    },
+    {
+     "id": "o1",
+     "text": "Decrease and broaden"
+    },
+    {
+     "id": "o2",
+     "text": "Sharpen"
+    },
+    {
+     "id": "o3",
+     "text": "Disappear"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Weakens bond & broadens band.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Decrease and broaden».",
+   "glossary": {}
+  },
+  {
+   "id": "q124",
+   "category": "Misc & Num MCQ",
+   "source": "Misc – Q40",
+   "topic": "IR / FTIR",
+   "topicAr": "الأشعة تحت الحمراء FTIR",
+   "question": "Typical mid-IR source:",
+   "options": [
+    {
+     "id": "o0",
+     "text": "Tungsten"
+    },
+    {
+     "id": "o1",
+     "text": "Globar (SiC)"
+    },
+    {
+     "id": "o2",
+     "text": "Mercury"
+    },
+    {
+     "id": "o3",
+     "text": "Deuterium"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "Globar (SiC) rod.",
+   "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Globar (SiC)».",
+   "glossary": {}
+  },
+  {
+   "id": "q125",
+   "category": "Misc & Num MCQ",
+   "source": "Num – Q1",
+   "topic": "General spectroscopy",
+   "topicAr": "طيف عام",
+   "question": "A = 0.002 + 0.010C; A = 0.122. Cu C = ?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "11.0 mg/L"
+    },
+    {
+     "id": "o1",
+     "text": "12.0 mg/L"
+    },
+    {
+     "id": "o2",
+     "text": "10.0 mg/L"
+    },
+    {
+     "id": "o3",
+     "text": "9.8 mg/L"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "(0.122−0.002)/0.010 = 12.0 mg/L.",
+   "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «12.0 mg/L».",
+   "glossary": {}
+  },
+  {
+   "id": "q126",
+   "category": "Misc & Num MCQ",
+   "source": "Num – Q2",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Pb diluted 5-fold gives 0.80 mg/L. Original C?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "3.0"
+    },
+    {
+     "id": "o1",
+     "text": "4.0"
+    },
+    {
+     "id": "o2",
+     "text": "5.0"
+    },
+    {
+     "id": "o3",
+     "text": "6.0"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "0.80 × 5 = 4.0 mg/L.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «4.0».",
+   "glossary": {}
+  },
+  {
+   "id": "q127",
+   "category": "Misc & Num MCQ",
+   "source": "Num – Q3",
+   "topic": "Atomization & furnaces",
+   "topicAr": "التذرية والفرن",
+   "question": "GFAAS slope = 0.250, σ = 0.001. LOD = 3σ/slope?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.008"
+    },
+    {
+     "id": "o1",
+     "text": "0.012"
+    },
+    {
+     "id": "o2",
+     "text": "0.020"
+    },
+    {
+     "id": "o3",
+     "text": "0.015"
+    }
+   ],
+   "correctId": "o1",
+   "explanationEn": "0.003/0.250 = 0.012 µg/L.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «0.012».",
+   "glossary": {}
+  },
+  {
+   "id": "q128",
+   "category": "Misc & Num MCQ",
+   "source": "Num – Q5",
+   "topic": "Calibration & calculations",
+   "topicAr": "المعايرة والحسابات",
+   "question": "Standard addition x-intercept = −3.0 mg/L. Sample C?",
+   "options": [
+    {
+     "id": "o0",
+     "text": "0.5"
+    },
+    {
+     "id": "o1",
+     "text": "2.0"
+    },
+    {
+     "id": "o2",
+     "text": "3.0"
+    },
+    {
+     "id": "o3",
+     "text": "4.0"
+    }
+   ],
+   "correctId": "o2",
+   "explanationEn": "|-3.0| = 3.0 mg/L.",
+   "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «3.0».",
+   "glossary": {
+    "standard addition": "الإضافة القياسية"
+   }
+  }
+ ],
+ "problems": [
+  {
+   "title": "Problem 1 — Flame AES sodium in oat bran",
+   "body": "Oat bran sample (4.0264 g) ashed at 550 °C, dissolved, diluted to 50 mL. Flame AES data: Blank=0.0, 2.00 mg/L→90.3, 4.00→181, 6.00→272, 8.00→363, 10.00→448, Sample=238.",
+   "sol_en": "Slope ≈ 44.8 counts/(mg/L). Using linear fit through origin (or regression: y = 44.99x + 0.65): C_sample ≈ (238 − 0.65) / 44.99 ≈ 5.28 mg Na/L (or ~5.31 mg/L using 238/44.8).",
+   "sol_ar": "الميل ≈ 44.8 عدّة لكل mg/L. بالانحدار y = 44.99x + 0.65: التركيز ≈ (238 − 0.65) / 44.99 ≈ 5.28 mg Na/L."
+  },
+  {
+   "title": "Problem 2 — Purity of Na₂HPO₄ by FAAS phosphorus",
+   "body": "Phosphorus FAAS data: 2130 mg P/L→0.048, 4260→0.110, 6400→0.173, 8530→0.230. A 2.469 g Na₂HPO₄ sample dissolved in 100 mL gives A = 0.135. Find purity of Na₂HPO₄.",
+   "sol_en": "Linear regression: slope ≈ 2.845×10⁻⁵ Abs/(mg/L), intercept ≈ −0.0114. C_P = (0.135 + 0.0114) / 2.845×10⁻⁵ ≈ 5146 mg P/L → in 0.100 L = 0.5146 g P. Molar mass Na₂HPO₄ = 141.96 g/mol, P = 30.97 g/mol → mass Na₂HPO₄ = 0.5146 × (141.96 / 30.97) = 2.359 g. Purity = (2.359 / 2.469) × 100 ≈ 95.5%.",
+   "sol_ar": "بالانحدار: الميل ≈ 2.845×10⁻⁵ والجزء المقطوع ≈ −0.0114، فيكون تركيز الفوسفور ≈ 5146 mg/L أي 0.5146 g في 100 mL، وكتلة Na₂HPO₄ ≈ 2.359 g، والنقاوة ≈ 95.5%."
+  }
+ ],
+ "audit": {
+  "total": 128,
+  "categories": {
+   "Final 2026 (A)": 45,
+   "Final 2025 (D)": 28,
+   "Mid Term": 22,
+   "2nd Exam": 14,
+   "3rd Exam (AFS)": 7,
+   "Misc & Num MCQ": 12
+  },
+  "topics": {
+   "Interferences": 8,
+   "Atomization & furnaces": 27,
+   "AAS sources & lamps": 14,
+   "ICP / plasma AES": 27,
+   "AFS fluorescence": 7,
+   "IR / FTIR": 21,
+   "Calibration & calculations": 15,
+   "General spectroscopy": 9
+  },
+  "duplicate_stems": {
+   "electrodeless discharge lamps are not": [
+    "Final 2026 – Q3",
+    "Final 2025 – Q2"
+   ]
+  },
+  "errors": [],
+  "problems": 2,
+  "sha256": "4c56402bd557555c77f745ed8c1e4e1aa83345514967c7de2872d258f072c89d"
+ }
+}
