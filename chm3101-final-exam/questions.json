@@ -29455,11 +29455,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Absorbance vs concentration"
+     "text": "Absorbance vs wavelength"
     },
     {
      "id": "o1",
-     "text": "Absorbance vs wavelength"
+     "text": "Absorbance vs concentration"
     },
     {
      "id": "o2",
@@ -29470,7 +29470,7 @@
      "text": "%T vs concentration"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: stem clarified to 'absorbance spectrum (not transmittance)', because %T vs wavelength is also a valid absorption spectrum as originally worded. Absorbance plotted against wavelength gives the absorbance spectrum; plots against concentration are calibration curves.",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Absorbance vs wavelength».",
    "glossary": {
@@ -29487,7 +29487,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Sample residue → excited-state atoms → return to ground state → emission of radiation"
+     "text": "Emission of radiation → excited-state atoms → ground-state atoms → sample residue"
     },
     {
      "id": "o1",
@@ -29495,11 +29495,11 @@
     },
     {
      "id": "o2",
-     "text": "Emission of radiation → excited-state atoms → ground-state atoms → sample residue"
+     "text": "Excited-state atoms → sample residue → emission of radiation → ground-state atoms"
     },
     {
      "id": "o3",
-     "text": "Excited-state atoms → sample residue → emission of radiation → ground-state atoms"
+     "text": "Sample residue → excited-state atoms → return to ground state → emission of radiation"
     }
    ],
    "correctId": "o1",
@@ -29513,28 +29513,28 @@
    "source": "32/33 Spectro MCQ Q57 — corrected/completed",
    "topic": "Atomization & furnaces",
    "topicAr": "التذرية والفرن",
-   "question": "In a flame emission photometer diagram, the unmarked component is the slotted part at the top of the burner assembly, from which the mixed sample aerosol, fuel and oxidant emerge and on which the flame sits. Identify this component:",
+   "question": "In a flame emission photometer (premix burner) diagram, the unmarked component is the chamber where the sample aerosol, fuel and oxidant mix before reaching the burner head and flame. Identify this component:",
    "options": [
     {
      "id": "o0",
-     "text": "Filter"
+     "text": "Burner head"
     },
     {
      "id": "o1",
-     "text": "Atomiser"
+     "text": "Filter"
     },
     {
      "id": "o2",
-     "text": "Pressure regulator"
+     "text": "Atomiser (premix mixing chamber)"
     },
     {
      "id": "o3",
-     "text": "Burner"
+     "text": "Pressure regulator"
     }
    ],
-   "correctId": "o3",
-   "explanationEn": "Correction: the missing figure is described in words (slotted part where the flame sits), because the bare stem also allowed 'atomiser'. That part is the burner (burner head); the atomiser/nebuliser makes the aerosol before it reaches the burner.",
-   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Burner».",
+   "correctId": "o2",
+   "explanationEn": "Correction (Gemini image review): the figure component is described in words as the premix mixing chamber, distinguishing it from the burner head. Sample aerosol, fuel and oxidant mix in the atomiser/premix chamber before the flame.",
+   "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Atomiser (premix mixing chamber)».",
    "glossary": {}
   },
   {
@@ -29547,22 +29547,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "An atom absorbs radiation to an excited state, gains further energy thermally (by collisions) to a higher level, and then fluoresces from that higher level"
-    },
-    {
-     "id": "o1",
      "text": "Thermal energy alone ionises the atoms and the ions are measured"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "The atom is excited twice by two different radiation sources"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Fluorescence is measured only after the flame is switched off"
+    },
+    {
+     "id": "o3",
+     "text": "An atom absorbs radiation to an excited state, gains further energy thermally (by collisions) to a higher level, and then fluoresces from that higher level"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Correction: a fourth option was added and the correct definition completed, because none of the original three options clearly defined it. In thermally assisted fluorescence, absorption is followed by collisional (thermal) promotion to a higher level before emission.",
    "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «An atom absorbs radiation to an excited state, gains further energy thermally (by collisions) to a higher level, and then fluoresces from that higher level».",
    "glossary": {
@@ -29579,22 +29579,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Ionisation of the atoms and measurement of the ion current"
-    },
-    {
-     "id": "o1",
      "text": "Absorption of radiation (excitation of the atoms) and emission of fluorescence (de-excitation)"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "Nebulisation of the sample and condensation of the vapour"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Thermal excitation in the flame and absorption of source radiation"
+    },
+    {
+     "id": "o3",
+     "text": "Ionisation of the atoms and measurement of the ion current"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: options rewritten (four distinct options) because the original three overlapped. Fluorescence is absorption of source radiation by ground-state atoms followed by radiative de-excitation (emission).",
    "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «Absorption of radiation (excitation of the atoms) and emission of fluorescence (de-excitation)».",
    "glossary": {
@@ -29635,22 +29635,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Holding vaporised (free) atoms in the optical path for measurement"
+     "text": "Separating the analytical line from other wavelengths"
     },
     {
      "id": "o1",
-     "text": "Decreasing the matrix effect"
+     "text": "Holding vaporised (free) atoms in the optical path for measurement"
     },
     {
      "id": "o2",
-     "text": "Exciting free atoms with source radiation"
+     "text": "Decreasing the matrix effect"
     },
     {
      "id": "o3",
-     "text": "Separating the analytical line from other wavelengths"
+     "text": "Exciting free atoms with source radiation"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: 'a reservoir for atoms' was replaced because it meant the same as the correct option. The atom cell (flame/furnace) holds the cloud of free vaporised atoms in the light path; excitation is by the source/flame and wavelength separation is by the monochromator.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Holding vaporised (free) atoms in the optical path for measurement».",
    "glossary": {
@@ -29671,18 +29671,18 @@
     },
     {
      "id": "o1",
-     "text": "0.010"
+     "text": "0.011"
     },
     {
      "id": "o2",
-     "text": "0.011"
+     "text": "0.010"
     },
     {
      "id": "o3",
      "text": "0.012"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Correction: the original low-end table points were inconsistent (0% gave ratio 0.00267 and the sample ratio 1.10×10^-3 was below the blank, matching no option), so the low-end ratios and sample ratio were repaired onto the calibration line ratio ≈ 0.92 × (%w/w Ni) defined by the consistent points. Hence %w/w Ni = 0.00920/0.92 = 0.010.",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «0.010».",
    "glossary": {}
@@ -29744,22 +29744,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "A = Io/I"
-    },
-    {
-     "id": "o1",
-     "text": "A = log(Io/I)"
-    },
-    {
-     "id": "o2",
      "text": "A = I/Io"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "A = 100 × (I/Io)"
+    },
+    {
+     "id": "o2",
+     "text": "A = Io/I"
+    },
+    {
+     "id": "o3",
+     "text": "A = log(Io/I)"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Correction: option b was corrected from log(I/Io) (wrong sign) to log(Io/I), since no correct option was printed. Absorbance A = log10(Io/I) = -log10(T).",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «A = log(Io/I)».",
    "glossary": {
@@ -29776,22 +29776,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "A = I/Io"
-    },
-    {
-     "id": "o1",
      "text": "A = abc"
     },
     {
+     "id": "o1",
+     "text": "A = %T"
+    },
+    {
      "id": "o2",
-     "text": "A = 1/(abc)"
+     "text": "A = I/Io"
     },
     {
      "id": "o3",
-     "text": "A = %T"
+     "text": "A = 1/(abc)"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: the second correct option A = log(Io/I) (the definition of absorbance, not Beer's law) was replaced, leaving one answer. Beer's law: A = abc (absorptivity × path length × concentration).",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «A = abc».",
    "glossary": {
@@ -29840,22 +29840,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Both define the absorbance of the sample"
-    },
-    {
-     "id": "o1",
-     "text": "Characteristic concentration measures sensitivity (concentration for 1% absorption); detection limit gives the smallest concentration distinguishable from blank noise"
-    },
-    {
-     "id": "o2",
      "text": "Characteristic concentration gives the smallest detectable concentration; detection limit measures sensitivity"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Both define the flame temperature required"
+    },
+    {
+     "id": "o2",
+     "text": "Characteristic concentration measures sensitivity (concentration for 1% absorption); detection limit gives the smallest concentration distinguishable from blank noise"
+    },
+    {
+     "id": "o3",
+     "text": "Both define the absorbance of the sample"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Correction: options rewritten to distinguish the two quantities, because the highlighted option contradicted PART3 MCQ8 and the correct one merely duplicated it. Characteristic concentration = sensitivity figure; detection limit = noise-based minimum detectable concentration.",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Characteristic concentration measures sensitivity (concentration for 1% absorption); detection limit gives the smallest concentration distinguishable from blank noise».",
    "glossary": {
@@ -29968,22 +29968,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Helium"
+     "text": "Oxygen"
     },
     {
      "id": "o1",
-     "text": "Xenon"
+     "text": "Helium"
     },
     {
      "id": "o2",
-     "text": "Argon"
+     "text": "Xenon"
     },
     {
      "id": "o3",
-     "text": "Oxygen"
+     "text": "Argon"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Correction: the NOT-stem was inverted, because helium and xenon were both 'not commonly used' (normal fill is neon or argon), giving two answers. Argon (or neon) is the standard low-pressure fill gas.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Argon».",
    "glossary": {
@@ -30000,11 +30000,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Metal atoms collide with gas ions in the gas phase only"
+     "text": "Fill-gas ions collide with the cathode and eject (sputter) metal atoms from its surface"
     },
     {
      "id": "o1",
-     "text": "Fill-gas ions collide with the cathode and eject (sputter) metal atoms from its surface"
+     "text": "Metal atoms collide with gas ions in the gas phase only"
     },
     {
      "id": "o2",
@@ -30015,7 +30015,7 @@
      "text": "Gas ions absorb energy and emit the analytical line"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: the highlighted 'gas ions collide with the anode' was corrected to the cathode, and the exact sputtering description supplied. Positive fill-gas ions bombard the cathode and dislodge metal atoms.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Fill-gas ions collide with the cathode and eject (sputter) metal atoms from its surface».",
    "glossary": {
@@ -30033,22 +30033,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Erosion of the cathode material together with loss (cleanup) of the fill gas"
-    },
-    {
-     "id": "o1",
-     "text": "Melting of the quartz window"
-    },
-    {
-     "id": "o2",
      "text": "Exhaustion of the radio-frequency power supply"
     },
     {
-     "id": "o3",
+     "id": "o1",
+     "text": "Erosion of the cathode material together with loss (cleanup) of the fill gas"
+    },
+    {
+     "id": "o2",
      "text": "Conversion of the cathode into an insulator only"
+    },
+    {
+     "id": "o3",
+     "text": "Melting of the quartz window"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: the two separately highlighted causes (cathode erosion and decreased fill-gas pressure) were combined into one option, since both contribute. Sputtering erodes the cathode and fill gas is gradually cleaned up, ending lamp life.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Erosion of the cathode material together with loss (cleanup) of the fill gas».",
    "glossary": {
@@ -30065,22 +30065,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "To decrease lamp efficiency"
+     "text": "To increase the purity of the emission spectrum"
     },
     {
      "id": "o1",
-     "text": "For convenience: one lamp can serve for several elements, usually with some compromise in intensity/performance for each element"
+     "text": "To decrease lamp efficiency"
     },
     {
      "id": "o2",
-     "text": "To provide superior performance for a specific single element"
+     "text": "For convenience: one lamp can serve for several elements, usually with some compromise in intensity/performance for each element"
     },
     {
      "id": "o3",
-     "text": "To increase the purity of the emission spectrum"
+     "text": "To provide superior performance for a specific single element"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Correction: the misstated 'superior performance' rationale was replaced with the real one. Multi-element lamps are a convenience (fewer lamp changes); performance per element is usually compromised, not superior.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «For convenience: one lamp can serve for several elements, usually with some compromise in intensity/performance for each element».",
    "glossary": {
@@ -30129,22 +30129,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "To cool the sample aerosol"
-    },
-    {
-     "id": "o1",
      "text": "To produce a stable, hot flame that desolvates, vaporises and atomises the sample"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "To increase the nebulization efficiency"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "To form a fine mist of solution droplets"
+    },
+    {
+     "id": "o3",
+     "text": "To cool the sample aerosol"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: 'to generate combustion gases' was replaced because it competed with the stable-flame option. Combustion provides the stable hot flame whose thermal energy atomises the sample; nebulisation (mist formation) happens before the flame.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «To produce a stable, hot flame that desolvates, vaporises and atomises the sample».",
    "glossary": {
@@ -30161,22 +30161,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Nitrous oxide-methane"
+     "text": "Nitrogen-butane"
     },
     {
      "id": "o1",
-     "text": "Helium-acetylene"
-    },
-    {
-     "id": "o2",
      "text": "Air-acetylene"
     },
     {
+     "id": "o2",
+     "text": "Nitrous oxide-methane"
+    },
+    {
      "id": "o3",
-     "text": "Nitrogen-butane"
+     "text": "Helium-acetylene"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o1",
    "explanationEn": "Correction: oxygen-acetylene (highlighted, not the common AAS flame) and air-hydrogen (also a real flame) were replaced. The common AAS flames are air-acetylene (most common) and nitrous oxide-acetylene (hotter, for refractory elements).",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Air-acetylene».",
    "glossary": {
@@ -30223,22 +30223,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "An inert purge gas (e.g. argon)"
-    },
-    {
-     "id": "o1",
-     "text": "Oxygen"
-    },
-    {
-     "id": "o2",
      "text": "Air"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Hydrogen"
+    },
+    {
+     "id": "o2",
+     "text": "Oxygen"
+    },
+    {
+     "id": "o3",
+     "text": "An inert purge gas (e.g. argon)"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Correction: stem narrowed to 'which gas' and the overlapping 'external gas flow' option removed, since inert purge gas and external gas flow both described the same thing. Inert gas flows around (and through) the tube to protect it from oxidation.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «An inert purge gas (e.g. argon)».",
    "glossary": {
@@ -30259,15 +30259,15 @@
     },
     {
      "id": "o1",
-     "text": "It monitors light absorption"
+     "text": "It selects the analytical wavelength"
     },
     {
      "id": "o2",
-     "text": "It measures sample residence time only"
+     "text": "It monitors light absorption"
     },
     {
      "id": "o3",
-     "text": "It selects the analytical wavelength"
+     "text": "It measures sample residence time only"
     }
    ],
    "correctId": "o0",
@@ -30285,11 +30285,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "It accelerates electrons, which ionise argon atoms and sustain the discharge"
+     "text": "It cools the argon gas"
     },
     {
      "id": "o1",
-     "text": "It cools the argon gas"
+     "text": "It accelerates electrons, which ionise argon atoms and sustain the discharge"
     },
     {
      "id": "o2",
@@ -30300,7 +30300,7 @@
      "text": "It makes argon emit the analyte's analytical lines"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: 'causes ionization' and 'accelerates electrons' were combined, since both were correct. The field accelerates electrons; their collisions ionise Ar, sustaining the glow discharge.",
    "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «It accelerates electrons, which ionise argon atoms and sustain the discharge».",
    "glossary": {}
@@ -30315,11 +30315,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Only ions"
+     "text": "Only ground-state atoms"
     },
     {
      "id": "o1",
-     "text": "Only ground-state atoms"
+     "text": "Only molecules of the sample"
     },
     {
      "id": "o2",
@@ -30327,7 +30327,7 @@
     },
     {
      "id": "o3",
-     "text": "Only molecules of the sample"
+     "text": "Only ions"
     }
    ],
    "correctId": "o2",
@@ -30345,7 +30345,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "The sample forms (or is mounted on) the cathode, and its surface is sputtered by argon ions to release sample atoms"
+     "text": "Heating the argon gas to flame temperature"
     },
     {
      "id": "o1",
@@ -30357,10 +30357,10 @@
     },
     {
      "id": "o3",
-     "text": "Heating the argon gas to flame temperature"
+     "text": "The sample forms (or is mounted on) the cathode, and its surface is sputtered by argon ions to release sample atoms"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Correction: 'containing the sample' and 'initiating sputtering' were combined into one option, since both were defensible. The sample is the cathode; Ar+ bombardment sputters atoms from its surface.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «The sample forms (or is mounted on) the cathode, and its surface is sputtered by argon ions to release sample atoms».",
    "glossary": {
@@ -30410,22 +30410,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "To measure the signal from the reagents/solvent and background in the absence of analyte, so it can be subtracted from sample signals"
-    },
-    {
-     "id": "o1",
-     "text": "To increase the concentration of the analyte"
-    },
-    {
-     "id": "o2",
      "text": "To determine the sample's colour"
     },
     {
-     "id": "o3",
+     "id": "o1",
+     "text": "To measure the signal from the reagents/solvent and background in the absence of analyte, so it can be subtracted from sample signals"
+    },
+    {
+     "id": "o2",
      "text": "To improve the sensitivity of the method"
+    },
+    {
+     "id": "o3",
+     "text": "To increase the concentration of the analyte"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: the overclaim 'to correct for spectral and chemical interferences' was replaced with the blank's actual purpose. A blank quantifies reagent/background contribution for subtraction; it does not remove chemical interference or line overlap.",
    "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «To measure the signal from the reagents/solvent and background in the absence of analyte, so it can be subtracted from sample signals».",
    "glossary": {}
@@ -30440,11 +30440,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Hot-plate acid digestion"
+     "text": "Closed-vessel acid digestion"
     },
     {
      "id": "o1",
-     "text": "Microwave acid digestion"
+     "text": "Hot-plate acid digestion"
     },
     {
      "id": "o2",
@@ -30452,7 +30452,7 @@
     },
     {
      "id": "o3",
-     "text": "Closed-vessel acid digestion"
+     "text": "Microwave acid digestion"
     }
    ],
    "correctId": "o2",
@@ -30470,22 +30470,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "It decreases the ground-state atom population, so absorbance falls (a determinate/negative error)"
-    },
-    {
-     "id": "o1",
      "text": "It increases absorbance"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "It has no effect on absorbance"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "It increases the optical path length"
+    },
+    {
+     "id": "o3",
+     "text": "It decreases the ground-state atom population, so absorbance falls (a determinate/negative error)"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Correction: 'decreases absorbance' and 'determinate error' were combined, since both were correct. Ionisation removes neutral ground-state atoms, lowering absorbance systematically.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It decreases the ground-state atom population, so absorbance falls (a determinate/negative error)».",
    "glossary": {
@@ -30506,15 +30506,15 @@
     },
     {
      "id": "o1",
-     "text": "Absorption line variation only"
-    },
-    {
-     "id": "o2",
      "text": "The position of the nebulizer only"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "The colour of the sample solution"
+    },
+    {
+     "id": "o3",
+     "text": "Absorption line variation only"
     }
    ],
    "correctId": "o0",
@@ -30534,22 +30534,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Adjusting the flame stoichiometry (e.g. using a fuel-rich, reducing flame)"
+     "text": "Adding a releasing agent"
     },
     {
      "id": "o1",
-     "text": "Method of standard additions"
+     "text": "Adjusting the flame stoichiometry (e.g. using a fuel-rich, reducing flame)"
     },
     {
      "id": "o2",
-     "text": "Ionization suppression with potassium"
+     "text": "Method of standard additions"
     },
     {
      "id": "o3",
-     "text": "Adding a releasing agent"
+     "text": "Ionization suppression with potassium"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: the highlighted option was an outcome, not a technique, and no option named the technique; it is now named. Changing fuel/oxidant ratio (flame stoichiometry) changes flame temperature/redox conditions and reduces refractory-compound (chemical) interference.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Adjusting the flame stoichiometry (e.g. using a fuel-rich, reducing flame)».",
    "glossary": {
@@ -30574,14 +30574,14 @@
     },
     {
      "id": "o2",
-     "text": "Scale of operation"
+     "text": "Sensitivity (low detection limits)"
     },
     {
      "id": "o3",
-     "text": "Sensitivity (low detection limits)"
+     "text": "Scale of operation"
     }
    ],
-   "correctId": "o3",
+   "correctId": "o2",
    "explanationEn": "Correction: key corrected from 'scale of operation' to sensitivity, and 'accuracy' replaced so only one advantage fits trace/ultratrace work. AAS is used for trace/ultratrace analytes because of its sensitivity/low detection limits.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Sensitivity (low detection limits)».",
    "glossary": {
@@ -30598,15 +30598,15 @@
    "options": [
     {
      "id": "o0",
-     "text": "Rate of aspiration of the sample"
-    },
-    {
-     "id": "o1",
      "text": "Flame composition (fuel/oxidant and temperature)"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "Nebulization efficiency"
+    },
+    {
+     "id": "o2",
+     "text": "Rate of aspiration of the sample"
     },
     {
      "id": "o3",
@@ -30628,22 +30628,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "A species reacting less favourably with the interferent than the analyte does"
-    },
-    {
-     "id": "o1",
      "text": "A species that reacts preferentially with the interferent, releasing the analyte from the refractory compound"
     },
     {
+     "id": "o1",
+     "text": "An agent preventing ionization of the analyte"
+    },
+    {
      "id": "o2",
-     "text": "A stable volatile complex of the analyte"
+     "text": "A species reacting less favourably with the interferent than the analyte does"
     },
     {
      "id": "o3",
-     "text": "An agent preventing ionization of the analyte"
+     "text": "A stable volatile complex of the analyte"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: 'reacting more favorably than the analyte' was made precise — the releasing agent reacts preferentially with the interferent (e.g. Sr/La freeing Ca from phosphate), so the analyte is atomised instead of being trapped in a nonvolatile compound.",
    "explanationAr": "التداخل الطيفي من خطوط/خلفية متداخلة، والكيميائي من مركبات ثابتة تقاوم التذرية؛ العلاج بخط بديل أو تصحيح خلفية أو إضافة قياسية أو إخفاء/فصل. لذلك الإجابة الصحيحة: «A species that reacts preferentially with the interferent, releasing the analyte from the refractory compound».",
    "glossary": {}
@@ -30733,18 +30733,18 @@
     },
     {
      "id": "o1",
-     "text": "Gamma rays"
+     "text": "Infrared (IR)"
     },
     {
      "id": "o2",
-     "text": "Infrared (IR)"
+     "text": "Gamma rays"
     },
     {
      "id": "o3",
      "text": "X-rays"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the original asked for one region for both vibrations and rotations; rotations were moved to a clarifying note. Correct answer: Infrared (IR). Why: vibrational transitions match IR photon energies, whereas pure rotational transitions are lower-energy microwave/far-IR transitions.",
    "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Infrared (IR)».",
    "glossary": {}
@@ -30759,11 +30759,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Covalent bond only, with no donor-acceptor character"
+     "text": "Hydrogen bond"
     },
     {
      "id": "o1",
-     "text": "Hydrogen bond"
+     "text": "Van der Waals interaction"
     },
     {
      "id": "o2",
@@ -30771,7 +30771,7 @@
     },
     {
      "id": "o3",
-     "text": "Van der Waals interaction"
+     "text": "Covalent bond only, with no donor-acceptor character"
     }
    ],
    "correctId": "o2",
@@ -30789,22 +30789,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "UV region only"
+     "text": "Microwave region"
     },
     {
      "id": "o1",
-     "text": "Infrared region"
+     "text": "UV region only"
     },
     {
      "id": "o2",
-     "text": "Visible region"
+     "text": "Infrared region"
     },
     {
      "id": "o3",
-     "text": "Microwave region"
+     "text": "Visible region"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: inorganic electronic transitions in general occur in both UV and visible; the stem was narrowed to colour-giving d-d transitions. Correct answer: Visible region. Why: d-orbital splitting in many complexes matches visible photon energies, while charge-transfer transitions are often in the UV.",
    "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Visible region».",
    "glossary": {}
@@ -30819,11 +30819,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Inorganic solvents"
+     "text": "Organic solvents"
     },
     {
      "id": "o1",
-     "text": "Organic solvents"
+     "text": "Inorganic solvents"
     },
     {
      "id": "o2",
@@ -30834,7 +30834,7 @@
      "text": "Molten metals"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: \"organic molecules\" alone was too broad because many polar organics are water-soluble; \"nonpolar\" and \"best\" were added. Correct answer: Organic solvents. Why: like dissolves like, so nonpolar solutes dissolve best in nonpolar/organic solvents.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Organic solvents».",
    "glossary": {}
@@ -30849,7 +30849,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Pure s orbitals only"
+     "text": "Ionic orbitals"
     },
     {
      "id": "o1",
@@ -30857,11 +30857,11 @@
     },
     {
      "id": "o2",
-     "text": "Ionic orbitals"
+     "text": "Metallic orbitals"
     },
     {
      "id": "o3",
-     "text": "Metallic orbitals"
+     "text": "Pure s orbitals only"
     }
    ],
    "correctId": "o1",
@@ -30879,22 +30879,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Heat from a flame alone"
+     "text": "Chemical reactions in the sample"
     },
     {
      "id": "o1",
-     "text": "Radiation from an element-specific line source (hollow cathode lamp, electrodeless discharge lamp or laser)"
+     "text": "Heat from a flame alone"
     },
     {
      "id": "o2",
-     "text": "An electric current passed through the sample solution"
+     "text": "Radiation from an element-specific line source (hollow cathode lamp, electrodeless discharge lamp or laser)"
     },
     {
      "id": "o3",
-     "text": "Chemical reactions in the sample"
+     "text": "An electric current passed through the sample solution"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the original key named a xenon lamp, which is not the standard primary AFS source; the correct option was replaced with the usual line sources. Correct answer: Radiation from an element-specific line source. Why: ground-state atoms absorb source radiation and then fluoresce; the flame or furnace mainly atomizes the sample.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Radiation from an element-specific line source (hollow cathode lamp, electrodeless discharge lamp or laser)».",
    "glossary": {
@@ -30913,22 +30913,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Atomic absorption spectroscopy"
-    },
-    {
-     "id": "o1",
      "text": "Atomic emission spectroscopy"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "Atomic fluorescence spectroscopy"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Mass spectrometry"
+    },
+    {
+     "id": "o3",
+     "text": "Atomic absorption spectroscopy"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: AFS also begins with photon absorption, so the stem now specifies measuring absorption/attenuation rather than fluorescence emission. Correct answer: Atomic absorption spectroscopy. Why: AAS measures how much source radiation is absorbed by ground-state atoms.",
    "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «Atomic absorption spectroscopy».",
    "glossary": {
@@ -30945,7 +30945,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "To remove all impurities from the sample"
+     "text": "To produce free atoms, mostly in the ground state, for measurement"
     },
     {
      "id": "o1",
@@ -30953,14 +30953,14 @@
     },
     {
      "id": "o2",
-     "text": "To produce free atoms, mostly in the ground state, for measurement"
+     "text": "Simply to increase the temperature of the sample"
     },
     {
      "id": "o3",
-     "text": "Simply to increase the temperature of the sample"
+     "text": "To remove all impurities from the sample"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: \"separate atoms for individual analysis\" was imprecise and was replaced with the precise purpose. Correct answer: To produce free atoms, mostly in the ground state, for measurement. Why: atomic spectra are measured on free atoms, not on molecules or bulk liquid/solid.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «To produce free atoms, mostly in the ground state, for measurement».",
    "glossary": {}
@@ -30975,7 +30975,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Atomic absorption spectroscopy"
+     "text": "Mass spectrometry"
     },
     {
      "id": "o1",
@@ -30983,11 +30983,11 @@
     },
     {
      "id": "o2",
-     "text": "Atomic fluorescence spectroscopy"
+     "text": "Atomic absorption spectroscopy"
     },
     {
      "id": "o3",
-     "text": "Mass spectrometry"
+     "text": "Atomic fluorescence spectroscopy"
     }
    ],
    "correctId": "o1",
@@ -31127,22 +31127,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Glass tube"
-    },
-    {
-     "id": "o1",
-     "text": "Quartz window"
-    },
-    {
-     "id": "o2",
      "text": "Non-conducting glass shield"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Mica shield"
+    },
+    {
+     "id": "o2",
+     "text": "Glass tube"
+    },
+    {
+     "id": "o3",
+     "text": "Quartz window"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original referred to an unmarked component in a diagram that is not present in the text; the component is now described in words, keeping the original key. Correct answer: Quartz window. Why: quartz transmits the UV resonance lines, whereas ordinary glass absorbs much of the UV.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Quartz window».",
    "glossary": {
@@ -31159,22 +31159,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "An electron moving from the ground state to an excited state by absorbing a photon"
-    },
-    {
-     "id": "o1",
      "text": "An excited atom returning to a lower or ground state, emitting a photon"
     },
     {
+     "id": "o1",
+     "text": "A triplet-to-singlet transition in a molecule"
+    },
+    {
      "id": "o2",
-     "text": "A singlet-to-triplet transition in a molecule"
+     "text": "An electron moving from the ground state to an excited state by absorbing a photon"
     },
     {
      "id": "o3",
-     "text": "A triplet-to-singlet transition in a molecule"
+     "text": "A singlet-to-triplet transition in a molecule"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: singlet/triplet terminology is molecular, not the atomic transition meant here, so the options were rewritten in atomic terms. Correct answer: An excited atom returning to a lower or ground state, emitting a photon. Why: thermal/electrical excitation is followed by emission on de-excitation.",
    "explanationAr": "بلازما الأرجون 6000–10000K تذرّي وتثير وتؤيّن؛ المحوري أطول مسارًا وأحسّ، والشعاعي أتحمل للأملاح والمصفوفات المعقدة. لذلك الإجابة الصحيحة: «An excited atom returning to a lower or ground state, emitting a photon».",
    "glossary": {}
@@ -31189,11 +31189,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Argon (or neon) gas"
+     "text": "HCl gas"
     },
     {
      "id": "o1",
-     "text": "HCl gas"
+     "text": "Argon (or neon) gas"
     },
     {
      "id": "o2",
@@ -31204,7 +31204,7 @@
      "text": "Cl2 gas"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the fill gas is inside the sealed lamp, not in a compartment containing the lamp, so the stem was corrected. Correct answer: Argon (or neon) gas. Why: the inert fill gas is ionized in the discharge and its ions sputter metal atoms from the cathode.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Argon (or neon) gas».",
    "glossary": {
@@ -31643,22 +31643,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Marine biology"
-    },
-    {
-     "id": "o1",
-     "text": "Pharmacology"
-    },
-    {
-     "id": "o2",
      "text": "Astronomy"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Geography"
+    },
+    {
+     "id": "o2",
+     "text": "Pharmacology"
+    },
+    {
+     "id": "o3",
+     "text": "Marine biology"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the original stem asked which field commonly uses AAS, but AAS is used in many fields, so no option was unique; the stem now specifies trace-metal impurities in drug products. Why: that pharmaceutical application makes Pharmacology the single defensible answer.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Pharmacology».",
    "glossary": {}
@@ -31673,7 +31673,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "The intensity of the transmitted radiation"
+     "text": "The radiation emission of the sample"
     },
     {
      "id": "o1",
@@ -31685,10 +31685,10 @@
     },
     {
      "id": "o3",
-     "text": "The radiation emission of the sample"
+     "text": "The intensity of the transmitted radiation"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original keyed option, \"Absorbance of light\", was replaced with the intensity of the transmitted radiation. Why: the detector responds to light intensity/photocurrent; absorbance is then derived from I0/I, and concentration is obtained from calibration, not measured directly.",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «The intensity of the transmitted radiation».",
    "glossary": {}
@@ -31735,7 +31735,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Plastic"
+     "text": "Opaque ceramic"
     },
     {
      "id": "o1",
@@ -31743,11 +31743,11 @@
     },
     {
      "id": "o2",
-     "text": "Opaque ceramic"
+     "text": "Metal foil"
     },
     {
      "id": "o3",
-     "text": "Metal foil"
+     "text": "Plastic"
     }
    ],
    "correctId": "o1",
@@ -31765,7 +31765,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Sustain the glow discharge and provide ions that sputter the cathode"
+     "text": "Absorb photons from the sample"
     },
     {
      "id": "o1",
@@ -31773,14 +31773,14 @@
     },
     {
      "id": "o2",
-     "text": "Change the cathode material"
+     "text": "Sustain the glow discharge and provide ions that sputter the cathode"
     },
     {
      "id": "o3",
-     "text": "Absorb photons from the sample"
+     "text": "Change the cathode material"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the vague original option \"Create a plasma inside the lamp\" was replaced with the precise discharge/sputtering function. Why: the ionised fill gas bombards the cathode, sputtering analyte atoms that are then excited and emit the resonance lines.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Sustain the glow discharge and provide ions that sputter the cathode».",
    "glossary": {}
@@ -31795,22 +31795,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Confine the discharge and the sputtered-atom cloud in the optical path, increasing emission intensity"
-    },
-    {
-     "id": "o1",
      "text": "Decrease lamp lifespan"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "Produce wider emission lines"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Increase ionisation of the sample"
+    },
+    {
+     "id": "o3",
+     "text": "Confine the discharge and the sputtered-atom cloud in the optical path, increasing emission intensity"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original claim that the shape concentrates radiation into a focused beam was replaced with confinement of the discharge and atom cloud. Why: this hollow-cathode effect raises the density of excited analyte atoms in the light path; the cathode is not a focusing lens.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Confine the discharge and the sputtered-atom cloud in the optical path, increasing emission intensity».",
    "glossary": {}
@@ -31829,15 +31829,15 @@
     },
     {
      "id": "o1",
-     "text": "The borosilicate glass window"
-    },
-    {
-     "id": "o2",
      "text": "The detector"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "The sample"
+    },
+    {
+     "id": "o3",
+     "text": "The borosilicate glass window"
     }
    ],
    "correctId": "o0",
@@ -31857,22 +31857,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Sputtered cathode material can deposit on the lamp window and reduce light output"
+     "text": "The emission lines become a continuum"
     },
     {
      "id": "o1",
-     "text": "The lamp has an unlimited lifespan"
+     "text": "Sputtered cathode material can deposit on the lamp window and reduce light output"
     },
     {
      "id": "o2",
-     "text": "No warm-up or stabilisation is ever needed"
+     "text": "The lamp has an unlimited lifespan"
     },
     {
      "id": "o3",
-     "text": "The emission lines become a continuum"
+     "text": "No warm-up or stabilisation is ever needed"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the original keyed option, \"Low deposition rates\", is not the recognised problem, so the item was rewritten around a real sputtering limitation. Why: sputtered material deposits on the envelope/window and the cathode erodes and fill gas is cleaned up, so output falls over the lamp life.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Sputtered cathode material can deposit on the lamp window and reduce light output».",
    "glossary": {
@@ -31889,22 +31889,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Sustain the discharge and provide ions that sputter the cathode"
-    },
-    {
-     "id": "o1",
      "text": "Prevent conductivity issues"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "Prevent short-circuiting"
+    },
+    {
+     "id": "o2",
+     "text": "Sustain the discharge and provide ions that sputter the cathode"
     },
     {
      "id": "o3",
      "text": "Prevent radiation damage"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the original stem said the gas prevents oxidation of the cathode, but that is not its main function in a sealed lamp, so the stem now asks what it is mainly used for. Why: the inert gas (e.g. neon or argon) carries the glow discharge whose ions sputter and help excite the cathode metal.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Sustain the discharge and provide ions that sputter the cathode».",
    "glossary": {}
@@ -31985,22 +31985,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Ambient temperature around the lamp"
-    },
-    {
-     "id": "o1",
-     "text": "The colour of the sample solution"
-    },
-    {
-     "id": "o2",
      "text": "Flame height"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Nebuliser sample uptake rate"
+    },
+    {
+     "id": "o2",
+     "text": "The colour of the sample solution"
+    },
+    {
+     "id": "o3",
+     "text": "Ambient temperature around the lamp"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: \"Signal instability\" was removed because it is a symptom, not a factor, and the meaningless \"High-watt applications\" was also replaced. Why: EDL output depends on the temperature of the sealed bulb/vapour, so ambient temperature and temperature control affect intensity and stability; flame and nebuliser settings affect the atomiser, not the lamp.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Ambient temperature around the lamp».",
    "glossary": {
@@ -32017,22 +32017,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "They need no power supply"
-    },
-    {
-     "id": "o1",
      "text": "They provide more intense and more stable emission for those elements"
     },
     {
+     "id": "o1",
+     "text": "They are easier to maintain"
+    },
+    {
      "id": "o2",
-     "text": "They emit a continuum instead of resonance lines"
+     "text": "They need no power supply"
     },
     {
      "id": "o3",
-     "text": "They are easier to maintain"
+     "text": "They emit a continuum instead of resonance lines"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: the original options \"more stable signals\" and \"more intense light\" were both correct, so they were combined into one option and the other options made clearly false. Why: for volatile elements such as As, Se and Hg, EDLs give brighter, more stable line emission than HCLs, at the cost of an RF/microwave supply and warm-up.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «They provide more intense and more stable emission for those elements».",
    "glossary": {}
@@ -32047,11 +32047,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Determining refractory, non-volatile elements that do not vaporise readily in the lamp"
+     "text": "Performing high-sensitivity analyses of volatile elements"
     },
     {
      "id": "o1",
-     "text": "Performing high-sensitivity analyses of volatile elements"
+     "text": "Determining refractory, non-volatile elements that do not vaporise readily in the lamp"
     },
     {
      "id": "o2",
@@ -32062,7 +32062,7 @@
      "text": "Detecting volatile non-metals such as arsenic and selenium"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the meaningless original keyed option \"Analyzing low-wattage samples\" was replaced with a real limitation, and the remaining options were made suitable EDL uses. Why: an EDL must vaporise the element inside its sealed bulb, so it is practical mainly for volatile elements, not refractory ones.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Determining refractory, non-volatile elements that do not vaporise readily in the lamp».",
    "glossary": {}
@@ -32121,22 +32121,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Due to the higher temperature of the lamp"
-    },
-    {
-     "id": "o1",
-     "text": "Because the lamp runs cooler and at lower pressure than the flame, so its lines are less Doppler- and pressure-broadened"
-    },
-    {
-     "id": "o2",
      "text": "Due to the low temperature in the flame"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Because it emits light over a broad wavelength range"
+    },
+    {
+     "id": "o2",
+     "text": "Because the lamp runs cooler and at lower pressure than the flame, so its lines are less Doppler- and pressure-broadened"
+    },
+    {
+     "id": "o3",
+     "text": "Due to the higher temperature of the lamp"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the original keyed option blamed Doppler and pressure broadening for the smaller width, which is backwards; the option now states the lamp is cooler/lower-pressure and therefore less broadened. Why: the narrow source line is what makes line-source AAS sensitive, since most source radiation falls within the atomic absorption profile.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Because the lamp runs cooler and at lower pressure than the flame, so its lines are less Doppler- and pressure-broadened».",
    "glossary": {}
@@ -32151,22 +32151,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Better image fit with the analyte HCL"
+     "text": "Broader wavelength range"
     },
     {
      "id": "o1",
-     "text": "Higher power output"
+     "text": "Better image fit with the analyte HCL"
     },
     {
      "id": "o2",
-     "text": "It is cheaper and more compact while providing an adequate ultraviolet continuum"
+     "text": "Higher power output"
     },
     {
      "id": "o3",
-     "text": "Broader wavelength range"
+     "text": "It is cheaper and more compact while providing an adequate ultraviolet continuum"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the stem now specifies conventional-AAS background correction, and the unsupported keyed claim of a \"better image fit\" is no longer the answer. Why: a deuterium lamp gives a UV continuum (about 190-320 nm) adequate for background correction at lower cost/complexity than a xenon arc, which is brighter and broader but not needed for this role.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «It is cheaper and more compact while providing an adequate ultraviolet continuum».",
    "glossary": {
@@ -32183,11 +32183,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Absorbance is maximised"
+     "text": "Only a very small fraction is absorbed, so the measured absorbance over the monochromator bandpass is near zero"
     },
     {
      "id": "o1",
-     "text": "Only a very small fraction is absorbed, so the measured absorbance over the monochromator bandpass is near zero"
+     "text": "Absorbance is maximised"
     },
     {
      "id": "o2",
@@ -32198,7 +32198,7 @@
      "text": "Flame stability decreases"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: \"Absorbance is zero\" was corrected to \"only a very small fraction is absorbed ... near zero\". Why: atoms absorb only within their very narrow line, while the monochromator passes a much wider band of continuum radiation, so the fractional absorption is tiny but not literally zero.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Only a very small fraction is absorbed, so the measured absorbance over the monochromator bandpass is near zero».",
    "glossary": {
@@ -32216,11 +32216,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Mercury, 253.7 nm"
+     "text": "Lead, 283.3 nm"
     },
     {
      "id": "o1",
-     "text": "Lead, 283.3 nm"
+     "text": "Sodium, 589.0 nm"
     },
     {
      "id": "o2",
@@ -32228,10 +32228,10 @@
     },
     {
      "id": "o3",
-     "text": "Sodium, 589.0 nm"
+     "text": "Mercury, 253.7 nm"
     }
    ],
-   "correctId": "o3",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the original stem treated the deuterium lamp as an element-analysis source and keyed silicon, whose 251.6 nm line is inside the deuterium range; the stem now asks which line lies outside the background-correction range and silicon was replaced with sodium. Why: Hg, Pb and Zn lines above are in the UV range, whereas the Na 589.0 nm line is in the visible, where deuterium correction is not used.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Sodium, 589.0 nm».",
    "glossary": {
@@ -32248,22 +32248,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Higher power stability"
+     "text": "Wider wavelength range"
     },
     {
      "id": "o1",
-     "text": "It provides ultraviolet continuum radiation for background correction in conventional AAS"
+     "text": "Higher power stability"
     },
     {
      "id": "o2",
-     "text": "It emits the analyte resonance line"
+     "text": "It provides ultraviolet continuum radiation for background correction in conventional AAS"
     },
     {
      "id": "o3",
-     "text": "Wider wavelength range"
+     "text": "It emits the analyte resonance line"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: \"deuterium HCL\" was corrected to \"deuterium lamp\" (it is not a hollow cathode lamp), the unsupported \"better alignment\" claim was replaced with its background-correction role, and the also-true \"cheaper setup\" option was removed. Why: the deuterium continuum measures broadband background absorption so it can be subtracted from the HCL measurement.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «It provides ultraviolet continuum radiation for background correction in conventional AAS».",
    "glossary": {
@@ -32288,14 +32288,14 @@
     },
     {
      "id": "o2",
-     "text": "To modulate the hollow cathode lamp radiation so the electronics can discriminate against steady flame emission"
+     "text": "To focus the light beam"
     },
     {
      "id": "o3",
-     "text": "To focus the light beam"
+     "text": "To modulate the hollow cathode lamp radiation so the electronics can discriminate against steady flame emission"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original options \"modulate the HCL light\" and \"discriminate against flame emission\" were both correct, so they were combined into one option. Why: chopping makes the HCL signal alternating while flame emission stays steady, allowing tuned/lock-in detection to reject the flame emission.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «To modulate the hollow cathode lamp radiation so the electronics can discriminate against steady flame emission».",
    "glossary": {
@@ -32312,7 +32312,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Only flame light reaches the detector"
+     "text": "The HCL beam is periodically interrupted, producing a pulsed signal at the detector"
     },
     {
      "id": "o1",
@@ -32320,14 +32320,14 @@
     },
     {
      "id": "o2",
-     "text": "The HCL beam is periodically interrupted, producing a pulsed signal at the detector"
+     "text": "Light bypasses the detector"
     },
     {
      "id": "o3",
-     "text": "Light bypasses the detector"
+     "text": "Only flame light reaches the detector"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: the original keyed option, \"Radiation alternates between two optical paths\", does not describe a simple single-beam chopper, so the stem now specifies single-beam and the option states periodic interruption. Why: the rotating chopper alternately passes and blocks the HCL beam, giving an alternating detector signal distinct from steady flame emission.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «The HCL beam is periodically interrupted, producing a pulsed signal at the detector».",
    "glossary": {
@@ -32344,22 +32344,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "The intensity of transmitted HCL radiation, as a photocurrent"
+     "text": "Continuum light only"
     },
     {
      "id": "o1",
-     "text": "Flame intensity as the analytical signal"
+     "text": "The intensity of transmitted HCL radiation, as a photocurrent"
     },
     {
      "id": "o2",
-     "text": "Sample temperature"
+     "text": "Flame intensity as the analytical signal"
     },
     {
      "id": "o3",
-     "text": "Continuum light only"
+     "text": "Sample temperature"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: \"Pulsating current\" was replaced with the intensity of transmitted HCL radiation as a photocurrent. Why: the detector responds to the light reaching it; the current is pulsating only because the chopper modulates the beam, and absorbance/concentration are derived afterwards.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «The intensity of transmitted HCL radiation, as a photocurrent».",
    "glossary": {}
@@ -32424,18 +32424,18 @@
     },
     {
      "id": "o1",
-     "text": "Transmitted through the atom vapour"
+     "text": "Scattered by the detector"
     },
     {
      "id": "o2",
-     "text": "Scattered by the detector"
+     "text": "Transmitted through the atom vapour"
     },
     {
      "id": "o3",
      "text": "Reflected by the flame"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the original keyed option, \"Absorbed by the sample\", was replaced with \"Transmitted through the atom vapour\". Why: the detector can only measure the HCL radiation that survives passage through the flame; absorption is inferred from the drop in transmitted intensity.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Transmitted through the atom vapour».",
    "glossary": {}
@@ -32450,22 +32450,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Continuous flame emission"
-    },
-    {
-     "id": "o1",
      "text": "Background radiation only"
     },
     {
+     "id": "o1",
+     "text": "The total emission of the hollow cathode lamp before the flame"
+    },
+    {
      "id": "o2",
-     "text": "The modulated transmitted HCL signal, distinguished from steady flame emission"
+     "text": "Continuous flame emission"
     },
     {
      "id": "o3",
-     "text": "The total emission of the hollow cathode lamp before the flame"
+     "text": "The modulated transmitted HCL signal, distinguished from steady flame emission"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original keyed option, \"Difference in light intensity with and without flame absorption\", misdescribed the isolated signal and was replaced. Why: chopping tags the transmitted HCL beam with an alternating signal, so it can be separated from steady flame emission and compared with the reference intensity to obtain absorbance.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «The modulated transmitted HCL signal, distinguished from steady flame emission».",
    "glossary": {
@@ -32482,22 +32482,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Vaporization"
-    },
-    {
-     "id": "o1",
      "text": "Nebulization"
     },
     {
+     "id": "o1",
+     "text": "Precipitation"
+    },
+    {
      "id": "o2",
-     "text": "Filtration"
+     "text": "Vaporization"
     },
     {
      "id": "o3",
-     "text": "Precipitation"
+     "text": "Filtration"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: 'Atomization' was replaced by 'Nebulization', which was missing from the original options. Why: nebulization makes the aerosol droplets; atomization is the later production of free atoms. Correct answer: Nebulization.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Nebulization».",
    "glossary": {}
@@ -32540,18 +32540,18 @@
     },
     {
      "id": "o1",
-     "text": "Electrothermal atomization"
+     "text": "Laser ablation"
     },
     {
      "id": "o2",
-     "text": "Laser ablation"
+     "text": "Electrothermal atomization"
     },
     {
      "id": "o3",
      "text": "Microwave-assisted atomization"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the stem was narrowed to direct laser sampling of a solid. Why: as originally written both laser ablation and electrothermal atomization can analyse solids, and ores are usually digested first; only laser ablation matches the laser-surface description. Correct answer: Laser ablation.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Laser ablation».",
    "glossary": {
@@ -32568,11 +32568,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "The sample must be in liquid form"
+     "text": "The analyte must be converted to free ground-state atoms"
     },
     {
      "id": "o1",
-     "text": "The analyte must be converted to free ground-state atoms"
+     "text": "The analyte must absorb light at characteristic wavelengths"
     },
     {
      "id": "o2",
@@ -32580,7 +32580,7 @@
     },
     {
      "id": "o3",
-     "text": "The analyte must absorb light at characteristic wavelengths"
+     "text": "The sample must be in liquid form"
     }
    ],
    "correctId": "o2",
@@ -32598,11 +32598,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Turns it into small droplets only"
+     "text": "Dissolves the sample into a more concentrated form"
     },
     {
      "id": "o1",
-     "text": "Converts analyte species, after desolvation and vaporization, into free ground-state atoms"
+     "text": "Turns it into small droplets only"
     },
     {
      "id": "o2",
@@ -32610,10 +32610,10 @@
     },
     {
      "id": "o3",
-     "text": "Dissolves the sample into a more concentrated form"
+     "text": "Converts analyte species, after desolvation and vaporization, into free ground-state atoms"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the original correct option conflated droplets with free atoms, so droplets were moved to a distractor and the correct option was completed. Why: droplets are produced by nebulization; atomization produces free ground-state atoms. Correct answer: Converts analyte species, after desolvation and vaporization, into free ground-state atoms.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Converts analyte species, after desolvation and vaporization, into free ground-state atoms».",
    "glossary": {
@@ -32676,22 +32676,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Flame atomization"
+     "text": "Cold-vapour generation (Hg) / hydride generation (hydride formers)"
     },
     {
      "id": "o1",
-     "text": "Electrothermal atomization"
+     "text": "Flame atomization"
     },
     {
      "id": "o2",
-     "text": "Laser atomization"
+     "text": "Electrothermal atomization"
     },
     {
      "id": "o3",
-     "text": "Cold-vapour generation (Hg) / hydride generation (hydride formers)"
+     "text": "Laser atomization"
     }
    ],
-   "correctId": "o3",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: 'Electrodeless discharge lamp' (a light source, not an atomization method) was replaced by cold-vapour/hydride generation, and the stem was specified. Why: highly volatile Hg is measured by cold vapour and hydride formers by hydride generation, not by ETA as a rule. Correct answer: Cold-vapour generation (Hg) / hydride generation (hydride formers).",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Cold-vapour generation (Hg) / hydride generation (hydride formers)».",
    "glossary": {
@@ -32733,11 +32733,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Air-hydrogen"
+     "text": "Nitrous oxide-acetylene"
     },
     {
      "id": "o1",
-     "text": "Nitrous oxide-acetylene"
+     "text": "Air-acetylene"
     },
     {
      "id": "o2",
@@ -32745,10 +32745,10 @@
     },
     {
      "id": "o3",
-     "text": "Air-acetylene"
+     "text": "Air-hydrogen"
     }
    ],
-   "correctId": "o3",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: 'Air-acetylene', missing originally, replaced 'Nitrogen-acetylene'. Why: air-acetylene is the most common laminar/premix flame; nitrous oxide-acetylene is the hotter flame reserved for refractory elements. Correct answer: Air-acetylene.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Air-acetylene».",
    "glossary": {}
@@ -32763,11 +32763,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "The type of nebulizer used"
+     "text": "The monochromator slit width"
     },
     {
      "id": "o1",
-     "text": "The temperature of the flame"
+     "text": "The type of nebulizer used"
     },
     {
      "id": "o2",
@@ -32775,7 +32775,7 @@
     },
     {
      "id": "o3",
-     "text": "The monochromator slit width"
+     "text": "The temperature of the flame"
     }
    ],
    "correctId": "o2",
@@ -32801,18 +32801,18 @@
     },
     {
      "id": "o1",
-     "text": "It gives a quiet, stable, homogeneous flame"
-    },
-    {
-     "id": "o2",
      "text": "It is only suitable for low-temperature flames"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "It does not mix fuel and oxidant homogeneously"
+    },
+    {
+     "id": "o3",
+     "text": "It gives a quiet, stable, homogeneous flame"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: 'It provides a long path length' (slot-burner geometry, not a premix flame property) was replaced by the stable homogeneous flame. Why: premixing fuel, oxidant and aerosol before the burner gives a quiet, stable, homogeneous flame. Correct answer: It gives a quiet, stable, homogeneous flame.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It gives a quiet, stable, homogeneous flame».",
    "glossary": {}
@@ -32827,7 +32827,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Nitrogen and acetylene"
+     "text": "Hydrogen and oxygen"
     },
     {
      "id": "o1",
@@ -32835,14 +32835,14 @@
     },
     {
      "id": "o2",
-     "text": "Hydrogen and oxygen"
+     "text": "Air and oxygen"
     },
     {
      "id": "o3",
-     "text": "Air and oxygen"
+     "text": "Nitrogen and acetylene"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: the keyed 'Acetylene and air' (the premix laminar flame) was removed so only one fuel-oxidant pair remains. Why: classic total-consumption burners use hydrogen-oxygen (or acetylene-oxygen) type flames, with sample aspirated directly into the flame. Correct answer: Hydrogen and oxygen.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Hydrogen and oxygen».",
    "glossary": {}
@@ -32857,7 +32857,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "It is completely atomized before entering the flame"
+     "text": "It is evaporated outside the flame"
     },
     {
      "id": "o1",
@@ -32865,11 +32865,11 @@
     },
     {
      "id": "o2",
-     "text": "It undergoes cooling before combustion"
+     "text": "It is completely atomized before entering the flame"
     },
     {
      "id": "o3",
-     "text": "It is evaporated outside the flame"
+     "text": "It undergoes cooling before combustion"
     }
    ],
    "correctId": "o1",
@@ -32917,22 +32917,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Increased ionization of easily ionized elements, together with reduced formation of refractory oxides"
-    },
-    {
-     "id": "o1",
-     "text": "A lower flame temperature than air-acetylene"
-    },
-    {
-     "id": "o2",
      "text": "Complete elimination of all interferences"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "No change in atomization"
+    },
+    {
+     "id": "o2",
+     "text": "A lower flame temperature than air-acetylene"
+    },
+    {
+     "id": "o3",
+     "text": "Increased ionization of easily ionized elements, together with reduced formation of refractory oxides"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the vague 'light emission at certain wavelengths' option was replaced by the actual flame effects. Why: the hotter N2O-acetylene flame dissociates refractory oxides but also increases ionization, both of which change results. Correct answer: Increased ionization of easily ionized elements, together with reduced formation of refractory oxides.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Increased ionization of easily ionized elements, together with reduced formation of refractory oxides».",
    "glossary": {
@@ -32953,15 +32953,15 @@
     },
     {
      "id": "o1",
-     "text": "Increasing the flame height indefinitely"
+     "text": "Lowering the flame temperature as far as possible"
     },
     {
      "id": "o2",
-     "text": "Reducing the sample flow rate to zero"
+     "text": "Increasing the flame height indefinitely"
     },
     {
      "id": "o3",
-     "text": "Lowering the flame temperature as far as possible"
+     "text": "Reducing the sample flow rate to zero"
     }
    ],
    "correctId": "o0",
@@ -33009,11 +33009,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Magnesium"
+     "text": "Sodium"
     },
     {
      "id": "o1",
-     "text": "Sodium"
+     "text": "Silver"
     },
     {
      "id": "o2",
@@ -33021,7 +33021,7 @@
     },
     {
      "id": "o3",
-     "text": "Silver"
+     "text": "Magnesium"
     }
    ],
    "correctId": "o2",
@@ -33039,11 +33039,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "An increase in flame temperature"
+     "text": "None of the above"
     },
     {
      "id": "o1",
-     "text": "More complete desolvation and dissociation to free atoms, before oxidation/dilution losses dominate"
+     "text": "An increase in flame temperature"
     },
     {
      "id": "o2",
@@ -33051,10 +33051,10 @@
     },
     {
      "id": "o3",
-     "text": "None of the above"
+     "text": "More complete desolvation and dissociation to free atoms, before oxidation/dilution losses dominate"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: the vague 'allows more oxygen atoms to combine' was replaced by the atomization effect, qualified to the optimum zone. Why: longer residence first improves atomization, but excessive height/time then causes oxidation and dilution losses. Correct answer: More complete desolvation and dissociation to free atoms, before oxidation/dilution losses dominate.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «More complete desolvation and dissociation to free atoms, before oxidation/dilution losses dominate».",
    "glossary": {}
@@ -33069,22 +33069,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "All refractory elements"
+     "text": "Many common, readily atomized elements that do not form refractory oxides (e.g. Cu, Zn, Mg)"
     },
     {
      "id": "o1",
-     "text": "Elements with high atomic mass"
+     "text": "All refractory elements"
     },
     {
      "id": "o2",
-     "text": "Many common, readily atomized elements that do not form refractory oxides (e.g. Cu, Zn, Mg)"
+     "text": "Elements with high atomic mass"
     },
     {
      "id": "o3",
      "text": "Only alkali metals"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: the unverified count 'About 35 common elements' was replaced by the defining property with examples. Why: air-acetylene suits readily atomized elements; refractory-oxide formers need N2O-acetylene. Correct answer: Many common, readily atomized elements that do not form refractory oxides (e.g. Cu, Zn, Mg).",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Many common, readily atomized elements that do not form refractory oxides (e.g. Cu, Zn, Mg)».",
    "glossary": {}
@@ -33121,22 +33121,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "It remains the same as in solution"
-    },
-    {
-     "id": "o1",
      "text": "It increases due to atomization"
     },
     {
-     "id": "o2",
+     "id": "o1",
      "text": "It decreases significantly, because only a small fraction of the solution reaches the flame as fine aerosol and the analyte is diluted in flame gases"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "It only increases if flame temperature is high"
+    },
+    {
+     "id": "o3",
+     "text": "It remains the same as in solution"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: the imprecise 'analyte's concentration' was specified as free-atom number density versus solution concentration, and the reason was completed. Why: nebulizer efficiency is low and flame gases dilute the analyte, so free-atom density is far below the solution concentration. Correct answer: It decreases significantly, because only a small fraction of the solution reaches the flame as fine aerosol and the analyte is diluted in flame gases.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It decreases significantly, because only a small fraction of the solution reaches the flame as fine aerosol and the analyte is diluted in flame gases».",
    "glossary": {
@@ -33153,7 +33153,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Small volumes can be introduced directly, with drying, ashing and atomization carried out in situ in the graphite tube"
+     "text": "Because it operates without a heating program"
     },
     {
      "id": "o1",
@@ -33161,14 +33161,14 @@
     },
     {
      "id": "o2",
-     "text": "The graphite tube removes all contaminants"
+     "text": "Small volumes can be introduced directly, with drying, ashing and atomization carried out in situ in the graphite tube"
     },
     {
      "id": "o3",
-     "text": "Because it operates without a heating program"
+     "text": "The graphite tube removes all contaminants"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: 'Due to high sensitivity' (a consequence, not the reason) was replaced by direct small-volume introduction with in-situ drying/ashing, and the overlapping tube-design distractor was replaced. Why: the temperature program does the preparation inside the tube, often avoiding digestion/dilution. Correct answer: Small volumes can be introduced directly, with drying, ashing and atomization carried out in situ in the graphite tube.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Small volumes can be introduced directly, with drying, ashing and atomization carried out in situ in the graphite tube».",
    "glossary": {
@@ -33193,14 +33193,14 @@
     },
     {
      "id": "o2",
-     "text": "Matrix modifiers, platform atomization, Zeeman background correction and an optimized temperature program (with a pyrolytic-coated tube)"
+     "text": "Increasing the sample volume indefinitely"
     },
     {
      "id": "o3",
-     "text": "Increasing the sample volume indefinitely"
+     "text": "Matrix modifiers, platform atomization, Zeeman background correction and an optimized temperature program (with a pyrolytic-coated tube)"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Corrected/completed: 'Pyrolytic graphite coating' alone was completed to the standard combination of measures. Why: modifiers/platform/Zeeman correction and the heating program control matrix effects; coating alone does not. Correct answer: Matrix modifiers, platform atomization, Zeeman background correction and an optimized temperature program (with a pyrolytic-coated tube).",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Matrix modifiers, platform atomization, Zeeman background correction and an optimized temperature program (with a pyrolytic-coated tube)».",
    "glossary": {
@@ -33219,7 +33219,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Higher temperature flames"
+     "text": "Confinement of the atoms in the optical path for a longer residence time, with near-total atomization of the small sample"
     },
     {
      "id": "o1",
@@ -33227,14 +33227,14 @@
     },
     {
      "id": "o2",
-     "text": "Confinement of the atoms in the optical path for a longer residence time, with near-total atomization of the small sample"
+     "text": "Large sample size"
     },
     {
      "id": "o3",
-     "text": "Large sample size"
+     "text": "Higher temperature flames"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Corrected/completed: 'Narrow graphite tube' alone was completed to confinement/long residence/near-total atomization. Why: that confinement gives GFAAS its high sensitivity despite microlitre sample volumes. Correct answer: Confinement of the atoms in the optical path for a longer residence time, with near-total atomization of the small sample.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Confinement of the atoms in the optical path for a longer residence time, with near-total atomization of the small sample».",
    "glossary": {
@@ -33275,22 +33275,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "The sample is confined in the heated tube, atoms stay longer in the light path, and a large fraction of the sample is atomized"
+     "text": "Low temperatures are used for atomization"
     },
     {
      "id": "o1",
-     "text": "Argon flow is increased during atomization to sweep atoms out faster"
+     "text": "The sample is confined in the heated tube, atoms stay longer in the light path, and a large fraction of the sample is atomized"
     },
     {
      "id": "o2",
-     "text": "The tube allows a large sample volume"
+     "text": "Argon flow is increased during atomization to sweep atoms out faster"
     },
     {
      "id": "o3",
-     "text": "Low temperatures are used for atomization"
+     "text": "The tube allows a large sample volume"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Corrected/completed: 'All sample is atomized quickly' was replaced by confinement/long residence/large atomized fraction, and the argon distractor was made unambiguously wrong (internal flow is stopped, not increased, during atomization). Why: efficiency comes from confinement and residence, not speed. Correct answer: The sample is confined in the heated tube, atoms stay longer in the light path, and a large fraction of the sample is atomized.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «The sample is confined in the heated tube, atoms stay longer in the light path, and a large fraction of the sample is atomized».",
    "glossary": {
@@ -33311,18 +33311,18 @@
     },
     {
      "id": "o1",
-     "text": "To cool the graphite tube/furnace back toward the start temperature so the next sample can be injected and the cycle repeated reproducibly"
+     "text": "To speed up atomization"
     },
     {
      "id": "o2",
-     "text": "To speed up atomization"
+     "text": "To cool the graphite tube/furnace back toward the start temperature so the next sample can be injected and the cycle repeated reproducibly"
     },
     {
      "id": "o3",
      "text": "To reduce sample volume"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Corrected/completed: the vague 'stabilize the graphite tube temperature' was completed to returning the furnace to start temperature for the next cycle. Why: cooling shortens cycle time and makes successive injections reproducible. Correct answer: To cool the graphite tube/furnace back toward the start temperature so the next sample can be injected and the cycle repeated reproducibly.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «To cool the graphite tube/furnace back toward the start temperature so the next sample can be injected and the cycle repeated reproducibly».",
    "glossary": {
@@ -33339,22 +33339,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Faster sample preparation in every case"
-    },
-    {
-     "id": "o1",
-     "text": "It separates the analyte from the sample matrix and transfers it efficiently to the atomizer, improving sensitivity"
-    },
-    {
-     "id": "o2",
      "text": "Increased blank levels"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "More complex sample handling"
+    },
+    {
+     "id": "o2",
+     "text": "Faster sample preparation in every case"
+    },
+    {
+     "id": "o3",
+     "text": "It separates the analyte from the sample matrix and transfers it efficiently to the atomizer, improving sensitivity"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Correction: replaced the vague \"higher conversion efficiency\" with the actual advantage. Why: volatile-hydride formation separates As, Se, Sb etc. from most of the matrix and gives near-complete transport to the atomizer, lowering detection limits; blank increase and complexity are disadvantages, not advantages.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It separates the analyte from the sample matrix and transfers it efficiently to the atomizer, improving sensitivity».",
    "glossary": {
@@ -33371,22 +33371,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Oxygen"
-    },
-    {
-     "id": "o1",
      "text": "Argon"
     },
     {
+     "id": "o1",
+     "text": "Chlorine"
+    },
+    {
      "id": "o2",
-     "text": "Carbon dioxide"
+     "text": "Oxygen"
     },
     {
      "id": "o3",
-     "text": "Chlorine"
+     "text": "Carbon dioxide"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: nitrogen and helium, which can also serve as carrier gases, were replaced by reactive gases and \"most commonly\" was added. Why: argon is the standard inert carrier that sweeps the volatile hydride to the heated quartz cell/atomizer without reacting with it.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Argon».",
    "glossary": {
@@ -33403,11 +33403,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "It rapidly reduces hydride-forming elements in acid solution to their volatile hydrides"
+     "text": "Low conversion efficiency"
     },
     {
      "id": "o1",
-     "text": "Low conversion efficiency"
+     "text": "It rapidly reduces hydride-forming elements in acid solution to their volatile hydrides"
     },
     {
      "id": "o2",
@@ -33418,7 +33418,7 @@
      "text": "Increased blank levels"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: \"higher sensitivity\" (a consequence, not the reagent's action) was replaced by what NaBH4 actually does; also corrected the name to sodium tetrahydroborate, NaBH4. Why: in acid, NaBH4 is a strong, fast reducing agent that converts e.g. As(III) to AsH3 and Se(IV) to H2Se for gas-phase transfer.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «It rapidly reduces hydride-forming elements in acid solution to their volatile hydrides».",
    "glossary": {
@@ -33435,22 +33435,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Atomic absorption spectrometry"
-    },
-    {
-     "id": "o1",
-     "text": "Nuclear magnetic resonance"
-    },
-    {
-     "id": "o2",
      "text": "Infrared spectrometry"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "Chromatography"
+    },
+    {
+     "id": "o2",
+     "text": "Atomic absorption spectrometry"
+    },
+    {
+     "id": "o3",
+     "text": "Nuclear magnetic resonance"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o2",
    "explanationEn": "Correction: narrowed the stem to HG-AAS. Why: hydride generation is a sample-introduction/atomization technique that can also feed AES or AFS, so only by specifying HG-AAS is atomic absorption the single correct measurement type.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Atomic absorption spectrometry».",
    "glossary": {}
@@ -33465,11 +33465,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Requires larger sample volumes"
+     "text": "Increases detection complexity"
     },
     {
      "id": "o1",
-     "text": "Separates the analyte from the sample matrix, greatly reducing matrix interferences"
+     "text": "Requires larger sample volumes"
     },
     {
      "id": "o2",
@@ -33477,10 +33477,10 @@
     },
     {
      "id": "o3",
-     "text": "Increases detection complexity"
+     "text": "Separates the analyte from the sample matrix, greatly reducing matrix interferences"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Correction: \"avoids matrix and spectral interferences\" was softened to reducing matrix interferences. Why: only the volatile hydride leaves the solution, so most matrix stays behind; spectral/background effects in the atomizer can still occur and are not wholly avoided.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Separates the analyte from the sample matrix, greatly reducing matrix interferences».",
    "glossary": {
@@ -33497,22 +33497,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Tin"
+     "text": "Magnesium"
     },
     {
      "id": "o1",
-     "text": "Selenium"
+     "text": "Tin"
     },
     {
      "id": "o2",
-     "text": "Magnesium"
+     "text": "Selenium"
     },
     {
      "id": "o3",
      "text": "Arsenic"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Correction: removed \"hydride-forming\" from the stem, since magnesium is not a hydride-forming element and the original wording was self-contradictory. Why: Sn, Se and As form volatile hydrides (SnH4, H2Se, AsH3); Mg does not and is measured by flame/GFAAS instead.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Magnesium».",
    "glossary": {
@@ -33529,22 +33529,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Total mercury, after oxidizing all mercury forms to Hg2+ and reducing it to elemental mercury vapor"
-    },
-    {
-     "id": "o1",
-     "text": "Lead compounds"
-    },
-    {
-     "id": "o2",
      "text": "Sulfide minerals"
     },
     {
-     "id": "o3",
+     "id": "o1",
+     "text": "Total mercury, after oxidizing all mercury forms to Hg2+ and reducing it to elemental mercury vapor"
+    },
+    {
+     "id": "o2",
      "text": "Organic acids"
+    },
+    {
+     "id": "o3",
+     "text": "Lead compounds"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: replaced \"distribution of organic mercury compounds in the environment\" with total mercury. Why: CVAAS measures Hg0 vapor; organic mercury is included only after oxidative digestion converts it to Hg2+, so the technique as such gives total, not speciated/distribution, mercury.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Total mercury, after oxidizing all mercury forms to Hg2+ and reducing it to elemental mercury vapor».",
    "glossary": {}
@@ -33559,7 +33559,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Photomultiplier tube"
+     "text": "pH electrode"
     },
     {
      "id": "o1",
@@ -33567,14 +33567,14 @@
     },
     {
      "id": "o2",
-     "text": "Gas chromatography detector"
+     "text": "Photomultiplier tube"
     },
     {
      "id": "o3",
-     "text": "pH electrode"
+     "text": "Gas chromatography detector"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o2",
    "explanationEn": "Correction: removed the competing \"solid-state detector\" option (the original key) and added \"normally\". Why: conventional CVAAS/AAS instruments measure the 253.7 nm transmitted intensity with a photomultiplier tube; thermocouples, GC detectors and pH electrodes do not measure this light.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Photomultiplier tube».",
    "glossary": {}
@@ -33593,18 +33593,18 @@
     },
     {
      "id": "o1",
-     "text": "A strong oxidant system in acid, e.g. potassium permanganate/potassium persulfate or bromine monochloride"
-    },
-    {
-     "id": "o2",
      "text": "Sodium hydroxide"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Phosphoric acid alone"
+    },
+    {
+     "id": "o3",
+     "text": "A strong oxidant system in acid, e.g. potassium permanganate/potassium persulfate or bromine monochloride"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Correction: sulfuric/nitric acids alone (original key) are digestion acids, not sufficient oxidants for organomercury, so a strong oxidant system was specified. Why: KMnO4/K2S2O8 or BrCl in acid breaks C-Hg bonds and converts all mercury to Hg2+, which SnCl2 or NaBH4 then reduces to Hg0.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «A strong oxidant system in acid, e.g. potassium permanganate/potassium persulfate or bromine monochloride».",
    "glossary": {}
@@ -33619,7 +33619,7 @@
    "options": [
     {
      "id": "o0",
-     "text": "Deuterium lamp"
+     "text": "Mercury hollow-cathode lamp (or mercury electrodeless discharge lamp)"
     },
     {
      "id": "o1",
@@ -33627,14 +33627,14 @@
     },
     {
      "id": "o2",
-     "text": "Mercury hollow-cathode lamp (or mercury electrodeless discharge lamp)"
+     "text": "LED"
     },
     {
      "id": "o3",
-     "text": "LED"
+     "text": "Deuterium lamp"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o0",
    "explanationEn": "Correction: \"mercury lamp\" was specified as a mercury HCL/EDL and \"emission\" corrected to line source of radiation. Why: AAS needs the narrow Hg resonance line at 253.7 nm from an Hg HCL/EDL; a deuterium lamp is only a continuum background corrector and tungsten/LED sources do not give that line.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «Mercury hollow-cathode lamp (or mercury electrodeless discharge lamp)».",
    "glossary": {
@@ -33673,22 +33673,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Potassium permanganate"
+     "text": "Ammonium chloride"
     },
     {
      "id": "o1",
-     "text": "Hydrochloric acid alone"
+     "text": "Potassium permanganate"
     },
     {
      "id": "o2",
-     "text": "Sodium chloride"
+     "text": "Hydrochloric acid alone"
     },
     {
      "id": "o3",
-     "text": "Ammonium chloride"
+     "text": "Sodium chloride"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: reframed KMnO4 as part of oxidative pretreatment rather than a standalone anti-interference additive, and removed silver nitrate, which can itself precipitate sulfide. Why: sulfide forms very stable HgS and prevents Hg0 release; strong oxidation with KMnO4 in acid destroys sulfide and frees mercury as Hg2+ for reduction.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Potassium permanganate».",
    "glossary": {}
@@ -33729,18 +33729,18 @@
     },
     {
      "id": "o1",
-     "text": "Mercury"
+     "text": "Halogens"
     },
     {
      "id": "o2",
-     "text": "Halogens"
+     "text": "Mercury"
     },
     {
      "id": "o3",
      "text": "Alkali metals"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Correction: \"only mercury\" was changed to \"mercury\" and \"primarily\" retained in the stem. Why: 253.7 nm is mercury's principal resonance line used in CVAAS; claiming no other species can absorb near that wavelength would be an unjustified absolute.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Mercury».",
    "glossary": {}
@@ -33755,22 +33755,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "The flame itself"
-    },
-    {
-     "id": "o1",
-     "text": "The desired analyte resonance line from other lamp/filler-gas lines and flame background emission"
-    },
-    {
-     "id": "o2",
      "text": "The sample solution"
     },
     {
-     "id": "o3",
+     "id": "o1",
      "text": "The atomic detector"
+    },
+    {
+     "id": "o2",
+     "text": "The flame itself"
+    },
+    {
+     "id": "o3",
+     "text": "The desired analyte resonance line from other lamp/filler-gas lines and flame background emission"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o3",
    "explanationEn": "Correction: \"the broad spectrum of the hollow cathode lamp\" was replaced, because an HCL emits narrow lines, not a broad spectrum. Why: the monochromator passes the selected resonance line to the detector while rejecting neighbouring filler-gas/analyte lines and broad flame emission.",
    "explanationAr": "مصدر الخط العنصري (HCL/EDL) يعطي خطوط العنصر نفسه؛ التيار الزائد يوسّع الخط ويسبب امتصاصًا ذاتيًا، ومصباح الديوتيريوم يصحح الخلفية العريضة. لذلك الإجابة الصحيحة: «The desired analyte resonance line from other lamp/filler-gas lines and flame background emission».",
    "glossary": {
@@ -33787,22 +33787,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Refract light like a prism"
-    },
-    {
-     "id": "o1",
      "text": "Diffract different wavelengths at different angles, dispersing the spectrum"
     },
     {
+     "id": "o1",
+     "text": "Absorb stray light"
+    },
+    {
      "id": "o2",
-     "text": "Reflect light toward the entrance slit"
+     "text": "Refract light like a prism"
     },
     {
      "id": "o3",
-     "text": "Absorb stray light"
+     "text": "Reflect light toward the entrance slit"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: \"increase wavelength accuracy\" (original key) is a possible result of good optics, not the lines' function, so diffraction/dispersion was stated. Why: the closely ruled grooves act as a diffraction grating, sending each wavelength out at its own angle so the exit slit can select one line.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Diffract different wavelengths at different angles, dispersing the spectrum».",
    "glossary": {}
@@ -33847,11 +33847,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Only detects low-energy radiation"
+     "text": "Cannot be used for ultraviolet or visible radiation"
     },
     {
      "id": "o1",
-     "text": "Cannot be used for ultraviolet or visible radiation"
+     "text": "Has a low sensitivity range"
     },
     {
      "id": "o2",
@@ -33859,7 +33859,7 @@
     },
     {
      "id": "o3",
-     "text": "Has a low sensitivity range"
+     "text": "Only detects low-energy radiation"
     }
    ],
    "correctId": "o2",
@@ -33877,22 +33877,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "The electromagnetic effect"
+     "text": "The chemical effect"
     },
     {
      "id": "o1",
-     "text": "The mechanical effect"
+     "text": "The electromagnetic effect"
     },
     {
      "id": "o2",
-     "text": "Secondary electron emission at successive dynodes"
+     "text": "The mechanical effect"
     },
     {
      "id": "o3",
-     "text": "The chemical effect"
+     "text": "Secondary electron emission at successive dynodes"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Correction: \"photoelectric effect\" (original key) was replaced for the amplification step. Why: the photoelectric effect only creates the first photoelectron at the photocathode; gain comes from each electron striking a dynode and releasing several secondary electrons, stage after stage.",
    "explanationAr": "امتصاص IR يحتاج تغيّر عزم ثنائي القطب أثناء الاهتزاز؛ درجات الاهتزاز 3N−6 لغير الخطي و3N−5 للخطي، وFTIR يقيس كل الأطوال معًا بالإنترفيروميتر. لذلك الإجابة الصحيحة: «Secondary electron emission at successive dynodes».",
    "glossary": {}
@@ -33907,11 +33907,11 @@
    "options": [
     {
      "id": "o0",
-     "text": "Does not detect visible light"
+     "text": "Needs a stable high-voltage supply and can be damaged by exposure to bright light"
     },
     {
      "id": "o1",
-     "text": "Needs a stable high-voltage supply and can be damaged by exposure to bright light"
+     "text": "Does not detect visible light"
     },
     {
      "id": "o2",
@@ -33922,7 +33922,7 @@
      "text": "Cannot be used with an atomic absorption spectrometer"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o0",
    "explanationEn": "Correction: replaced the repeated stray-radiation claim with the standard practical limitations. Why: dynode multiplication needs roughly 600-1000 V, and illuminating an energized PMT with bright light can cause excessive anode current and permanent photocathode/gain damage.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «Needs a stable high-voltage supply and can be damaged by exposure to bright light».",
    "glossary": {}
@@ -33937,22 +33937,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "A UV-visible-sensitive photocathode combined with cascade amplification at the dynodes"
-    },
-    {
-     "id": "o1",
-     "text": "Its low voltage"
-    },
-    {
-     "id": "o2",
      "text": "Its resistance to stray light"
     },
     {
-     "id": "o3",
+     "id": "o1",
+     "text": "A UV-visible-sensitive photocathode combined with cascade amplification at the dynodes"
+    },
+    {
+     "id": "o2",
      "text": "Its insensitivity to high-intensity radiation"
+    },
+    {
+     "id": "o3",
+     "text": "Its low voltage"
     }
    ],
-   "correctId": "o0",
+   "correctId": "o1",
    "explanationEn": "Correction: cascade amplification alone was completed with the photocathode's spectral response. Why: the photocathode material determines which UV-visible photons eject electrons, and dynode gain then makes even single photoelectrons measurable; a PMT runs at high, not low, voltage.",
    "explanationAr": "ارجع لمبدأ القياس: ماذا يُمتص أو يُنبعث، وما مصدر الإثارة، وما التداخل المحتمل. لذلك الإجابة الصحيحة: «A UV-visible-sensitive photocathode combined with cascade amplification at the dynodes».",
    "glossary": {}
@@ -33967,22 +33967,22 @@
    "options": [
     {
      "id": "o0",
-     "text": "Organic solvents only"
+     "text": "Tablet hardness"
     },
     {
      "id": "o1",
-     "text": "Elemental impurities and residual metal catalysts, e.g. lead, mercury, palladium and platinum"
+     "text": "Organic solvents only"
     },
     {
      "id": "o2",
-     "text": "Microbial contamination"
+     "text": "Elemental impurities and residual metal catalysts, e.g. lead, mercury, palladium and platinum"
     },
     {
      "id": "o3",
-     "text": "Tablet hardness"
+     "text": "Microbial contamination"
     }
    ],
-   "correctId": "o1",
+   "correctId": "o2",
    "explanationEn": "Correction: lead, mercury and catalyst residues were combined into one option, since each alone was also a correct use. Why: pharmacopeial elemental-impurity and residual-catalyst control covers toxic metals such as Pb/Hg and catalyst metals such as Pd/Pt; AAS does not test microbes or hardness.",
    "explanationAr": "اختيار التذرية حسب العنصر والتركيز: اللهب للروتيني، الفرن الجرافيتي للأثر، الهيدريد للعناصر المكوّنة للهيدريد، والبخار البارد للزئبق العنصري. لذلك الإجابة الصحيحة: «Elemental impurities and residual metal catalysts, e.g. lead, mercury, palladium and platinum».",
    "glossary": {}
@@ -34005,14 +34005,14 @@
     },
     {
      "id": "o2",
-     "text": "Concentration units such as micrograms per liter (ug/L) or nanograms per milliliter (ng/mL)"
+     "text": "Millimeters"
     },
     {
      "id": "o3",
-     "text": "Millimeters"
+     "text": "Concentration units such as micrograms per liter (ug/L) or nanograms per milliliter (ng/mL)"
     }
    ],
-   "correctId": "o2",
+   "correctId": "o3",
    "explanationEn": "Correction: \"micro or nanograms\" (a mass alone) was completed to concentration units. Why: blood/urine metal results are meaningless without the sample volume, so toxicology reports e.g. ug/L or ng/mL (numerically equal), not a bare mass.",
    "explanationAr": "استخدم العلاقة الخطية بعد طرح البلانك، واضرب في عامل التخفيف، ولا تستقرئ خارج المدى الخطي المُتحقق منه. لذلك الإجابة الصحيحة: «Concentration units such as micrograms per liter (ug/L) or nanograms per milliliter (ng/mL)».",
    "glossary": {}
@@ -34053,15 +34053,15 @@
     },
     {
      "id": "o1",
-     "text": "Determining blood type"
-    },
-    {
-     "id": "o2",
      "text": "Muscle composition analysis"
     },
     {
-     "id": "o3",
+     "id": "o2",
      "text": "Digestive studies"
+    },
+    {
+     "id": "o3",
+     "text": "Determining blood type"
     }
    ],
    "correctId": "o0",
@@ -34129,6 +34129,6 @@
   },
   "errors": [],
   "problems": 2,
-  "sha256": "356291422594d156cf5c2cb811dd6593b3b626c04df3a669692333c724fbed96"
+  "sha256": "363aad19df0fbd9f23033f1678a9d10d40813e22d265799a212bb297d636aec7"
  }
 }
