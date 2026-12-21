@@ -8,9 +8,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="CHM 3101 – Lecture 1 Interactive Quiz">
 <meta property="og:description" content="15 questions on Introduction to Atomic Spectroscopy, with sources, correct answers, reasons, and lecture-note explanations.">
-<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/?v=20261221b">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/?v=20261221b">
 <title>CHM 3101 – Lecture 1 Interactive Quiz</title>
 <style>
   :root{
@@ -195,13 +195,13 @@
     <span class="topic-IR"><i></i>IR · الأشعة تحت الحمراء</span>
   </div>
   <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
-    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
-    <a href="../chm3101-lecture1-quiz/" aria-current="page">Lecture 1 quiz</a>
-    <a href="../chm3101-lecture2-quiz/">Lecture 2 quiz</a>
-    <a href="../chm3101-lecture3-quiz/">Lecture 3 quiz</a>
-    <a href="../chm3101-lecture4-quiz/">Lecture 4 quiz</a>
+    <a href="../chm3101-quiz-hub/?v=20261221b">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/?v=20261221b" aria-current="page">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/?v=20261221b">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/?v=20261221b">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/?v=20261221b">Lecture 4 quiz</a>
   </nav>
-  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><span></span><a href="../chm3101-lecture2-quiz/">Next: Lecture 2 →</a></nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><span></span><a href="../chm3101-lecture2-quiz/?v=20261221b">Next: Lecture 2 →</a></nav>
   <details class="reference">
     <summary>AAS vs AES vs AFS vs IR — quick reference · مرجع سريع</summary>
     <table><tbody>
@@ -1115,7 +1115,7 @@ document.getElementById("copyBtn").addEventListener("click", async (e) => {
   const text = "CHM 3101 – Lecture 1 Interactive Quiz\nScore: " + correctCount() +
     " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
     "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
-    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/";
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/?v=20261221b";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";
@@ -1177,5 +1177,6 @@ shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
 syncThemeBtn();
 render();
 </script>
+<script id="quiz-error-fallback">window.addEventListener("error",function(){var r=document.getElementById("quizRoot");if(r&&!r.querySelector(".q-card")){r.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';}});</script>
 </body>
 </html>

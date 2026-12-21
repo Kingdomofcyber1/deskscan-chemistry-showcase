@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CHM 3101 – Lectures 1–4 Quiz Hub</title>
 <meta name="description" content="CHM 3101 Spectrophotometric Methods of Analysis 2 interactive quizzes, Lectures 1 to 4, with unified progress and weakest-topic summary.">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/?v=20261221b">
 <style>
 :root{--bg:#0f172a;--card:#1e293b;--card2:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--border:#334155;--ok:#22c55e}
 *{box-sizing:border-box}body{margin:0;padding:24px max(16px,env(safe-area-inset-left)) max(64px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-right));font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
@@ -74,5 +74,6 @@ if(weak.length){
   "<p><strong>"+w.topic+"</strong> ("+w.lec.replace("lecture","Lecture ")+"): "+w.correct+" / "+w.total+" ("+w.pct+"%) · answered "+w.answered+"</p>").join("");
 }
 </script>
+<script id="quiz-error-fallback">window.addEventListener("error",function(){var r=document.getElementById("quizRoot");if(r&&!r.querySelector(".q-card")){r.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';}});</script>
 </body>
 </html>

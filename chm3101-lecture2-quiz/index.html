@@ -8,9 +8,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="CHM 3101 – Lecture 2 Interactive Quiz">
 <meta property="og:description" content="15 questions on Beer's Law, Calibration, HCL/EDL, Background and Chopper, with sources, correct answers, and explanations in English and Arabic.">
-<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/?v=20261221b">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/?v=20261221b">
 <title>CHM 3101 – Lecture 2 Interactive Quiz</title>
 <style>
   :root{
@@ -195,13 +195,13 @@
     <span class="topic-Background"><i></i>Background · الخلفية</span>
   </div>
   <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
-    <a href="../chm3101-quiz-hub/">🏠 Course hub · كل المحاضرات</a>
-    <a href="../chm3101-lecture1-quiz/">Lecture 1 quiz</a>
-    <a href="../chm3101-lecture2-quiz/" aria-current="page">Lecture 2 quiz</a>
-    <a href="../chm3101-lecture3-quiz/">Lecture 3 quiz</a>
-    <a href="../chm3101-lecture4-quiz/">Lecture 4 quiz</a>
+    <a href="../chm3101-quiz-hub/?v=20261221b">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/?v=20261221b">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/?v=20261221b" aria-current="page">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/?v=20261221b">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/?v=20261221b">Lecture 4 quiz</a>
   </nav>
-  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture1-quiz/">← Previous: Lecture 1</a><a href="../chm3101-lecture3-quiz/">Next: Lecture 3 →</a></nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture1-quiz/?v=20261221b">← Previous: Lecture 1</a><a href="../chm3101-lecture3-quiz/?v=20261221b">Next: Lecture 3 →</a></nav>
   <details class="reference">
     <summary>HCL vs EDL + calibration — quick reference · مرجع سريع</summary>
     <table><tbody>
@@ -1088,7 +1088,7 @@ document.getElementById("copyBtn").addEventListener("click", async (e) => {
   const text = "CHM 3101 – Lecture 2 Interactive Quiz\nScore: " + correctCount() +
     " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
     "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
-    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/";
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/?v=20261221b";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";
@@ -1150,5 +1150,6 @@ shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
 syncThemeBtn();
 render();
 </script>
+<script id="quiz-error-fallback">window.addEventListener("error",function(){var r=document.getElementById("quizRoot");if(r&&!r.querySelector(".q-card")){r.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';}});</script>
 </body>
 </html>
