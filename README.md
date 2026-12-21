@@ -5,7 +5,7 @@
 A free bilingual (Arabic/English) chemistry study website by **Ali Zahran** — a third-year Special Chemistry student at Capital University (formerly Helwan University), owner of Kings Shop, and a beginner programmer building with AI assistance.
 
 
-## 📝 CHM 3101 Interactive Quizzes — Lectures 1–3
+## 📝 CHM 3101 Interactive Quizzes — Lectures 1–4
 
 Interactive quizzes I built (beginner, AI-assisted) for my classmates to revise **CHM 3101** before the finals. Questions and options stay in English like the exam, with help available when you need it:
 
@@ -14,6 +14,7 @@ Interactive quizzes I built (beginner, AI-assisted) for my classmates to revise 
 | Lecture 1 | 15 | [Open Lecture 1 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/) |
 | Lecture 2 | 15 | [Open Lecture 2 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/) |
 | Lecture 3 | 16 | [Open Lecture 3 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/) |
+| Lecture 4 | 8 | [Open Lecture 4 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/) |
 
 **Features in every quiz:**
 - 🌐 Optional scientific Arabic translation of each question (tap to show/hide)
@@ -25,7 +26,7 @@ Interactive quizzes I built (beginner, AI-assisted) for my classmates to revise 
 - 🌙 Light/dark theme, larger text, keyboard/screen-reader friendly, works on mobile
 - ⚡ Single static page, no external libraries — fast even for a whole class
 
-Source folders: [`chm3101-lecture1-quiz`](chm3101-lecture1-quiz) · [`chm3101-lecture2-quiz`](chm3101-lecture2-quiz) · [`chm3101-lecture3-quiz`](chm3101-lecture3-quiz)
+Source folders: [`chm3101-lecture1-quiz`](chm3101-lecture1-quiz) · [`chm3101-lecture2-quiz`](chm3101-lecture2-quiz) · [`chm3101-lecture3-quiz`](chm3101-lecture3-quiz) · [`chm3101-lecture4-quiz`](chm3101-lecture4-quiz)
 
 ## Features
 
