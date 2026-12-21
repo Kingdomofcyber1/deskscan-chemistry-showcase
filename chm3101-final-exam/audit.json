@@ -1,5 +1,5 @@
 {
- "total": 1026,
+ "total": 1187,
  "categories": {
   "Final 2026 (A)": 45,
   "Final 2025 (D)": 28,
@@ -10,25 +10,38 @@
   "Drive MCQ": 68,
   "Drive Exams": 38,
   "Drive Sheets": 619,
-  "Drive VT": 139
+  "Drive VT": 139,
+  "Drive Recovered": 161
  },
  "topics": {
-  "Interferences": 27,
-  "Atomization & furnaces": 337,
-  "AAS sources & lamps": 257,
-  "ICP / plasma AES": 79,
+  "Interferences": 31,
+  "Atomization & furnaces": 401,
+  "AAS sources & lamps": 309,
+  "ICP / plasma AES": 86,
   "AFS fluorescence": 21,
-  "IR / FTIR": 78,
-  "Calibration & calculations": 57,
-  "General spectroscopy": 170
+  "IR / FTIR": 84,
+  "Calibration & calculations": 69,
+  "General spectroscopy": 186
  },
  "duplicate_stems": {
   "electrodeless discharge lamps are not": [
    "Final 2026 – Q3",
    "Final 2025 – Q2"
+  ],
+  "which gas is commonly used to fill the glass cylinder in a hollow cathode lamp": [
+   "VT Spectroscopy P32-41 (file21/22 solved) MCQ2",
+   "21-MCQ14 — corrected/completed"
+  ],
+  "the higher the noise the smaller the concentrations that can be detected": [
+   "34 Midterm Fall 2023 TF Q5 — corrected/completed",
+   "25-TF5 — corrected/completed"
+  ],
+  "the most common line source used in atomic absorption is the hollow cathode lamp hcl and the electrodeless discharge lamp edl is another line source": [
+   "34 Midterm Fall 2023 TF Q7 — corrected/completed",
+   "25-TF7 — corrected/completed"
   ]
  },
  "errors": [],
  "problems": 2,
- "sha256": "13fc31ce50dc1279f9e9a880cce424cb3e398144d29973fdc97f692a8dd35705"
+ "sha256": "356291422594d156cf5c2cb811dd6593b3b626c04df3a669692333c724fbed96"
 }
