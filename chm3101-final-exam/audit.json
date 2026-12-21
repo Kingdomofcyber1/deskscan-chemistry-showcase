@@ -1,22 +1,23 @@
 {
- "total": 128,
+ "total": 230,
  "categories": {
   "Final 2026 (A)": 45,
   "Final 2025 (D)": 28,
   "Mid Term": 22,
   "2nd Exam": 14,
+  "Misc & Num MCQ": 46,
   "3rd Exam (AFS)": 7,
-  "Misc & Num MCQ": 12
+  "Drive MCQ": 68
  },
  "topics": {
-  "Interferences": 8,
-  "Atomization & furnaces": 27,
-  "AAS sources & lamps": 14,
-  "ICP / plasma AES": 27,
-  "AFS fluorescence": 7,
-  "IR / FTIR": 21,
-  "Calibration & calculations": 15,
-  "General spectroscopy": 9
+  "Interferences": 14,
+  "Atomization & furnaces": 54,
+  "AAS sources & lamps": 28,
+  "ICP / plasma AES": 34,
+  "AFS fluorescence": 11,
+  "IR / FTIR": 44,
+  "Calibration & calculations": 20,
+  "General spectroscopy": 25
  },
  "duplicate_stems": {
   "electrodeless discharge lamps are not": [
@@ -26,5 +27,5 @@
  },
  "errors": [],
  "problems": 2,
- "sha256": "4c56402bd557555c77f745ed8c1e4e1aa83345514967c7de2872d258f072c89d"
+ "sha256": "7fa8808df10a545ba7c3830e9591c06ae30b0930fe18622db8e22f4b40d1e9fe"
 }

@@ -65,7 +65,7 @@ ta.oninput=()=>{st.text=ta.value;saveEssays();sync()};sync();
 btn.onclick=()=>{st.revealed=true;saveEssays();model.hidden=false;btn.disabled=true};
 card.querySelectorAll(".check input").forEach(c=>c.onchange=()=>{st.checks=st.checks||[];st.checks[+c.dataset.j]=c.checked;saveEssays()});
 root.appendChild(card)})}
-async function init(){const r=await fetch("questions.json?v=20261221j");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
+async function init(){const r=await fetch("questions.json?v=20261221k");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
  $("bankInfo").textContent=`${BANK.length} questions · Final 2026 (45) · Final 2025 (28) · Mid Term (22) · 2nd Exam (14) · AFS (7) · Misc/Num (12) · + 2 worked problems`;
  const cats=["All",...new Set(BANK.map(q=>q.category))];$("cat").innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join("");
  renderProblems();
