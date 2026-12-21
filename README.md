@@ -11,22 +11,25 @@ Interactive quizzes I built (beginner, AI-assisted) for my classmates to revise 
 
 | Lecture | Questions | Live quiz |
 |---|---:|---|
+| **Course hub (Lectures 1–4)** | 54 | [Open the hub](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-quiz-hub/) |
 | Lecture 1 | 15 | [Open Lecture 1 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture1-quiz/) |
 | Lecture 2 | 15 | [Open Lecture 2 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture2-quiz/) |
 | Lecture 3 | 16 | [Open Lecture 3 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/) |
 | Lecture 4 | 8 | [Open Lecture 4 quiz](https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture4-quiz/) |
 
 **Features in every quiz:**
-- 🌐 Optional scientific Arabic translation of each question (tap to show/hide)
+- 🇬🇧 Questions/options in English only, exactly like the exam
 - 📖 Tappable scientific words with Arabic meanings + a glossary button
-- 🇬🇧🇪🇬 English explanation with Arabic explanation below it (RTL)
+- 🇬🇧🇪🇬 Explanation + reason for the correct choice and why-not notes in English and Arabic (RTL)
+- 🔗 Lectures 1–4 linked together on every quiz, with a quick-reference drawer
+- 📌 Static toolbar (scrolls away, never covers questions on mobile)
 - 🎨 Topic colours with topic analysis and weakest-topic hint
 - ⏱️ 15-minute exam mode (explanations hidden until you submit)
 - 📊 Coloured progress bar, autosave/resume, shuffle, review-wrong-only, copy result, print/PDF
 - 🌙 Light/dark theme, larger text, keyboard/screen-reader friendly, works on mobile
 - ⚡ Single static page, no external libraries — fast even for a whole class
 
-Source folders: [`chm3101-lecture1-quiz`](chm3101-lecture1-quiz) · [`chm3101-lecture2-quiz`](chm3101-lecture2-quiz) · [`chm3101-lecture3-quiz`](chm3101-lecture3-quiz) · [`chm3101-lecture4-quiz`](chm3101-lecture4-quiz)
+Hub source: [`chm3101-quiz-hub`](chm3101-quiz-hub) · Source folders: [`chm3101-lecture1-quiz`](chm3101-lecture1-quiz) · [`chm3101-lecture2-quiz`](chm3101-lecture2-quiz) · [`chm3101-lecture3-quiz`](chm3101-lecture3-quiz) · [`chm3101-lecture4-quiz`](chm3101-lecture4-quiz)
 
 ## Features
 
