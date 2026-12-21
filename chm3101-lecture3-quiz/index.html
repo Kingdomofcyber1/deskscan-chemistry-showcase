@@ -8,9 +8,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="CHM 3101 – Lecture 3 Interactive Quiz">
 <meta property="og:description" content="16 questions on Atomization, FAAS, Flames and GFAAS, with sources, correct answers, and explanations in English and Arabic.">
-<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221b">
+<meta property="og:url" content="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221c">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221b">
+<link rel="canonical" href="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221c">
 <title>CHM 3101 – Lecture 3 Interactive Quiz</title>
 <style>
   :root{
@@ -196,13 +196,13 @@
     <span class="topic-Numerical"><i></i>Numerical · حسابات</span>
   </div>
   <nav class="cross-links" aria-label="CHM 3101 lecture quizzes 1 to 4">
-    <a href="../chm3101-quiz-hub/?v=20261221b">🏠 Course hub · كل المحاضرات</a>
-    <a href="../chm3101-lecture1-quiz/?v=20261221b">Lecture 1 quiz</a>
-    <a href="../chm3101-lecture2-quiz/?v=20261221b">Lecture 2 quiz</a>
-    <a href="../chm3101-lecture3-quiz/?v=20261221b" aria-current="page">Lecture 3 quiz</a>
-    <a href="../chm3101-lecture4-quiz/?v=20261221b">Lecture 4 quiz</a>
+    <a href="../chm3101-quiz-hub/?v=20261221c">🏠 Course hub · كل المحاضرات</a>
+    <a href="../chm3101-lecture1-quiz/?v=20261221c">Lecture 1 quiz</a>
+    <a href="../chm3101-lecture2-quiz/?v=20261221c">Lecture 2 quiz</a>
+    <a href="../chm3101-lecture3-quiz/?v=20261221c" aria-current="page">Lecture 3 quiz</a>
+    <a href="../chm3101-lecture4-quiz/?v=20261221c">Lecture 4 quiz</a>
   </nav>
-  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture2-quiz/?v=20261221b">← Previous: Lecture 2</a><a href="../chm3101-lecture4-quiz/?v=20261221b">Next: Lecture 4 →</a></nav>
+  <nav class="cross-links prev-next" aria-label="Previous and next lecture"><a href="../chm3101-lecture2-quiz/?v=20261221c">← Previous: Lecture 2</a><a href="../chm3101-lecture4-quiz/?v=20261221c">Next: Lecture 4 →</a></nav>
   <details class="reference">
     <summary>FAAS vs GFAAS — quick reference · مرجع سريع</summary>
     <table><tbody>
@@ -840,7 +840,7 @@ function buildQuestionTitle(position, item, qIdx){
       render();
       const card=document.getElementById("question-"+qIdx);
       const box=card && card.querySelector(".word-box.show");
-      if(box) box.scrollIntoView({block:"nearest"});
+      if(box) box.scrollIntoView&&box.scrollIntoView({block:"nearest"});
     });
     title.appendChild(b);
     rest=rest.slice(bestAt+best.length);
@@ -1047,7 +1047,7 @@ function render() {
           : "Incorrect. Correct answer: " + labels[item.answer] + ". " + item.options[item.answer];
         save(); updateScore(); render();
         const next = document.getElementById("question-" + qIdx);
-        if (next) next.scrollIntoView({ block: "nearest" });
+        if (next) next.scrollIntoView&&next.scrollIntoView({ block: "nearest" });
       });
       opts.appendChild(btn);
     });
@@ -1181,7 +1181,7 @@ document.getElementById("copyBtn").addEventListener("click", async (e) => {
   const text = "CHM 3101 – Lecture 3 Interactive Quiz\nScore: " + correctCount() +
     " / " + questions.length + " | Answered: " + picked.size + " / " + questions.length +
     "\nBy topic: " + topicLines + (wrong ? "\nRevise: " + wrong : "\nNo wrong answers so far.") +
-    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221b";
+    "\nhttps://kingdomofcyber1.github.io/deskscan-chemistry-showcase/chm3101-lecture3-quiz/?v=20261221c";
   try {
     await navigator.clipboard.writeText(text);
     e.currentTarget.textContent = "Copied ✓";
@@ -1237,11 +1237,20 @@ document.getElementById("examBtn").addEventListener("click", (e) => {
 });
 document.getElementById("submitExamBtn").addEventListener("click", () => submitExam(false));
 
-load();
-shuffleBtn.setAttribute("aria-pressed", String(shuffled));
-shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
-syncThemeBtn();
-render();
+function initQuiz(){
+  try{
+    if(!Array.isArray(questions)||!questions.length||questions.some(q=>!q||typeof q.q!=="string"||!Array.isArray(q.options)||q.options.length<2||!Number.isInteger(q.answer))) throw new Error("Invalid quiz data");
+    load();
+    shuffleBtn.setAttribute("aria-pressed", String(shuffled));
+    shuffleBtn.textContent = shuffled ? "Original Order" : "Shuffle Questions";
+    syncThemeBtn();
+    render();
+    if(!root.querySelector(".q-card")) throw new Error("No questions rendered");
+  }catch(err){
+    root.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';
+  }
+}
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",initQuiz); else initQuiz();
 </script>
 <script id="quiz-error-fallback">window.addEventListener("error",function(){var r=document.getElementById("quizRoot");if(r&&!r.querySelector(".q-card")){r.innerHTML='<section class="q-card"><h2>حصل خطأ في تحميل الأسئلة</h2><p>دوس إعادة تحميل، ولو استمرت المشكلة ابعت سكرين شوت.</p><button class="btn" onclick="location.reload(true)">إعادة تحميل / Reload</button></section>';}});</script>
 </body>
