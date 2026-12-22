@@ -152,6 +152,7 @@ Q=[
 ('Misc & Num MCQ', 'Misc – Q26', 'Hydride generation AFS is suitable for:', ['Alkali metals', 'Transition metals', 'Hydride-forming elements (As, Se, Sb)', 'Noble gases'], 2, 'As, Se, Sb, Bi, Sn, Te.'),
 ('Misc & Num MCQ', 'Misc – Q27', 'Cold vapor AFS is used for:', ['Silver', 'Arsenic', 'Mercury', 'Sodium'], 2, 'Dedicated to mercury (Hg).'),
 ('Misc & Num MCQ', 'Misc – Q28', 'The fluorescence intensity is proportional to:', ['Concentration of atoms in excited state', 'Square of concentration', 'Flame height', 'Lamp power only'], 0, 'Scales with excited-state population.'),
+('Misc & Num MCQ', 'Misc – Q29', 'Quenching in AFS refers to:', ['Enhanced fluorescence', 'Reduced fluorescence by collisions', 'Increased atomization', 'Increased noise'], 1, 'Collisional quenching deactivates excited atoms non-radiatively, reducing fluorescence.'),
 ('Misc & Num MCQ', 'Misc – Q30', 'AFS detectors commonly include:', ['IR bolometers', 'Photomultiplier tubes', 'Charge amplifier', 'Mass spectrometers'], 1, 'PMT offers high UV/Vis sensitivity.'),
 ('Misc & Num MCQ', 'Misc – Q31', 'IR spectroscopy is based on:', ['Electronic transitions', 'Nuclear energy transitions', 'Vibrational transitions', 'Ionization'], 2, 'Covalent bond vibrational transitions.'),
 ('Misc & Num MCQ', 'Misc – Q33', 'The group frequency region typically shows:', ['C–H, O–H, N–H stretching', 'Complex bending vibrations', 'Stereochemical information', 'Rotational transitions'], 0, 'Characteristic X–H stretching bands.'),
