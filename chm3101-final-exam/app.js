@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 let BANK=[],PROBLEMS=[],exam=[],picked={},finished=false,deadline=null,timerInt=null,seed=0;
-const KEY="chm3101-final-exam-v1",EKEY="chm3101-final-essays-v1";let essays={};try{essays=JSON.parse(localStorage.getItem(EKEY))||{}}catch(e){} function saveEssays(){try{localStorage.setItem(EKEY,JSON.stringify(essays))}catch(e){}}
+const KEY="chm3101-final-exam-v2",EKEY="chm3101-final-essays-v2";let essays={};try{essays=JSON.parse(localStorage.getItem(EKEY))||{}}catch(e){} Object.values(essays).forEach(st=>{if(st)st.revealed=false});try{localStorage.removeItem("chm3101-final-exam-v1");localStorage.removeItem("chm3101-final-essays-v1")}catch(e){} function saveEssays(){try{localStorage.setItem(EKEY,JSON.stringify(essays))}catch(e){}}
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function shuffle(arr,rng){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -49,7 +49,7 @@ function newExam(pool){seed=($("seed").value?parseInt($("seed").value,10):Math.f
  $("results").hidden=true;renderAll(false);startTimer();save();scrollTo({top:0})}
 function finish(){finished=true;deadline=null;clearInterval(timerInt);$("timer").textContent="⏱ 00:00";renderAll(false);renderProblems();renderResults();save()}
 function restore(){try{const s=JSON.parse(localStorage.getItem(KEY));if(!s||!s.ids||!s.ids.length)return false;
-  seed=s.seed;$("seed").value=seed;$("cat").value=s.cat;$("count").value=s.count;$("mins").value=s.mins;$("mode").value=s.mode;$("lang").value=s.lang;
+  if(s.finished){try{localStorage.removeItem(KEY)}catch(e){} return false} seed=s.seed;$("seed").value=seed;$("cat").value=s.cat;$("count").value=s.count;$("mins").value=s.mins;$("mode").value=s.mode;$("lang").value=s.lang;
   exam=s.ids.map((id,i)=>{const q=BANK.find(x=>x.id===id);if(!q)return null;return{...q,options:s.optOrder[i].map(oid=>q.options.find(o=>o.id===oid))}}).filter(Boolean);
   picked=s.picked||{};finished=!!s.finished;deadline=finished?null:s.deadline;
   renderAll(false);if(finished)renderResults();startTimer();return true}catch(e){return false}}
@@ -65,11 +65,11 @@ ta.oninput=()=>{st.text=ta.value;saveEssays();sync()};sync();
 btn.onclick=()=>{st.revealed=true;saveEssays();model.hidden=false;btn.disabled=true};
 card.querySelectorAll(".check input").forEach(c=>c.onchange=()=>{st.checks=st.checks||[];st.checks[+c.dataset.j]=c.checked;saveEssays()});
 root.appendChild(card)})}
-async function init(){const r=await fetch("questions.json?v=20261221m");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
+async function init(){const r=await fetch("questions.json?v=20261223b");const d=await r.json();BANK=d.questions;PROBLEMS=d.problems;
  $("bankInfo").textContent=`${BANK.length} questions · Final 2026 (45) · Final 2025 (28) · Mid Term (22) · 2nd Exam (14) · AFS (7) · Misc/Num (12) · + 2 worked problems`;
  const cats=["All",...new Set(BANK.map(q=>q.category))];$("cat").innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join("");
  renderProblems();
- if(!restore())newExam()}
+ try{localStorage.removeItem(KEY)}catch(e){} newExam()}
 $("newBtn").onclick=()=>{$("seed").value="";newExam()};
 $("seedBtn").onclick=()=>newExam();
 $("finishBtn").onclick=finish;
